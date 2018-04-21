@@ -4,7 +4,7 @@ Zeffiro Interface is a simple tool for finite element based EEG and MEG forward 
 
 ## Creating a 3D mesh
 
-
+![](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png)
 
 
 
