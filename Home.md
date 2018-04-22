@@ -1,6 +1,6 @@
 ## Overview
 
-_Zeffiro Interface_ is a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a time-lapse of inverse estimates for a given data sequence. The interface can be operated with Matlab R2018a (The MathWorks, Inc.). 
+_Zeffiro Interface_ is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a time-lapse of inverse estimates for a given data sequence. The interface can be operated with Matlab R2018a (The MathWorks, Inc.). 
 
 The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
 
