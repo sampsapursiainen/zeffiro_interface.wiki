@@ -48,5 +48,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 The next step is to compute the lead field matrix. 
 
 **(1)** Start by choosing the lead field type (EEG or MEG) in the _Imaging method_ box. 
+
 **(2)** Give the desired number of sources in the _Source count_ box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. 
-**(3)** 
+
+**(3)** Choose in the _Source directions_ box whether the source orientations will be mesh-based, i.e., virtually random, or Cartesian
