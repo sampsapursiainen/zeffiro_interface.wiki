@@ -49,7 +49,7 @@ The next step is to compute the lead field matrix.
 
 **(1)** Start by choosing the lead field type (EEG or MEG) in the _Imaging method_ box. 
 
-**(2)** Give the desired number of sources in the _Source count_ box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+5 or above, especially, if a high-density resolution is used. 
+**(2)** Give the desired number of sources in the _Source count_ box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+05 or above, especially, if a high-density resolution is used. 
 
 **(3)** Choose in the _Source directions_ drop-down list box whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used.
 
