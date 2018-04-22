@@ -12,7 +12,7 @@ If you are interested to develop the package or if some bugs will need to be fix
 
 ## Data structure
 
-Zeffiro Interface creates a single data structure (struct) _zef_ in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. The structure (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which enables merging EEG and MEG lead fields for parallel EEG/MEG. 
+Zeffiro Interface creates a single data structure (struct) _zef_ in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. The structure (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. 
 
 ## Creating a 3D finite element mesh
 
