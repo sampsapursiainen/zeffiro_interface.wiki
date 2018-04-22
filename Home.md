@@ -40,3 +40,6 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
 **Figure 2:** A volumetric tetrahedral mesh with 1 mm resolution corresponding to the surface mesh of **Figure 1**.
+
+## Lead field matrix
+
