@@ -2,6 +2,9 @@
 
 _Zeffiro Interface_ is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a [time-lapse](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/meg_time_lapse.mp4) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). 
 
+If you are interested to develop the package or if some bugs will need to be fixed, please contact sampsa.pursiainen@tut.fi. A quick introduction to the essential features of the interface can be found below.
+
+
 ### GPU capability
 
 The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
@@ -11,8 +14,6 @@ The current version also allows using a graphics card (GPU) to speed up the mesh
 The current FE approach is based on a current preserving source model in which the primary current distribution of the neural activity is modeled via vector valued and divergence conforming FE basis functions. The most well-known example of those is the linear Whitney (Raviart-Thomas) function. Earliest applications of these to EEG/MEG can be  found in the dissertation works [Tanzer, 2005](http://lib.tkk.fi/Diss/2006/isbn9512280914/) and [Pursiainen, 2008](http://lib.tkk.fi/Diss/2008/isbn9789512296804/). The current preserving basis functions can be interpreted as dipolar sources ([Pursiainen et al., 2011](http://iopscience.iop.org/article/10.1088/0266-5611/27/4/045003/meta)) which form a piecewise continuous vector field in the brain. In comparison to the classical FE source modeling techniques, the current preserving approach provides a comparable and even superior performance for dipole approximation ([Bauer et al., 2015](https://ieeexplore.ieee.org/abstract/document/7115102/), [Pursiainen et al., 2016](http://iopscience.iop.org/article/10.1088/0031-9155/61/24/8502/meta)).
 
 A more detailed description of the mathematical techniques used in the interface and a validation for a complex brain geometry can be found in ([Pursiainen, 2012](http://iopscience.iop.org/article/10.1088/0266-5611/28/6/065013/meta)). The principal inversion method is the hierarchical Bayesian (_maximum a posteriori_) reconstruction approach which was introduced in ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)) and validated for a realistic head model in ([Lucka et al., 2012](https://www.sciencedirect.com/science/article/pii/S1053811912003989)).
-
-If you are interested to develop the package or if some bugs will need to be fixed, please contact sampsa.pursiainen@tut.fi. A quick introduction to the essential properties and functions can be found below.
 
 ## Data structure
 
