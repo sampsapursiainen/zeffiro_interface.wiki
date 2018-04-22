@@ -8,7 +8,7 @@ The current FE approach is based on a current preserving source model in which t
 
 A more detailed description of the mathematical techniques used in the interface and a validation for a complex brain geometry can be found in ([Pursiainen, 2012](http://iopscience.iop.org/article/10.1088/0266-5611/28/6/065013/meta)). The principal inversion method is the hierarchical Bayesian (_maximum a posteriori_) reconstruction approach which was introduced in ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)) and validated for a realistic head model in ([Lucka et al., 2012](https://www.sciencedirect.com/science/article/pii/S1053811912003989)).
 
-If you are interested to develop the package further, please send email to sampsa.pursiainen@tut.fi. A quick introduction to the essential properties and functions can be found below.
+If you are interested to develop the package, please contact sampsa.pursiainen@tut.fi. A quick introduction to the essential properties and functions can be found below.
 
 ## Creating a 3D finite element mesh
 
