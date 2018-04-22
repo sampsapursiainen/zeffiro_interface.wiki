@@ -12,7 +12,7 @@ An accurate tetrahedral finite element (FE) mesh can be created based on a polyg
 
 **(4)** Check that each tissue layer will have the desired conductivity value (_Sigma_). The mutual segmentation order of the compartments can be controlled via the _Priority_ option. The 
 
-**(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 1**). The _Visible_ check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the _Cutting plane_ check box will add a cutting plane in the visualization. 
+**(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 1**). The _Visible_ check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the _Cutting plane_ check box will add a cutting plane. The drop-down menu _Visualization_
 
 ![Surface meshes](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png)
 **Figure 1:** Triangular surface meshes cut by a horizontal plane. Sensor (electrode) locations are shown by the black dots. 
