@@ -4,6 +4,7 @@ _Zeffiro Interface_ is a simple tool for finite element (FE) based EEG and MEG f
 
 The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. For processing high-definition 1 mm resolution FE meshes, it is recommendable to use a computer  equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
 
+The development of the current FE approach was 
 The description of the mathematical techniques used in the interface and a validation for a complex brain geometry can be found in:
 
 Pursiainen, S. (2012). Raviart–Thomas-type sources adapted to applied EEG and MEG: implementation and results. Inverse Problems, 28(6), 065013.
