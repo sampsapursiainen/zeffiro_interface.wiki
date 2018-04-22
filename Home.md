@@ -2,14 +2,11 @@
 
 _Zeffiro Interface_ is a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a time-lapse of inverse estimates for a given data sequence. The interface can be operated with Matlab R2018a (The MathWorks, Inc.). 
 
-The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. For processing high-definition 1 mm resolution FE meshes, it is recommendable to use a computer  equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
+The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
 
-The development of the current FE approach was 
-The description of the mathematical techniques used in the interface and a validation for a complex brain geometry can be found in:
+The current FE approach is based on a current preserving source model in which the primary current distribution of the neural activity is modeled via divergence conforming FE basis functions. The most well-known family of such functions is the  Earliest applications of these can be found in ([Pursiainen, 2008](http://lib.tkk.fi/Diss/2008/isbn9789512296804/), [Tanzer, 2005](http://lib.tkk.fi/Diss/2006/isbn9512280914/)). These functions constitute an approximatio 
 
-Pursiainen, S. (2012). Raviart–Thomas-type sources adapted to applied EEG and MEG: implementation and results. Inverse Problems, 28(6), 065013.
-
-The inversion method is based on:
+A more detailed description of the mathematical techniques used in the interface and a validation for a complex brain geometry can be found in ([Pursiainen, 2012](http://iopscience.iop.org/article/10.1088/0266-5611/28/6/065013/meta)). The inversion method is based on ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)).
 
 Calvetti, D., Hakula, H., Pursiainen, S., & Somersalo, E. (2009). Conditionally Gaussian hypermodels for cerebral source localization. SIAM Journal on Imaging Sciences, 2(3), 879-909.
 
