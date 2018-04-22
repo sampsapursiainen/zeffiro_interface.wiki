@@ -15,6 +15,6 @@ An accurate tetrahedral finite element (FE) mesh can be created based on a polyg
 **(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 1**). The _Visible_ check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the _Cutting plane_ check box will add a cutting plane in the visualization. 
 
 ![Surface meshes](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png)
-**Figure 1:** Surface meshes cut by a horizontal plane. Sensor (electrode) locations   
+**Figure 1:** Triangular surface meshes cut by a horizontal plane. Sensor (electrode) locations are shown by the black dots. 
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
