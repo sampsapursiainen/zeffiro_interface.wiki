@@ -38,11 +38,14 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 **(7)** When the FE mesh is ready, the result can be visualized with the _Visualize volume_ button with _Sigma_ (conductivity structure) as the _Visualization_ mode. Especially, if the structure and thickness of the grey and white matter layer is not of a satisfactory quality, then it is recommendable to adjust the _Priority_ (mutual segmentation order) of these layers.
 
-**(8)** Af
+**(8)** After finishing the mesh generation procedure, save the project.
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
 **Figure 2:** A volumetric tetrahedral mesh with 1 mm resolution corresponding to the surface mesh of **Figure 1**.
 
 ## Lead field matrix
 
-The next step after generating the volumetric FE mesh is to compute the lead field matrix. This can be 
+The next step is to compute the lead field matrix. 
+
+**(1)**
+**(1)** Choose a suitable number of sources 
