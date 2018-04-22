@@ -10,6 +10,10 @@ A more detailed description of the mathematical techniques used in the interface
 
 If you are interested to develop the package or if some bugs will need to be fixed, please contact sampsa.pursiainen@tut.fi. A quick introduction to the essential properties and functions can be found below.
 
+## Data structure
+
+Zeffiro Interface creates a single data structure (struct) _zef_ in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. The structure (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which enables merging EEG and MEG lead fields for parallel EEG/MEG. 
+
 ## Creating a 3D finite element mesh
 
 An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows:
