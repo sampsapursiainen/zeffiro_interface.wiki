@@ -53,7 +53,12 @@ The next step is to compute the lead field matrix.
 
 **(3)** Choose in the _Source directions_ drop-down list box whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used.
 
+**(4)** Press the _Lead field_ button to start the computation. 
 
+**(5)** If the _LF source interpolation_ box is checked, the resulting lead field will be interpolated to enambe visualization of inverse estimates (reconstructions). The interpolation can be started also separately by pressing the _Source interpolation_ button when the lead field matrix is ready. 
 
+**(6)** Once the lead field matrix has been computed, it is a good idea to save the project. 
+
+## Inverse computations
 
 
