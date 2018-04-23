@@ -78,7 +78,10 @@ The next step is to compute the lead field matrix.
 **(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_.
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
-**Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
+**Figure 3:** Reconstruction after the first step of the IAS MAP iteration.
 ![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
+**Figure 4:** Reconstruction after five steps of the IAS MAP iteration.
 ![rec_5_vol](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol.png)
+**Figure 5:** Reconstruction of after five steps visualized in the volumetric mesh with 1 mm resolution (36M elements, 6M nodes, ~1E+05 sources).
 ![rec_5_vo_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol_cut.png)
+**Figure 6:** Reconstruction of after five steps on a cutting plane (1 mm resolution, 36M elements, 6M nodes, ~1E+05 sources).
