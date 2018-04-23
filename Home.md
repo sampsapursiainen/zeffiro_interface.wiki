@@ -47,15 +47,15 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 The next step is to compute the lead field matrix. 
 
-**(1)** Start by choosing the lead field type (EEG or MEG) in the _Imaging method_ box. 
+**(1)** Start by choosing the lead field type (EEG or MEG) in the `Imaging method` drop-down list. 
 
-**(2)** Give the desired number of sources in the _Source count_ box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+05 or above, especially, if a high resolution is used. 
+**(2)** Give the desired number of sources in the `Source count` box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+05 or above, especially, if a high resolution is used. 
 
-**(3)** Choose in the _Source directions_ drop-down list box whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used.
+**(3)** Choose in the `Source directions` drop-down list whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used.
 
-**(4)** Press the _Lead field_ button to start the computation. 
+**(4)** Press the `Lead field` button to start the computation. 
 
-**(5)** If the _LF source interpolation_ box is checked, the resulting lead field will be interpolated to enambe visualization of inverse estimates (reconstructions). The interpolation can be started also separately by pressing the _Source interpolation_ button when the lead field matrix is ready. 
+**(5)** If the `LF source interpolation` box is checked, the resulting lead field will be interpolated to enambe visualization of inverse estimates (reconstructions). The interpolation can be started also separately by pressing the `Source interpolation` button when the lead field matrix is ready. 
 
 **(6)** Once the lead field matrix has been computed, it is a good idea to save the project. 
 
