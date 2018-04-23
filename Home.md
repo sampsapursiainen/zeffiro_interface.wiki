@@ -51,7 +51,7 @@ The next step is to compute the lead field matrix.
 
 **(2)** Give the desired number of sources in the `Source count` box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+05 or above, especially, if a high resolution is used. 
 
-**(3)** Choose in the `Source directions` drop-down list whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used. The mesh-based sources are extremely precise dipole approximations and can, therefore, improve the inversion accuracy compared to the Cartesian orientations ([Miinalainen and Pursiainen, 2017](https://link.springer.com/chapter/10.1007%2F978-981-10-5122-7_266)).
+**(3)** Choose in the `Source directions` drop-down list whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used. The mesh-based sources are extremely precise dipole approximations and can, therefore, help to improve the inversion accuracy  ([Miinalainen and Pursiainen, 2017](https://link.springer.com/chapter/10.1007%2F978-981-10-5122-7_266)).
 
 **(4)** Press the `Lead field` button to start the computation. 
 
