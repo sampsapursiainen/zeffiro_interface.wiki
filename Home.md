@@ -67,9 +67,9 @@ The next step is to compute the lead field matrix.
 
 **(2)** Open the `ÌAS MAP Estimation` dialog box. 
 
-**(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `FFT time window` and `Time step(s)`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
+**(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `FFT time window` and `Time step`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
 
-**(4)** Choose `Hyperprior` (either ´Gamma´ or ´Inverse gamma´). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used.
+**(4)** Choose `Hyperprior` (either `Gamma` or `Inverse gamma`). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used.
 
 **(5)** Set the `Likelihood STD` (standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
 
