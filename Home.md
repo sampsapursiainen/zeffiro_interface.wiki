@@ -61,4 +61,7 @@ The next step is to compute the lead field matrix.
 
 ## Inverse computations
 
-
+![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
+![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
+![rec_5_vol](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol.png)
+![rec_5_vo_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol_cut.png)
