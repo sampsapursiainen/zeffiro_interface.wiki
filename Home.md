@@ -1,3 +1,5 @@
+![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_small_logo.jpg)
+
 ## Zeffiro Interface overview
 
 _Zeffiro Interface_ is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a [time-lapse](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/meg_time_lapse.mp4) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze' and comes from the author's postdoc year in Genoa, Italy.
