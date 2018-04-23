@@ -69,7 +69,7 @@ The next step is to compute the lead field matrix.
 
 **(4)** Choose `Hyperprior` (either `Gamma` or `Inverse gamma`). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used, the reconstructions will correspond to the classical _Minimum Norm Estimate (MNE)_ and _Minumum Current Estimate (MCE)_, when the number of the iteration steps is 1 and >1, respectively.
 
-**(5)** Set the `Likelihood STD` (standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
+**(5)** Set the `Likelihood STD` (likelihood standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
 
 **(6)** Choose the desired number of iterations (the more steps the more focal solution). 
 
