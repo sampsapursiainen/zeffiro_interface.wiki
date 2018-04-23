@@ -9,7 +9,7 @@ If you are interested to develop the package or if some bugs will need to be fix
 
 ### GPU capability
 
-The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16GB RAM and a GPU with at least 4GB RAM.
+The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16GB RAM and a GPU with at least 4GB RAM. The GPU is set by default to a moderate parallelization level. The level of parallelization, thereby the GPU performance, can be controlled via the _ParallelVectors_ parameter which can be set in the _zeffiro_interface.ini_ file (the larger the value the higher the memory consumption). The number of the GPU device can be set in the same file.
 
 ### Current preserving source model
 
@@ -77,7 +77,7 @@ The next step is to compute the lead field matrix.
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The snapshot 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_.
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
