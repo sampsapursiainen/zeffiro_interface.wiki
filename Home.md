@@ -29,7 +29,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 **(3)** Start a project by defining the _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes via the corresponding push-buttons in the main window. Each layer can be fine-tuned through rotation and scaling. 
 
-**(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). The mutual segmentation order of the compartments can be controlled via the `Priority` option. The 
+**(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). The mutual segmentation order of the compartments can be controlled via the `Priority` option.  
 
 **(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 1**). The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Cutting plane` check box will add a cutting plane. The drop-down menu `Visualization` should be set to `Sigma`, meaning that the surface structure of the volume conductor model is examined. 
 
@@ -69,7 +69,7 @@ The next step is to compute the lead field matrix.
 
 **(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `FFT time window` and `Time step`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
 
-**(4)** Choose `Hyperprior` (either `Gamma` or `Inverse gamma`). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used.
+**(4)** Choose `Hyperprior` (either `Gamma` or `Inverse gamma`). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used, the reconstructions will correspond to the classical _Minimum Norm Estimate (MNE)_ and _Minumum Current Estimate (MCE)_, when the number of the iteration steps is 1 and >1, respectively.
 
 **(5)** Set the `Likelihood STD` (standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
 
@@ -77,7 +77,7 @@ The next step is to compute the lead field matrix.
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The snapshot 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
