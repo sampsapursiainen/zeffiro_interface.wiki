@@ -82,6 +82,6 @@ The next step is to compute the lead field matrix.
 ![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
 **Figure 4:** Reconstruction after five steps of the IAS MAP iteration.
 ![rec_5_vol](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol.png)
-**Figure 5:** Reconstruction of after five steps visualized in the volumetric mesh with 1 mm resolution (36M elements, 6M nodes, ~1E+05 sources).
+**Figure 5:** Reconstruction of after five steps visualized in the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~1E+05 sources).
 ![rec_5_vo_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol_cut.png)
 **Figure 6:** Reconstruction of after five steps on a cutting plane (1 mm resolution, 36M elements, 6M nodes, ~1E+05 sources).
