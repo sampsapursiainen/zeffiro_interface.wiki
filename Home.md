@@ -63,6 +63,8 @@ The next step is to compute the lead field matrix.
 
 ## Inverse computations
 
+**(1)** Import data. This can be done either via the menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement dataset should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps.  
+
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
 ![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
