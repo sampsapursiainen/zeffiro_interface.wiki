@@ -19,7 +19,7 @@ A more detailed description of the mathematical techniques used in the interface
 
 ### Data structure
 
-Zeffiro Interface creates a single data structure (struct) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. The structure (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. 
+Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. The structure (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. 
 
 ## Creating a 3D finite element mesh
 
@@ -61,11 +61,23 @@ The next step is to compute the lead field matrix.
 
 **(6)** Once the lead field matrix has been computed, it is a good idea to save the project. 
 
-## Inverse computations
+## Inverse computations (IAS MAP estimation)
 
-**(1)** Import data. This can be done either via the menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments.
+**(1)** Import data. This can be done either via the *Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments. 
 
-**(2)** Open the 
+**(2)** Open the `ÌAS MAP Estimation` dialog box. 
+
+**(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `FFT time window` and `Time step(s)`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
+
+**(4)** Choose `Hyperprior` (either ´Gamma´ or ´Inverse gamma´). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. 
+
+**(5)** Set the `Likelihood STD` (standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
+
+**(6)** Choose the desired number of iterations (the more steps the more focal solution). 
+
+**(7)** Press start. The reconstruction will be computed for each time step in the dataset.
+
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
