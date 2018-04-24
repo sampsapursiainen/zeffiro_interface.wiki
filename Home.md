@@ -5,6 +5,7 @@
 _Zeffiro Interface Forward and Inverse Interface for EEG/MEG Brain Imaging_ (Sampsa Pursiainen @ 2018) is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a [time-lapse](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/meg_time_lapse.mp4) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, please contact sampsa.pursiainen@tut.fi. A quick introduction to the essential features of the interface can be found below.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
+**Figure 1:** The main window of the interface. 
 
 ### Current preserving source model
 
@@ -40,7 +41,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 **(8)** After finishing the mesh generation procedure, save the project.
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
-**Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) corresponding to the surface mesh of **Figure 1**.
+**Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) obtained based on the  surface mesh of **Figure 2**.
 
 ## Lead field matrix
 
@@ -74,7 +75,7 @@ The next step is to compute the lead field matrix.
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_.
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Ecamples of reconstructions can be found in **Figures 3-6**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** Reconstruction after the first step of the IAS MAP iteration.
