@@ -38,7 +38,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 **(7)** When the FE mesh is ready, the result can be visualized with the `Visualize volume` button with `Sigma` (conductivity structure) as the `Visualization` mode. Especially, if the structure and thickness of the grey and white matter layer is not of a satisfactory quality, then it is recommendable to adjust the `Priority` (mutual segmentation order) of these layers. An example of a volumetric mesh is given in **Figure 2**.
 
-**(8)** After finishing the mesh generation procedure, save the project.
+**(8)** After finishing, save the project.
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) obtained based on the  surface mesh of **Figure 2**.
