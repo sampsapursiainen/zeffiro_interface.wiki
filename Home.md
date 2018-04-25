@@ -1,4 +1,4 @@
-![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_small_logo.jpg)
+![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_small_logo.png)
 
 ## Zeffiro Interface overview
 
