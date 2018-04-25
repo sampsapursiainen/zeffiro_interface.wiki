@@ -13,7 +13,7 @@ The essential mathematical techniques used in the interface have been reviewed a
 
 ### Interface function
 
-Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. It (current project) can be saved or loaded on a hard disk. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. The main window contains the essential functions needed for mesh and lead field generation and visualizing the results. Additional adjustments can be made via the `Miscellaneous options` dialog box (`Edit` menu) which allows controlling, e.g., smoothing, meshing and plotting parameters. The items of the `Inverse tools` menu enable inversion of the data. 
+Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. It (current project) can be also saved or loaded on a hard disk. The idea is that, this way, the lead field (`zef.L`) and other variables will be easily accessible for the user, so that the interface can be used as a side window in EEG/MEG computations. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. The main window contains the essential functions needed for mesh and lead field generation and visualizing the results. Additional adjustments can be made via the `Miscellaneous options` dialog box (`Edit` menu) which allows controlling, e.g., smoothing, meshing and plotting parameters. The items of the `Inverse tools` menu enable inversion of the data. 
 
 ### GPU capability
 
@@ -25,7 +25,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 **(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
 
-**(3)** Start a project by defining the _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes via the corresponding push-buttons in the main window. Each layer can be fine-tuned through rotation and scaling. 
+**(3)** Start a project by defining the _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes via the corresponding push-buttons in the main window. Each layer can be fine-tuned through rotation and scaling. Any changes to the segmentation, will be automatically committed when starting the mesh generation process and can be also obtained by clicking the `Apply `.  
 
 **(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). The mutual segmentation order of the compartments can be controlled via the `Priority` option.  
 
