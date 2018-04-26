@@ -2,7 +2,7 @@
 
 ## Zeffiro Interface overview
 
-_Zeffiro Interface Forward and Inverse Interface for EEG/MEG Brain Imaging_ (Sampsa Pursiainen © 2018) is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a [time-lapse](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/meg_time_lapse.mp4) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, please contact sampsa.pursiainen@tut.fi. A brief introduction to the essential features of the interface is given below.
+_Zeffiro Interface Forward and Inverse Interface for EEG/MEG Brain Imaging_ (Sampsa Pursiainen © 2018) is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can generate a [time-lapse](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/meg_time_lapse.mp4) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, e.g., to write or test an inversion routine, please contact sampsa.pursiainen@tut.fi. A brief introduction to the essential features of the interface is given below.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
 **Figure 1:** The main window of the interface. 
@@ -13,7 +13,14 @@ The essential mathematical techniques used in the interface have been reviewed a
 
 ### Interface function
 
-Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. It (current project) can be also saved or loaded on a hard disk. This way, the lead field (`zef.L`) and other variables will be easily accessible for the user. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. The main window contains the essential functions needed for mesh and lead field generation and visualizing the results. Additional adjustments can be made via the `Miscellaneous options` dialog box (`Edit` menu) which allows controlling, e.g., smoothing, meshing and plotting parameters. The items of the `Inverse tools` menu enable inversion of the data. 
+Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's base workspace. All the parameters and variables, such as the lead field matrix, measurement data and reconstruction, can be accessed via the zef structure. It (current project) can be also saved or loaded on a hard disk. This way, the lead field and other variables will be easily accessible for the user. The list of most important variables regarding external inverse procedure development is the following: 
+* the lead field matrix `zef.L`,
+* the measurement data `zef.measurements` (a matrix or a cell array with the number of rows and equal to that of `zef.L` and the time steps in the dataset, respectively),
+* source locations `zef.source_locations` (source locations corresponding to the columns of `zef.L`), 
+* source directions `zef.source_direction` (an empty array, if Cartesian orientations are used, meaning that the location/position  xyz, xyz, xyz... for each source location),
+* the reconstruction `zef.reconstruction` (candidate solution for  `zef.L` `zef.reconstruction` = `zef.measurements`). 
+If the 
+Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. The main window contains the essential functions needed for mesh and lead field generation and visualizing the results. Additional adjustments can be made via the `Miscellaneous options` dialog box (`Edit` menu) which allows controlling, e.g., smoothing, meshing and plotting parameters. The items of the `Inverse tools` menu enable inversion of the data. 
 
 ### GPU capability
 
