@@ -82,13 +82,11 @@ The next step is to compute the lead field matrix.
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Ecamples of reconstructions can be found in **Figures 3-6**. 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Ecamples of reconstructions can be found in **Figures 3-5**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A reconstruction produced through a single IAS MAP iteration step (1 mm resolution, 36M elements, 6M nodes, ~1E+05 sources).
 ![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
 **Figure 4:** A reconstruction based on five iteration steps and the model and data of **Figure 3**.
 ![rec_5_vol](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol.png)
-**Figure 5:** The reconstruction of **Figure 4** visualized in the volumetric mesh.
-![rec_1_vol_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
-**Figure 6:** A single step reconstruction visualized  on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~5E+05 sources).
+**Figure 5:** A single step reconstruction visualized  on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~5E+05 sources).
