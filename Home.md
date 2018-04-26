@@ -17,7 +17,7 @@ Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's b
 * the lead field matrix `zef.L`,
 * the measurement data `zef.measurements` (a matrix or a cell array with the number of rows and equal to that of `zef.L` and the time steps in the dataset, respectively),
 * source locations `zef.source_locations` (source locations corresponding to the columns of `zef.L` in the respective order), 
-* source directions `zef.source_direction` (an empty array, if Cartesian orientations are used, meaning that the source location/position for the columns of `zef.L` is given by the following pattern:  location 1, xyz; location 2, xyz; location 3, xyz...),
+* source directions `zef.source_directions` (an empty array, if Cartesian orientations are used, meaning that the source location/position for the columns of `zef.L` is given by the following pattern:  location 1, xyz; location 2, xyz; location 3, xyz...),
 * the reconstruction `zef.reconstruction` (candidate solution for `zef.L` * `zef.reconstruction` = `zef.measurements`). 
 
 The reconstruction can be visualized using the interface.
