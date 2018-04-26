@@ -91,4 +91,4 @@ The next step is to compute the lead field matrix.
 ![rec_5_vol](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_vol.png)
 **Figure 5:** The reconstruction of **Figure 4** visualized in the volumetric mesh.
 ![rec_1_vol_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
-**Figure 6:** A single step reconstruction visualized  on a cutting plane (1 mm resolution, 36M elements, 6M nodes, ~5E+05 sources).
+**Figure 6:** A single step reconstruction visualized  on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~5E+05 sources).
