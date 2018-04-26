@@ -18,7 +18,7 @@ Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's b
 * the measurement data `zef.measurements` (a matrix or a cell array with the number of rows and equal to that of `zef.L` and the time steps in the dataset, respectively),
 * source locations `zef.source_locations` (source locations corresponding to the columns of `zef.L` in the respective order), 
 * source directions `zef.source_direction` (an empty array, if Cartesian orientations are used, meaning that the source location/position for the columns of `zef.L` is given by the following pattern  location 1: xyz; location 2: xyz; location 3: xyz...),
-* the reconstruction `zef.reconstruction` (candidate solution for `zef.L` `zef.reconstruction` = `zef.measurements`). 
+* the reconstruction `zef.reconstruction` (candidate solution for `zef.L` * `zef.reconstruction` = `zef.measurements`). 
 
 The reconstruction can be visualized using the interface. Export functions enable saving separate variables, for example, the lead field matrix which, among other things, enables merging EEG and MEG lead fields for parallel EEG/MEG. The main window contains the essential functions needed for mesh and lead field generation and visualizing the results. Additional adjustments can be made via the `Miscellaneous options` dialog box (`Edit` menu) which allows controlling, e.g., smoothing, meshing and plotting parameters. The items of the `Inverse tools` menu enable inversion of the data. 
 
