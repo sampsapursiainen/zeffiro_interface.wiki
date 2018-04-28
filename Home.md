@@ -28,8 +28,8 @@ The current version also allows using a graphics card (GPU) to speed up the mesh
 
 Reference computation times for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and 0.5M sources obtained with Lenovo P910 ThinkStation, CPU 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and GPU 2 x NVIDIA Quadro P6000 (RAM 24 GB):   
 * Segmentation 1329 s,
-* Leadfield EEG (128 electrodes) 2362 s (with relative residual 1e-06), 
-* Leadfield MEG (154 magnetometers) 4826 s (with relative residual 1e-06),
+* Leadfield EEG (128 electrodes) 2362 s (relative residual 1E-06), 
+* Leadfield MEG (154 magnetometers) 4826 s (relative residual 1E-06),
 * Source Interpolation 212 S.
 
 ## Creating a 3D finite element mesh
