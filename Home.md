@@ -26,10 +26,10 @@ The reconstruction can be visualized using the interface. For creating a new inv
 
 The current version also allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16 / 32GB RAM for EEG / MEG, respectively, together with a GPU with at least 4GB RAM. The GPU is set by default to a moderate parallelization level. The level of parallelization and, thereby, the GPU performance can be controlled via the _ParallelVectors_ parameter (default 50) which can be set in the _zeffiro_interface.ini_ file (the larger the value the higher the memory consumption). The GPU device number can be set in the same file. If a GPU cannot be applied, then it is recommendable to use a considerably lower number of parallel vectors, for example five. While running the interface, the GPU device can be set in the `Miscellaneous options` dialog box of the `Edit` menu.
 
-Reference computation times for 1 mm resolution mesh with 36 million elements, 6 million nodes and 0.5 million sources obtained with Lenovo P910 ThinkStation, CPU 2 x Intel Xeon E5-2697Av4 (RAM 256 GB), GPU, and 2 x NVIDIA Quadro P6000 (RAM 24 GB):   
+Reference computation times for 1 mm resolution mesh with 36M elements, 6M nodes and 0.5M sources obtained with Lenovo P910 ThinkStation, CPU 2 x Intel Xeon E5-2697Av4 (RAM 256 GB), GPU, and 2 x NVIDIA Quadro P6000 (RAM 24 GB):   
 * Segmentation 1329 s,
-* Leadfield EEG (128 electrodes) 2362 s, 
-* Leadfield MEG (154 magnetometers) 4826 s,
+* Leadfield EEG (128 electrodes) 2362 s (with relative residual 1e-06), 
+* Leadfield MEG (154 magnetometers) 4826 s (with relative residual 1e-06),
 * Source Interpolation 212 S.
 
 ## Creating a 3D finite element mesh
@@ -62,7 +62,7 @@ The next step is to compute the lead field matrix.
 
 **(1)** Start by choosing the lead field type (EEG or MEG) in the `Imaging method` drop-down list. 
 
-**(2)** Give the desired number of sources in the `Source count` box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example 1E+05 or above, especially, if a high resolution is used. 
+**(2)** Give the desired number of sources in the `Source count` box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter compartment. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example  0.1M or above, especially, if a high resolution is used. 
 
 **(3)** Choose in the `Source directions` drop-down list whether the source orientations will be Cartesian or  mesh-based. In the latter case, the virtually random orientations of the FE basis functions will be used. The mesh-based sources constitute very precise dipole approximations and can, therefore, help to improve the inversion accuracy, depending on the applied inverse approach  ([Miinalainen and Pursiainen, 2017](https://link.springer.com/chapter/10.1007%2F978-981-10-5122-7_266)).
 
@@ -91,8 +91,8 @@ The next step is to compute the lead field matrix.
 **(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Ecamples of reconstructions can be found in **Figures 3-5**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
-**Figure 3:** A reconstruction produced through a single IAS MAP iteration step (1 mm resolution, 36M elements, 6M nodes, ~0.1 M sources).
+**Figure 3:** A reconstruction produced through a single IAS MAP iteration step (1 mm resolution, 36M elements, 6M nodes, ~0.1M sources).
 ![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
 **Figure 4:** A reconstruction based on five iteration steps and the model and data of **Figure 3**.
 ![rec_1_vol_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
-**Figure 5:** A single step reconstruction visualized on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~0.5 M sources).
+**Figure 5:** A single step reconstruction visualized on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~0.5M sources).
