@@ -20,7 +20,7 @@ Zeffiro Interface creates a single data structure (_struct_) `zef` in Matlab's b
 * source directions `zef.source_directions` (an empty array, if Cartesian orientations are used, meaning that the source location/position for the columns of `zef.L` is given by the following pattern:  location 1, xyz; location 2, xyz; location 3, xyz...),
 * the reconstruction `zef.reconstruction` (candidate solution for `zef.L` * `zef.reconstruction` = `zef.measurements`). 
 
-The reconstruction can be visualized using the interface. **Hint:** For creating a new inversion tools menu item, one needs a .fig file and two .m files for initializing and updating the parameters. New items will be welcomed and appreciated.
+The reconstruction can be visualized using the interface. For creating a new inversion tools menu item, one needs a .fig file and two .m files for initializing and updating the parameters. 
 
 ### GPU capability
 
