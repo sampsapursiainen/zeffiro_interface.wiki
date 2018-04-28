@@ -32,7 +32,7 @@ The following reference computation times:
 * leadfield MEG 4826 s (154 magnetometers, relative residual 1E-06),
 * source Interpolation 212 S,
 
-were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation, CPU 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and GPU 2 x NVIDIA Quadro P6000 (RAM 24 GB).
+were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation equipped with 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and 2 x NVIDIA Quadro P6000 (RAM 24 GB).
 
 ## Creating a 3D finite element mesh
 
