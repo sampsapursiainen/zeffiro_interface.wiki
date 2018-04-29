@@ -28,8 +28,8 @@ The current version also allows using a graphics card (GPU) to speed up the mesh
 
 The following reference computation times:
 * mesh generation 1329 s,
-* leadfield EEG 2362 s (128 electrodes, relative residual 1E-06), 
-* leadfield MEG 4826 s (154 magnetometers, relative residual 1E-06),
+* EEG leadfield 2362 s (128 electrodes, relative residual 1E-06), 
+* MEG leadfield 4826 s (154 magnetometers, relative residual 1E-06),
 * source Interpolation 212 S,
 
 were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation equipped with 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and 2 x NVIDIA Quadro P6000 (RAM 24 GB).
