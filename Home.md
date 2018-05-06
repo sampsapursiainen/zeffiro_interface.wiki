@@ -35,8 +35,8 @@ The following reference computation times:
 were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation equipped with 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and 2 x NVIDIA Quadro P6000 (RAM 24 GB).
 
 ## Creating a 3D finite element mesh
-
-An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows:
+ 
+An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/kiheprM_tUY)):
 
 **(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
 
@@ -62,7 +62,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 ## Lead field matrix
 
-The next step is to compute the lead field matrix. 
+The next step is to compute the lead field matrix (see also the [video](https://youtu.be/kiheprM_tUY)). 
 
 **(1)** Start by choosing the lead field type (EEG or MEG) in the `Imaging method` drop-down list. 
 
