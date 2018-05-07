@@ -2,7 +2,7 @@
 
 ## Zeffiro Interface overview
 
-_Zeffiro Forward and Inverse Interface for EEG/MEG Brain Imaging_ (Sampsa Pursiainen © 2018) is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can create a time-lapse ([time-lapse 1](https://youtu.be/kXKF95B3usY), [time-lapse 2](https://youtu.be/EfvKWx-6NeM)) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, e.g., to write or test an inversion routine, please contact sampsa.pursiainen@tut.fi. A brief introduction to the essential features of the interface is given below. See also the introductory  [examples](https://www.youtube.com/watch?v=kiheprM_tUY) in YouTube. 
+_Zeffiro Forward and Inverse Interface for EEG/MEG Brain Imaging_ (Sampsa Pursiainen © 2018) is an open source code package constituting a simple tool for finite element (FE) based EEG and MEG forward and inverse simulations. With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can create a time-lapse ([time-lapse 1](https://youtu.be/kXKF95B3usY), [time-lapse 2](https://youtu.be/EfvKWx-6NeM)) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, e.g., to write or test an inversion routine, please contact sampsa.pursiainen@tut.fi. A brief introduction to the essential features of the interface is given below. See also the introductory  [examples](https://youtu.be/9Hqo5yiz_RI) in YouTube. 
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
 **Figure 1:** The main window of the interface. 
@@ -36,7 +36,7 @@ were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes
 
 ## Creating a 3D finite element mesh
  
-An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/kiheprM_tUY)):
+An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/9Hqo5yiz_RI)):
 
 **(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
 
@@ -62,7 +62,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 ## Lead field matrix
 
-The next step is to compute the lead field matrix (see also the [video](https://youtu.be/kiheprM_tUY)). 
+The next step is to compute the lead field matrix (see also the [video](https://youtu.be/9Hqo5yiz_RI)). 
 
 **(1)** Start by choosing the lead field type (EEG or MEG) in the `Imaging method` drop-down list. 
 
