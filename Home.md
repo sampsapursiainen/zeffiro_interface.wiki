@@ -101,7 +101,7 @@ The next step is to compute the lead field matrix (see also the [video](https://
 ![rec_1_vol_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
 **Figure 5:** A single step reconstruction visualized on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~0.5M sources).
 
-## EIT lead field 
+## EIT inversion
 
 Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here ring electrode model) which can be obtained in the interface by including the outer and inner circle radii for a ring electrode in millimeters and the contact impedance in Ohms for each electrode in the electrode point file in which each line should be of the form [x_coord y_coord z_coord outer_radius inner_radius impedance] with (x_coord, y_coord, z_coord) specifying the center point of the electrode. Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT can be computed using the same inversion routines as for EEG/MEG.
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
