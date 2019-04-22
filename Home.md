@@ -96,9 +96,9 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 **Figure 3:** A reconstruction produced through a single IAS MAP iteration step (1 mm resolution, 36M elements, 6M nodes, ~0.1M sources).
-![rec_5_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
+![rec_1_vol_ccut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
 **Figure 4:** A reconstruction based on five iteration steps and the model and data of **Figure 3**.
-![rec_1_vol_cut](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
+![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
 **Figure 5:** A single step reconstruction visualized on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~0.5M sources).
 
 ## EIT inversion
