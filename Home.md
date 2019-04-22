@@ -2,13 +2,17 @@
 
 ## Zeffiro Interface overview
 
-_Zeffiro Forward and Inverse Interface for Electromagnetic Brain Imaging_ (Sampsa Pursiainen © 2018) is an open source code package constituting a simple tool for finite element (FE) based forward and inverse simulations in EEG/MEG and other applications, for example, Electrical Impedance Tomography (EIT).  With Zeffiro, one can segment a realistic multilayer geometry and generate a finite element mesh, if triangular surface grids (in ASCII DAT file format) are available. As a special feature one can create a time-lapse ([time-lapse 1](https://youtu.be/kXKF95B3usY), [time-lapse 2](https://youtu.be/EfvKWx-6NeM)) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). The name Zeffiro is Italian for 'a gentle breeze'. If you are interested to develop the package, e.g., to write or test an inversion routine, please contact sampsa.pursiainen@tut.fi. A brief introduction to the essential features of the interface is given below. See also the introductory  [examples](https://youtu.be/9Hqo5yiz_RI) in YouTube. 
+_Zeffiro Interface_ (ZI), Sampsa Pursiainen © 2018, is an open source code package constituting an accessible tool for finite element (FE) based forward and inverse simulations in EEG/MEG and can be used also in other bioelectromagnetical imaging applications targeting the brain. With ZI, one can segment a realistic multilayer geometry and generate a multi-compartment FE mesh, if triangular surface grids (in ASCII DAT file format) are available. A suitable surface segmentation can be produced, for example, with the [FreeSurfer](https://surfer.nmr.mgh.harvard.edu) software suite (Copyright © FreeSurfer, 2013). ZI allows also importing a parcellation created with FreeSurfer to enable distinguishing different brain regions and, thereby, analysing the connectivity of the brain function over a time series. Different compartments can be defined as active, allowing the analysis of the sub-cortical strucures. In each compartment, the orientation of the activity can be either normally constrained or unconstrained. The main routines of ZI can be accelerated significantly in a computer equipped with a graphics computing unit (GPU). It is especially recommendable to perform the forward simulation process, i.e., to generate the FE mesh, the lead field matrix and to interpolate between different point sets, utilizing a GPU. After the forward simulation phase, the model can be processed also without GPU acceleration. 
+
+Examples of time-lapses created with ZI can be found ([time-lapse 1](https://youtu.be/kXKF95B3usY), [time-lapse 2](https://youtu.be/EfvKWx-6NeM)) of inverse estimates for a given data sequence. The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). Zeffiro is Italian for 'a gentle breeze' referring to the user-friendliness of ZI (Zeffiro is also Sampsa's uncle's Italian high-end road bicycle). In case any questions arise or there is  an interest to develop the package, e.g., to write or test an inversion routine, please feel free to ask anything, preferably by email sampsa.pursiainen@tuni.fi. ZI current has a plugin functionality which allows one to add more components easily. A brief introduction to the essential features of the interface can be found below. 
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
-**Figure 1:** The main window of the interface. 
 
-### Mathematical methodology: Current preserving source model and hierarchical Bayesian MAP estimation
+**Figure 1:** A screenshot of the interface with figure, parcellation and option tools opened. 
 
+### Mathematical methodology: Current preserving source model and hierarchical Bayesian MAP estimation 
+
+A preprint of the interface is available in [arXiv](https://arxiv.org/abs/1811.07717)
 The essential mathematical techniques used in the interface have been reviewed and validated in ([Miinalainen et al., 2019](https://www.sciencedirect.com/science/article/pii/S1053811918307523) and [Pursiainen, 2012](http://iopscience.iop.org/article/10.1088/0266-5611/28/6/065013/meta)). The present FE approach is based on a current preserving source model in which the primary current distribution of the neural activity is modeled via vector valued and divergence conforming FE basis functions. The most well-known example of those is the linear Whitney (Raviart-Thomas) function. The earliest applications of these to EEG/MEG can be  found in the dissertation works [Tanzer, 2005](http://lib.tkk.fi/Diss/2006/isbn9512280914/) and [Pursiainen, 2008](http://lib.tkk.fi/Diss/2008/isbn9789512296804/). The current preserving basis functions can be interpreted as dipolar sources ([Pursiainen et al., 2011](http://iopscience.iop.org/article/10.1088/0266-5611/27/4/045003/meta)) which form a piecewise continuous vector field in the brain. In comparison to the classical (monopolar) FE source modeling techniques, the current preserving approach provides a comparable and even superior performance for dipole approximation. The present technique combines linear (face-intersecting) and quadratic (edgewise) H(div) basis functions via the _Position Based Optimization (PBO)_ method ([Bauer et al., 2015](https://ieeexplore.ieee.org/abstract/document/7115102/)) and the 10-source stencil in which 4 face and 6 edge functions are applied for each tetrahedron containing a source ([Pursiainen et al., 2016](http://iopscience.iop.org/article/10.1088/0031-9155/61/24/8502/meta)). Alternatively, the linear Whitney functions, i.e., a 4-source stencil (4 face functions) can be applied for lower memory consumption. The hierarchical Bayesian (_maximum a posteriori_) reconstruction approach utilized in the inversion was introduced in ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)) and applied for a realistic head model, e.g., in ([Lucka et al., 2012](https://www.sciencedirect.com/science/article/pii/S1053811912003989)).
 
 ### Interface structure and function
@@ -47,6 +51,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 **(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 2**). The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Cutting plane` check box will add a cutting plane. The drop-down menu `Visualization` should be set to `Sigma`, meaning that the surface structure of the volume conductor model is examined. 
 
 ![Surface meshes](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png)
+
 **Figure 2:** Triangular surface meshes cut by a horizontal plane. Sensor (electrode) locations are shown by the black dots.
 
 **(6)** After defining the surface segmentation, the volumetric (tetrahedral) FE mesh can be generated by pressing the `Volume mesh` button. The mesh resolution (tetrahedron size) can be defined via the `Mesh resolution`. If the `Mesh smoothing` box is checked, the surfaces can be smoothed by some amount, increasing the smoothness of the lead field. The `Smoothing strength` value controls the smoothing strength (the larger value the stronger smoothing). Once  the FE mesh has been generated, the conductivity values can be updated, if needed, by pressing the `Update sigma` button.
@@ -58,6 +63,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 **Note:** When segmenting models with thin layers (e.g., skull, scalp and grey matter), it is preferable to set `Meshing accuracy` to one in order to achieve the best possible perfomance. Using a value between 0 and 1 will speed up the segmentation process, but can also reduce the quality of the outcome for thin layers. The default value is 0.1.
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
+
 **Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution (36M tetrahedra, 6M nodes) obtained based on the  surface mesh of **Figure 2**.
 
 ## Lead field matrix
@@ -95,10 +101,13 @@ The next step is to compute the lead field matrix (see also the [video](https://
 **(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Ecamples of reconstructions can be found in **Figures 3-5**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
+
 **Figure 3:** A reconstruction produced through a single IAS MAP iteration step (1 mm resolution, 36M elements, 6M nodes, ~0.1M sources).
-![rec_1_vol_ccut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_5_surf.png)
+![rec_1_vol_cut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_1.png)
+
 **Figure 4:** A reconstruction based on five iteration steps and the model and data of **Figure 3**.
-![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
+![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_2.png)
+
 **Figure 5:** A single step reconstruction visualized on plane cutting the volumetric mesh (1 mm resolution, 36M elements, 6M nodes, ~0.5M sources).
 
 ## EIT inversion
