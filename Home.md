@@ -8,7 +8,7 @@ Examples of time-lapses created with ZI can be found ([time-lapse 1](https://you
 
 ![Zeffiro Interface](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
 
-**Figure 1:** A screenshot of the interface with figure, mesh, parcellation and option tools opened. 
+**Figure 1:** A screenshot of the interface with figure, mesh, parcellation, and option tools opened. 
 
 ### Mathematical methodology: Divergence conforming source model and hierarchical Bayesian MAP estimation 
 
