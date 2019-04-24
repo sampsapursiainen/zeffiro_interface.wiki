@@ -118,4 +118,4 @@ Choosing EIT as the imaging method in the main panel, Zeffiro allows computing a
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
 
-**Figure 6:** The main window in the EIT mode.  
+**Figure 6:** ZI in the EIT mode.  
