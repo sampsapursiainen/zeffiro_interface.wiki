@@ -84,7 +84,7 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 ## Make all
 
-By pressing the `Make all` button, the mesh and lead field matrix generation routines will be performed sequentially. 
+The `Make all` button will run the FE mesh and lead field matrix generation routines together with the LF source interpolation procedure, allowing one to perform the whole forward simulation process with a single click. The simplest way to obtain a forward simulation with ZI is to run `Make all` after  importing a segmentation as a set of ASCII files. 
 
 ## Inverse computations (IAS MAP estimation)
 
