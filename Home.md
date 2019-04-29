@@ -179,7 +179,7 @@ In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A pa
 
 ![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
 
-**Figure 7:** Parcellation interpolated on the brain model.  
+**Figure 7:** Parcellation interpolated on a 1 mm resolution brain model.  
 
 ## Sensor models 
 
