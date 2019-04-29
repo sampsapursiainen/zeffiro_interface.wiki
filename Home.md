@@ -138,15 +138,9 @@ the first one counts. The parcellation tool will distinguish the meshes
 merged into a single compartment displaying them as part 1, 2, etc. in
 the respective order.
 
-The segmentation list starts after the header and can be edited freely by
-the user. 
+## Parcellation tool 
 
-outer_skin, scalp, 1, 0.33, 0, 0, Scalp, 0, DAT \\
-outer_skull, skull, 1, 0.0064, 0, 0, Skull, 0, DAT \\
-inner_skull, csf, 1, 1.79, 0, 0, Cerebrospinal fluid, 0, DAT \\
-lh_pial, grey_matter, 1, 0.33, 0, 1, Grey matter, 0, ASC \\
-rh_pial, grey_matter, 1, 0.33, 0, 1, Grey matter, 0, ASC
-cem_electrodes, sensor_points, 0, 0, 0, 0, 0, 0, 0
+A mesh imported from FreeSurfer can be equipped with a parcellation by selecting. 
 
 ## Inverse computations (IAS MAP estimation)
 
