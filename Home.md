@@ -90,7 +90,7 @@ The `Make all` button will run the FE mesh and lead field matrix generation rout
 
 ZI allows one to import a surface segmentation consisting of a set of ASCII files. 
 For importing, the import fole (.ZEF) file should be placed in the folder containing 
-the segmentation and opened via the menu item 'Import segmentation from folder (ASCII)'. 
+the segmentation and opened via the menu item ´Import ASCII segmentation from folder´. 
 The filescan be either DAT files containing either points or triangles, or ASC
 files exported from the FreeSurfer Software Suite.
 
