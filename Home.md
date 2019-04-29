@@ -141,10 +141,10 @@ the respective order.
 The segmentation list starts after the header and can be edited freely by
 the user. 
 
-outer_skin, scalp, 1, 0.33, 0, 0, Scalp, 0, DAT
-outer_skull, skull, 1, 0.0064, 0, 0, Skull, 0, DAT
-inner_skull, csf, 1, 1.79, 0, 0, Cerebrospinal fluid, 0, DAT
-lh_pial, grey_matter, 1, 0.33, 0, 1, Grey matter, 0, ASC
+outer_skin, scalp, 1, 0.33, 0, 0, Scalp, 0, DAT \\
+outer_skull, skull, 1, 0.0064, 0, 0, Skull, 0, DAT \\
+inner_skull, csf, 1, 1.79, 0, 0, Cerebrospinal fluid, 0, DAT \\
+lh_pial, grey_matter, 1, 0.33, 0, 1, Grey matter, 0, ASC \\
 rh_pial, grey_matter, 1, 0.33, 0, 1, Grey matter, 0, ASC
 cem_electrodes, sensor_points, 0, 0, 0, 0, 0, 0, 0
 
