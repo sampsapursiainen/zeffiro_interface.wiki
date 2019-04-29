@@ -138,10 +138,6 @@ the first one counts. The parcellation tool will distinguish the meshes
 merged into a single compartment displaying them as part 1, 2, etc. in
 the respective order.
 
-## Parcellation tool 
-
-A mesh imported from FreeSurfer can be equipped with a parcellation by selecting. 
-
 ## Inverse computations (IAS MAP estimation)
 
 **(1)** Import data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments. 
@@ -158,25 +154,40 @@ A mesh imported from FreeSurfer can be equipped with a parcellation by selecting
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Example visualizations can be found in **Figures 5-7**. 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Example visualizations can be found in **Figures 3-5**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 
-**Figure 5:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized on the pial surface of the original segmentation. 
+**Figure 3:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized on the pial surface of the original segmentation. 
 
 ![rec_1_vol_cut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_1.png)
 
-**Figure 6:** The reconstruction of **Figure 3** visualized on the volumetric FE mesh (1 mm resolution) with an axial cut on the top. 
+**Figure 4:** The reconstruction of **Figure 3** visualized on the volumetric FE mesh (1 mm resolution) with an axial cut on the top. 
 
 ![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_2.png)
 
-**Figure 7:** The reconstruction of **Figure 3** visualized on FE mesh with a deeper axial cut together with a coronal cut. The lateral ventricles are also visible.  
+**Figure 5:** The reconstruction of **Figure 3** visualized on FE mesh with a deeper axial cut together with a coronal cut. The lateral ventricles are also visible.  
+
+## Parcellation tool 
+
+In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the ´Parcellation tool´. A colortable and points (labels) produced by FreeSurfer can be imported via ´Colortable´ and ´Points´ buttons. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the ´Segmentation´ button. After importing, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing ´Interpolate´. The intepolated regions can be visualized on the brain (Figure 7) by selecting the option ´Parcellation´ for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be ´Active´ (Figure 6). 
+´Time series´ will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results can be plotted by pressing ´Plot´ (Figure 1).
+
+![parcellation_tool](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_tool.png)
+
+**Figure 6:** Parcellation tool in the ´Active´ mode.  
+
+![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
+
+**Figure 7:** Parcellation interpolated on the brain model.  
 
 ## Sensor models 
 
 ZI allows using electrodes, magnetometers and magnetic field gradiometers as the sensors. A  cap of N electrodes can be defined with a file containing an N-by-3 array of points. Defining a set of N magnetometers will necessitate defining an additional N-by-3 array representing the sensor orientations. Further, a set of N gradiometers can be defined via N-by-6 array in which the the first three columns correspond to the measurement orientations and the following three to the directions in which the gradient is taken. 
 
 In addition to the classical point electrodes, ZI allows one to use also the complete electrode model (CEM). A file defining N CEM electrodes will need to include an N-by-6 array in which the first three columns define the points and the following two the outer and inner circle radii of a ring electrode in millimeters and the last one thecontact impedance in Ohms. That is,  each line should be of the form `[x_coord y_coord z_coord outer_radius inner_radius impedance]` with (`x_coord`, `y_coord`, `z_coord`) specifying the center point of the electrode.
+
+
 
 ## EIT inversion
 
