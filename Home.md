@@ -82,6 +82,10 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 **(6)** Once the lead field matrix has been computed, it is a good idea to save the project. 
 
+## Make all
+
+By pressing the `Make all` button, the mesh and lead field matrix generation routines will be performed sequentially. 
+
 ## Inverse computations (IAS MAP estimation)
 
 **(1)** Import data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments. 
