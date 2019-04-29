@@ -158,24 +158,30 @@ A mesh imported from FreeSurfer can be equipped with a parcellation by selecting
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Example visualizations can be found in **Figures 3-5**. 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Example visualizations can be found in **Figures 5-7**. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 
-**Figure 3:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized on the pial surface of the original segmentation. 
+**Figure 5:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized on the pial surface of the original segmentation. 
 
 ![rec_1_vol_cut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_1.png)
 
-**Figure 4:** The reconstruction of **Figure 3** visualized on the volumetric FE mesh (1 mm resolution) with an axial cut on the top. 
+**Figure 6:** The reconstruction of **Figure 3** visualized on the volumetric FE mesh (1 mm resolution) with an axial cut on the top. 
 
 ![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_2.png)
 
-**Figure 5:** The reconstruction of **Figure 3** visualized on FE mesh with a deeper axial cut together with a coronal cut. The lateral ventricles are also visible.  
+**Figure 7:** The reconstruction of **Figure 3** visualized on FE mesh with a deeper axial cut together with a coronal cut. The lateral ventricles are also visible.  
+
+## Sensor models 
+
+ZI allows using electrodes, magnetometers and magnetic field gradiometers as the sensors. A  cap of N electrodes can be defined with a file containing an N-by-3 array of points. Defining a set of N magnetometers will necessitate defining an additional N-by-3 array representing the sensor orientations. Further, a set of N gradiometers can be defined via N-by-6 array in which the the first three columns correspond to the measurement orientations and the following three to the directions in which the gradient is taken. 
+
+In addition to the classical point electrodes, ZI allows one to use also the complete electrode model (CEM). A file defining N CEM electrodes will need to include an N-by-6 array in which the first three columns define the points and the following two the outer and inner circle radii of a ring electrode in millimeters and the last one thecontact impedance in Ohms. That is,  each line should be of the form `[x_coord y_coord z_coord outer_radius inner_radius impedance]` with (`x_coord`, `y_coord`, `z_coord`) specifying the center point of the electrode.
 
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here ring electrode model) which can be obtained in the interface by including the outer and inner circle radii for a ring electrode in millimeters and the contact impedance in Ohms for each electrode in the electrode point file in which each line should be of the form `[x_coord y_coord z_coord outer_radius inner_radius impedance]` with (`x_coord`, `y_coord`, `z_coord`) specifying the center point of the electrode. Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
 
-**Figure 6:** ZI in the EIT mode.  
+**Figure 8:** ZI in the EIT mode.  
