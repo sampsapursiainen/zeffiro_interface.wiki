@@ -170,16 +170,12 @@ the respective order.
 
 ## Parcellation tool 
 
-In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the ´Parcellation tool´. A colortable and points (labels) produced by FreeSurfer can be imported via ´Colortable´ and ´Points´ buttons. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the ´Segmentation´ button. After importing, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing ´Interpolate´. The intepolated regions can be visualized on the brain (Figure 7) by selecting the option ´Parcellation´ for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be ´Active´ (Figure 6). 
+In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the ´Parcellation tool´. A colortable and points (labels) produced by FreeSurfer can be imported via ´Colortable´ and ´Points´ buttons. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the ´Segmentation´ button. After importing, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing ´Interpolate´. The intepolated regions can be visualized on the brain  by selecting the option ´Parcellation´ for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be ´Active´ (Figure 6). 
 ´Time series´ will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results, e.g., correlation, can be plotted by pressing ´Plot´ (Figure 1).
 
 ![parcellation_tool](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_tool.png)
 
 **Figure 6:** Parcellation tool in the ´Active´ mode.  
-
-![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
-
-**Figure 7:** Parcellation interpolated on a 1 mm resolution brain model.  
 
 ## Sensor models 
 
@@ -191,8 +187,8 @@ In addition to the classical point electrodes, ZI allows one to use also the com
 
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 7) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
 
-**Figure 8:** ZI in the EIT mode.  
+**Figure 7:** ZI in the EIT mode.  
