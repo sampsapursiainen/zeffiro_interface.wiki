@@ -177,6 +177,10 @@ In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A pa
 
 **Figure 6:** Parcellation tool in the ´Active´ mode.  
 
+![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
+
+**Figure 6:** A parcellation interpolated on a 1 mm brain model and visualized with the ´Parcellation´ option (for colormap and visualization type).  
+
 ## Sensor models 
 
 ZI allows using electrodes, magnetometers and magnetic field gradiometers as the sensors. A  cap of N electrodes can be defined with a file containing an N-by-3 array of points. Defining a set of N magnetometers will necessitate defining an additional N-by-3 array representing the sensor orientations. Further, a set of N gradiometers can be defined via N-by-6 array in which the the first three columns correspond to the measurement orientations and the following three to the directions in which the gradient is taken. 
@@ -187,8 +191,8 @@ In addition to the classical point electrodes, ZI allows one to use also the com
 
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 7) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 8) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
 
-**Figure 7:** ZI in the EIT mode.  
+**Figure 8:** ZI in the EIT mode.  
