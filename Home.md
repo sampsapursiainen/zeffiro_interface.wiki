@@ -90,7 +90,7 @@ The `Make all` button will run the FE mesh and lead field matrix generation rout
 
 ZI allows one to import a surface segmentation consisting of a set of ASCII files. 
 For importing, the import fole (.ZEF) file should be placed in the folder containing 
-the segmentation and opened via the menu item ´Import ASCII segmentation from folder´. 
+the segmentation and opened via the menu item `Import ASCII segmentation from folder`. 
 The filescan be either DAT files containing either points or triangles, or ASC
 files exported from the FreeSurfer Software Suite.
 
@@ -170,16 +170,16 @@ the respective order.
 
 ## Parcellation tool 
 
-In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the ´Parcellation tool´. A colortable and points (labels) produced by FreeSurfer can be imported via ´Colortable´ and ´Points´ buttons. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the ´Segmentation´ button. After importing, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing ´Interpolate´. The intepolated regions can be visualized on the brain  by selecting the option ´Parcellation´ for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be ´Active´ (Figure 6). 
-´Time series´ will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results, e.g., correlation, can be plotted by pressing ´Plot´ (Figure 1). In the ´Options´ menu, one can select whether a point-wise value or a quantile taken over a region is considered. 
+In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the `Parcellation tool`. A colortable and points (labels) produced by FreeSurfer can be imported via `Colortable` and `Points` buttons. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the `Segmentation` button. After importing, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing `Interpolate`. The intepolated regions can be visualized on the brain  by selecting the option `Parcellation` for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be `Active` (Figure 6). 
+`Time series` will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results, e.g., correlation, can be plotted by pressing `Plot` (Figure 1). In the `Options` menu, one can select whether a point-wise value or a quantile taken over a region is considered. 
 
 ![parcellation_tool](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_tool.png)
 
-**Figure 6:** Parcellation tool in the ´Active´ mode.  
+**Figure 6:** Parcellation tool in the `Active` mode.  
 
 ![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
 
-**Figure 6:** A parcellation interpolated on a 1 mm brain model and visualized with the ´Parcellation´ option (for colormap and visualization type).  
+**Figure 6:** A parcellation interpolated on a 1 mm brain model and visualized with the `Parcellation` option (for colormap and visualization type).  
 
 ## Sensor models 
 
