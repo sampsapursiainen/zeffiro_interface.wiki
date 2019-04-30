@@ -179,7 +179,11 @@ In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A pa
 
 ![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
 
-**Figure 6:** A parcellation interpolated on a 1 mm brain model and visualized with the `Parcellation` option (for colormap and visualization type).  
+**Figure 7:** A parcellation interpolated on a 1 mm brain model and visualized with the `Parcellation` option (for colormap and visualization type).  
+
+![parcellation_correlation](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_correlation.png)
+
+**Figure 8:** `Time series` correlation calculated for the selected brain regions after reconstructing the brain activity.  
 
 ## Sensor models 
 
@@ -187,12 +191,10 @@ ZI allows using electrodes, magnetometers and magnetic field gradiometers as the
 
 In addition to the classical point electrodes, ZI allows one to use also the complete electrode model (CEM). A file defining N CEM electrodes will need to include an N-by-6 array in which the first three columns define the points and the following two the outer and inner circle radii of a ring electrode in millimeters and the last one thecontact impedance in Ohms. That is,  each line should be of the form `[x_coord y_coord z_coord outer_radius inner_radius impedance]` with (`x_coord`, `y_coord`, `z_coord`) specifying the center point of the electrode.
 
-
-
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 8) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 9) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
 
-**Figure 8:** ZI in the EIT mode.  
+**Figure 9:** ZI in the EIT mode.  
