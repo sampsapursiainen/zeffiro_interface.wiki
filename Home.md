@@ -191,7 +191,7 @@ ZI allows using electrodes, magnetometers and magnetic field gradiometers as the
 
 In addition to the classical point electrodes, ZI allows one to use also the complete electrode model (CEM). A file defining N CEM electrodes will need to include an N-by-6 array in which the first three columns define the points and the following two the outer and inner circle radii of a ring electrode in millimeters and the last one thecontact impedance in Ohms. That is,  each line should be of the form `[x_coord y_coord z_coord outer_radius inner_radius impedance]` with (`x_coord`, `y_coord`, `z_coord`) specifying the center point of the electrode.
 
-![parcellation_correlation](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_correlation.png)
+![cem_electrodes](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/cem_electrodes.png)
 
 **Figure 9:** A head model with CEM ring electrodes attached on the skin. 
 
