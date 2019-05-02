@@ -6,7 +6,7 @@ _Zeffiro Interface_ (ZI), Copyright © Sampsa Pursiainen, 2018, is an open sourc
 
 The code utilizes the  Matlab R2018a platform (The MathWorks, Inc.). Zeffiro is Italian for 'a gentle breeze' referring to the user-friendliness of ZI (Zeffiro is also Sampsa's uncle's Italian high-end road bicycle). ZI current has a plugin functionality which allows one to add more components easily. A brief introduction to the essential features of the interface can be found below. 
 
-In case any questions arise or there is  an interest to develop the package, e.g., to write or test an inversion routine, please feel free to ask anything, preferably by email to sampsa.pursiainen(at)iki.fi or sampsa.pursiainen(at)tuni.fi. 
+In case any questions arise or there is  an interest to develop the package, e.g., to write or test an inversion routine, please feel free to ask anything, e.g., by email sampsa.pursiainen(at)iki.fi or sampsa.pursiainen(at)tuni.fi. 
 
 ![Zeffiro Interface](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/aivokuva.png)
 
