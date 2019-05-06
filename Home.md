@@ -1,8 +1,6 @@
 ![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_small_logo.png)
 
-## New
 
-See the [YouTube](https://youtu.be/1FeVPIA0eJE) video for quick examples.
 
 ## Zeffiro Interface overview
 
