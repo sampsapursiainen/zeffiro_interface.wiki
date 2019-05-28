@@ -209,6 +209,6 @@ Choosing EIT as the imaging method in the main panel, Zeffiro allows computing a
 
 **Figure 10:** A conductivity distribution including a synthetic anomaly (15 mm hemorrhage) which is depicted by the grey sphere. 
 
-![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit_rec.png)
+![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit_reconstruction.png)
 
 **Figure 10:** An EIT reconstruction of the synthetic anomaly (hemorrhage).  
