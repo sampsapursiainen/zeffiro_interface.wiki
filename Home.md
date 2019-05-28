@@ -203,8 +203,12 @@ In addition to the classical point electrodes, ZI allows one to use also the com
 
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figure 10) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figures 10 and 11) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
-![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit.png)
+![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit_rec.png)
 
-**Figure 10:** ZI in the EIT mode.  
+**Figure 10:** A conductivity distribution including a synthetic anomaly (15 mm hemorrhage) which is depicted by the grey sphere. 
+
+![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit_rec.png)
+
+**Figure 10:** An EIT reconstruction of the synthetic anomaly (hemorrhage).  
