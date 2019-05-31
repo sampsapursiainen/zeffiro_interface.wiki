@@ -25,7 +25,7 @@ ZI creates a single data structure (_struct_) `zef` in Matlab's base workspace. 
 * the lead field matrix `zef.L`,
 * the measurement data `zef.measurements` (a matrix or a cell array with the number of rows and equal to that of `zef.L` and the time steps in the dataset, respectively),
 * source locations `zef.source_positions` (source positions corresponding to the columns of `zef.L` in the respective order), 
-* source directions `zef.source_directions` (an empty array, if Cartesian orientations are used, meaning that the source location/position for the columns of `zef.L` is given by the following pattern:  position 1, xyz; position 2, xyz; position 3, xyz...),
+* source directions `zef.source_directions` (an empty array, if Cartesian orientations are used, meaning that the source position/orientation pair for the columns of `zef.L` is given by the following pattern:  position 1, xyz; position 2, xyz; position 3, xyz...),
 * the reconstruction `zef.reconstruction` (candidate solution for `zef.L` * `zef.reconstruction` = `zef.measurements`). 
 
 The reconstruction can be visualized using the interface. For creating a new inversion tools menu item, one needs a .fig file and two .m files for initializing and updating the parameters. New items will be welcome and appreciated.  
