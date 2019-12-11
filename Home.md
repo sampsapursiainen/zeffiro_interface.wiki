@@ -44,7 +44,7 @@ were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes
 
 ## Creating a 3D finite element mesh
  
-An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/9Hqo5yiz_RI)):
+An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/1FeVPIA0eJE)):
 
 **(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
 
