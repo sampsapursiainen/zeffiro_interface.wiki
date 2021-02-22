@@ -14,4 +14,8 @@ Files updated:
 
 - zef_ini.m: the defaulf value of the zef.meshing_accuracy has been set to zef.meshing_accuracy = 5000 to allow fast generation of volumetric meshes without GPU. The most accurate outcome with zef.meshing_accuracy = 1 is recommended if there is a GPU.
  
-- zef_downsample_surfaces.m: A surface mesh downsampling utility has been added. The code can be run from the mesh tool. 
+- Added, zef_downsample_surfaces.m: A surface mesh downsampling utility. The code can be run from the mesh tool. Downsampling might be essential when running the codes without a GPU.
+
+- Added, zef_field_downsampling.m: A field downsampling utility for reducing the size of the primary parameter field. 
+
+- Added, Mesh visualization tool: The main options controlling the visualization of 
