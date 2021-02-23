@@ -1,7 +1,7 @@
 ****************************************************************************
 ###  Contact Zeffiro Interface developers 
 ****************************************************************************
-* Sampsa Pursiainen, [Linkedin](www.linkedin.com/in/sampsa-pursiainen) 
+* Sampsa Pursiainen, LinkedIn: www.linkedin.com/in/sampsa-pursiainen
 
 * Atena Rezaei
 
