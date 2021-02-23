@@ -9,9 +9,10 @@ SUBJECT_DIR="/home/.../freesurfer_subjects"
 SUBJECT="subjectname"
 OUT_DIR="/home/.../freesurfer_subjects/outputname"
 
-#Reconstructing the data out of T1-weighted data including subcortical 
-#structures.
-# Command 1:
+# Reconstructing the data out of T1-weighted data including subcortical 
+# structures.
+
+**# Command 1:**
 #   recon-all 
 #   -i <one slice in the anatomical dicom series>
 #   -s  <subject id that you make up> \
@@ -21,16 +22,18 @@ OUT_DIR="/home/.../freesurfer_subjects/outputname"
 #recon-all -i -s $SUBJECT -sd $SUBJECT_DIR/$SUBJECT  -all
   
   
-#Convert any surface to ascii file:
-#Command 2 :
+ # Convert any surface to ascii file:
+
+**#Command 2 :**
   
 mris_convert $SUBJECT_DIR/$SUBJECT/surf/lh.pial $OUT_DIR/lh.pial.asc
 mris_convert $SUBJECT_DIR/$SUBJECT/surf/rh.pial $OUT_DIR/rh.pial.asc
 mris_convert $SUBJECT_DIR/$SUBJECT/surf/rh.white $OUT_DIR/rh.wm.asc
 mris_convert $SUBJECT_DIR/$SUBJECT/surf/lh.white $OUT_DIR/lh.wm.asc
 
-#Extract subcortical structure
-#Command 3:
+# Extract subcortical structure
+
+**#Command 3:**
 
 mri_mc $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz 4 $OUT_DIR/lh_Lateral-Ventricle.asc
 mri_mc $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz 5 $OUT_DIR/lh_Inf-Lat-Vent.asc
@@ -69,13 +72,13 @@ mri_mc $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz 253 $OUT_DIR/CC_Central.asc
 mri_mc $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz 254 $OUT_DIR/CC_Mid_Anterior.asc
 mri_mc $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz 255 $OUT_DIR/CC_Anterior.asc
 
-#Visualizing the label numbers correspond to each structure:
-#Command 4:
+# Visualizing the label numbers correspond to each structure:
+**#Command 4:**
 
 #freeview -v $SUBJECT_DIR/$SUBJECT/mri/orig.mgz $SUBJECT_DIR/$SUBJECT/mri/aseg.mgz:colormap=lut:opacity=0.4
 
-#Extracting the strip skull and other outer non-brain tissue 
-#Comamnd 5: 
+# Extracting the strip skull and other outer non-brain tissue 
+**#Comamnd 5: **
 mri_watershed -useSRAS -surf  $SUBJECT_DIR/$SUBJECT/surf  $SUBJECT_DIR/$SUBJECT/mri/orig_nu.mgz  $SUBJECT_DIR/$SUBJECT/trash/trash.mgz 
 
 mris_convert $SUBJECT_DIR/$SUBJECT/surf_outer_skin_surface $OUT_DIR/outer_skin.asc
@@ -83,9 +86,9 @@ mris_convert $SUBJECT_DIR/$SUBJECT/surf_outer_skull_surface $OUT_DIR/outer_skull
 mris_convert $SUBJECT_DIR/$SUBJECT/surf_inner_skull_surface $OUT_DIR/inner_skull.asc
  
 #.annot files
-# After Freesurfer processes a subject, in the subject's /label directory, 
-#there are .annot files containing the parcellation data for each 
-#hemishere.
+After Freesurfer processes a subject, in the subject's /label directory, 
+there are .annot files containing the parcellation data for each 
+hemishere.
 
 #?h.aparc.annot files contain the desikan_killiany.gcs parcellation scheme 
 #(36 labels)
@@ -93,8 +96,8 @@ mris_convert $SUBJECT_DIR/$SUBJECT/surf_inner_skull_surface $OUT_DIR/inner_skull
 #scheme (76 labels)
 #?h.aparc.DKTatlas.annot correspond to the DKTatas40.gcs scheme 
   
-#Cortical Parcellation
-#Command 6:
+# Cortical Parcellation
+**#Command 6:**
 
 mri_annotation2label --subject $SUBJECT  --sd $SUBJECT_DIR --annotation aparc.a2009s --hemi lh --ctab aparc.annot.a2009s --outdir $OUT_DIR/lh.aparc_76
 mri_annotation2label --subject $SUBJECT  --sd $SUBJECT_DIR --annotation aparc.a2009s --hemi rh --ctab aparc.annot.a2009s --outdir $OUT_DIR/rh.aparc_76
@@ -102,8 +105,8 @@ mri_annotation2label --subject $SUBJECT  --sd $SUBJECT_DIR --annotation aparc --
 mri_annotation2label --subject $SUBJECT  --sd $SUBJECT_DIR --annotation aparc --hemi rh --ctab aparc.annot --outdir $OUT_DIR/rh.aparc_36
 
 
-#The data in the .annot files can be read using the matlab script
-#Command 7:
+# The data in the .annot files can be read using the matlab script
+**#Command 7:**
 
 matlab -nodisplay -nosplash -nodesktop -r "dir_name = '$SUBJECT_DIR/$SUBJECT/';[vertices,label,colortable]=read_annotation([dir_name '/label/lh.aparc.a2009s.annot']);save color_table_lh_76.mat colortable label vertices; [vertices,label,colortable]=read_annotation([dir_name '/label/rh.aparc.a2009s.annot']); save color_table_rh_76.mat colortable label vertices; [vertices,label,colortable]=read_annotation([dir_name '/label/lh.aparc.annot']); save color_table_lh_36.mat colortable label vertices; [vertices,label,colortable]=read_annotation([dir_name '/label/rh.aparc.annot']); save color_table_rh_36.mat colortable label vertices;exit;";
 #Create matlab version colortables.
