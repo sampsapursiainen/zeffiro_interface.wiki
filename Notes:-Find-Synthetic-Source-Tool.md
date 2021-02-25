@@ -8,7 +8,7 @@ For creating a time series, the value table has the following parameters:
 - Oscillation frequency: Every envelope is multipled with the cosine function that has own oscillation over time.
 - Oscillation phase: This value is in radians. One can use input syntax pi, pi/2 if wanted.
 - Length (visual): This sets visual length of dipole vector.
-- Color (visual: One can also choose a different color for every source dipole vector.
+- Color (visual): One can also choose a different color for every source dipole vector.
 Note that there should be the same amount of values in Peak times, Pulse amplitudes, Pulse lenght, Oscillation frequency and Oscillation phase.
 
 By pressing the Generate time sequence button, the script creates the `time_sequence` and `time_variable` fields in the `zef` structure. `time_sequence` contains sequences itself and `time_variable` contains the corresponding time values. If one wants to look the series, they can be plotted as the following:
