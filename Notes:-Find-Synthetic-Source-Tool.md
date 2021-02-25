@@ -14,4 +14,4 @@ Note that there should be the same amount of values in Peak times, Pulse amplitu
 By pressing the Generate time sequence button, the script creates the `time_sequence` and `time_variable` fields in the `zef` structure. `time_sequence` contains sequences itself and `time_variable` contains the corresponding time values. If one wants to look the series, they can be plotted as the following:
 `plot(zef.time_variable,zef.time_sequence(1,:))`
 
-If one uses an alredy existing file with this. It will search if zef has parameters for synthetic sources and covert them to the form that the app uses. 
+If one uses an alredy existing file with this. It will search if `zef` has parameters for synthetic sources and covert them to the form that the app uses. 
