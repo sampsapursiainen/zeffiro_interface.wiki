@@ -16,6 +16,10 @@ By pressing the Generate time sequence button, the script creates the `time_sequ
 
 If one uses an alredy existing file with this. It will search if `zef` has parameters for synthetic sources and covert them to the form that the app uses.
 
+***
+
 If you have any questions or concerns, please contact:
+
 Joonas Lahtinen
+
 joonas.j.lahtinen@tuni.fi
