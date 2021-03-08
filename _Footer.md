@@ -1,0 +1,1 @@
+![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_logo.png)
