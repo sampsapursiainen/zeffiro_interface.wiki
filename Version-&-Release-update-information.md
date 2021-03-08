@@ -35,8 +35,8 @@ March 2021 -branch was released on March 4th.
 **************************************************
 
 Created on March 4th from master -branch. 
-- 05 Apr: Version of plot_meshes with experimental axis handles added to plugins folder with the name PlotMeshesProto. Axis setup function included (Can be moved to April2021NewVersion branch)
-- 05 Apr, FindSyntheticSource: Axis handles fixed for 2D time serie plots (can cause problems with old volume and surface visualization if used simultaneously)
+- 05 Mar: Version of plot_meshes with experimental axis handles added to plugins folder with the name PlotMeshesProto. Axis setup function included (Can be moved to April2021NewVersion branch)
+- 05 Mar, FindSyntheticSource: Axis handles fixed for 2D time serie plots (can cause problems with old volume and surface visualization if used simultaneously)
 
 **************************************************
 - April2021NewVersion branch updates
