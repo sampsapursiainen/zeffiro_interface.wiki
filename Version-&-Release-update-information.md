@@ -45,5 +45,5 @@ Created on March 4th from master -branch.
 
 Created on March 7th from April2021 -branch.
 
-- 10 Mar, FindSyntheticSource: Background noise option added. The noise is related to the total maximum of the measurement data, i.e. maximum over every sensor dimension and over every time point.
+- 10 Mar, FindSyntheticSource: Background noise option added. The noise is related to the total maximum of the measurement data, i.e. maximum over whole sensor dimension and over every time point.
 
