@@ -49,3 +49,5 @@ Created on March 7th from April2021 -branch.
 
 - A new approach to use segmentation tool was developed. The compartment structure was made editable (compartments can be added and deleted). The visibility of sensors can be controlled for each sensor separately.  
 
+- A workbench for stimulating the brain was started and its initial version is available in the repository as a plugin. 
+
