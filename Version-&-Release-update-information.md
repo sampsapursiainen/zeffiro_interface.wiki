@@ -36,14 +36,10 @@ March 2021 -branch was released on March 4th.
 
 Created on March 4th from master -branch. 
 - 05 Mar: Version of plot_meshes with experimental axis handles added to plugins folder with the name PlotMeshesProto. Axis setup function included (Can be moved to April2021NewVersion branch)
+
 - 03 Mar, FindSyntheticSource: Axis handles fixed for 2D time serie plots (can cause problems with old volume and surface visualization if used simultaneously)
+
 - 05 Mar, FindSyntheticSource: Plot sources axis tick updation added in the code, usage of zeffiro's own font size utilized an noise units changed to dB (they change automaticly with old files).
-
-**************************************************
-- April2021NewVersion branch updates
-**************************************************
-
-Created on March 7th from April2021 -branch.
 
 - 10 Mar, FindSyntheticSource: Background noise option added. The noise is related to the total maximum of the measurement data, i.e. maximum over whole sensor dimension and over every time point.
 
