@@ -47,3 +47,5 @@ Created on March 7th from April2021 -branch.
 
 - 10 Mar, FindSyntheticSource: Background noise option added. The noise is related to the total maximum of the measurement data, i.e. maximum over whole sensor dimension and over every time point.
 
+- A new approach to use segmentation tool was developed. The compartment structure was made editable (compartments can be added and deleted). The visibility of sensors can be controlled for each sensor separately.  
+
