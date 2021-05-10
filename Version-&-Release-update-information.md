@@ -51,6 +51,6 @@ Created on March 4th from master -branch.
 **************************************************
 - May2021 branch updates
 **************************************************
-- 10 May, Classical Sparse Method plugin added.
+- 10 May, Classical Sparse Method plugin added, containing dSPM, sLORETA, and Sparse Bayesian Learning.
 - 10 May, MUSIC plugin added.
 - 10 May, Beamformer plugin added.
