@@ -55,4 +55,5 @@ Created on March 4th from master -branch.
 - 10 May, MUSIC plugin added. (That is apparently moved to main)
 - 10 May, Beamformer plugin added. (That is apparently moved to main)
 - 17 May, Gaussian mixature model clustering app added.
-- 17 May. Some warning messages added to FindSyntheticSource.
+- 17 May, Some warning messages added to FindSyntheticSource.
+- 24 May, Beta versions of Exponential prior (EXP) inversion app's added.
