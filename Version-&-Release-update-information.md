@@ -58,3 +58,9 @@ Created on March 4th from master -branch.
 - 17 May, Some warning messages added to FindSyntheticSource.
 - 24 May, Beta versions of Exponential prior (EXP) inversion app's added.
 - 26 May, Gaussian mixature model clustering app threshold bug fixed.
+
+
+**************************************************
+- June2021 branch updates
+**************************************************
+- 2 Jun, Gaussian Mixature Model app: Option to choose calculated time frames added.
