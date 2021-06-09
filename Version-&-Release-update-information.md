@@ -64,3 +64,4 @@ Created on March 4th from master -branch.
 - June2021 branch updates
 **************************************************
 - 2 Jun, Gaussian Mixature Model app: Option to choose calculated time frames added.
+- 9 Jun, Gaussian Mixature Model app: export and import buttons added.
