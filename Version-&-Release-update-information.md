@@ -51,7 +51,7 @@ Created on March 4th from master -branch.
 **************************************************
 - May2021 branch updates
 **************************************************
-- 10 May, Classical Sparse Method plugin added, containing dSPM, sLORETA, and Sparse Bayesian Learning. (That is apparently moved to main)
+- 10 May, Classical Sparse Methods plugin added, containing dSPM, sLORETA, and Sparse Bayesian Learning. (That is apparently moved to main)
 - 10 May, MUSIC plugin added. (That is apparently moved to main)
 - 10 May, Beamformer plugin added. (That is apparently moved to main)
 - 17 May, Gaussian mixature model clustering app added.
