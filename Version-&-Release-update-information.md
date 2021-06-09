@@ -65,3 +65,4 @@ Created on March 4th from master -branch.
 **************************************************
 - 2 Jun, Gaussian Mixature Model app: Option to choose calculated time frames added.
 - 9 Jun, Gaussian Mixature Model app: export and import buttons added.
+- 9 Jun, Beamformer & Classical Sparse Methods: little improvements.
