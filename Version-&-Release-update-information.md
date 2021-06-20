@@ -63,7 +63,7 @@ Created on March 4th from master -branch.
 **************************************************
 - June2021 branch updates
 **************************************************
-- 2 Jun, Gaussian Mixature Model app: Option to choose calculated time frames added.
-- 9 Jun, Gaussian Mixature Model app: export and import buttons added.
+- 2 Jun, Gaussian Mixture Model app: Option to choose calculated time frames added.
+- 9 Jun, Gaussian Mixture Model app: export and import buttons added.
 - 9 Jun, Beamformer & Classical Sparse Methods: little improvements.
 - 15 Jun, Beamformer, Classical Sparse Methods and Exponential prior methods follows inverse data processing and produces reconstruction information.
