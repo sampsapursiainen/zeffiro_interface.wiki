@@ -68,3 +68,10 @@ Created on March 4th from master -branch.
 - 9 Jun, Beamformer & Classical Sparse Methods: little improvements.
 - 15 Jun, Beamformer, Classical Sparse Methods and Exponential prior methods follows inverse data processing and produces reconstruction information.
 - 28 Jun, Gaussian Mixture Model app: advanced plot options added. More to come this month or early July...
+
+
+**************************************************
+- July2021 branch updates
+**************************************************
+- 16 Jul, Gaussian Mixture Model app: menu bar for advanced plot options, import and export; time serie parameters from reconstruction information added to GMM structure; button to plot relative (among GMM's dipole estimations) amplitudes as histograms.
+- 16 Jul, FindSyntheticSource: code updated to obey App Designer new conventions. Still might have bugs.
