@@ -74,4 +74,5 @@ Created on March 4th from master -branch.
 - July2021 branch updates
 **************************************************
 - 16 Jul, Gaussian Mixture Model app: menu bar for advanced plot options, import and export; time serie parameters from reconstruction information added to GMM structure; button to plot relative (among GMM's dipole estimations) amplitudes as histograms.
-- 16 Jul, FindSyntheticSource: code updated to obey App Designer new conventions. Still might have bugs.
+- 16 Jul, FindSyntheticSource: code updated to obey App Designer new conventions.
+- 28 Jul, Beamformer: second (experimental) leadfield regularization removed.
