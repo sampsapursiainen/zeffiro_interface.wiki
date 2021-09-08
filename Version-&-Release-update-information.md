@@ -77,3 +77,9 @@ Created on March 4th from master -branch.
 - 16 Jul, FindSyntheticSource: code updated to obey App Designer new conventions.
 - 28 Jul, Beamformer: second (experimental) leadfield regularization removed.
 - 28 Jul, Gaussian Mixture Model app v2: ability to save time variables from reconstruction information and amplitudes. 
+
+
+**************************************************
+- August2021 branch updates
+**************************************************
+- 8 Sep, Gaussian Mixture Model app v2: bug fixed from exporting and check of new possible sampling frequency variable name on rec. info. added
