@@ -83,3 +83,10 @@ Created on March 4th from master -branch.
 - August2021 branch updates
 **************************************************
 - 8 Sep, Gaussian Mixture Model app v2: bug fixed from exporting and check of new possible sampling frequency variable name on rec. info. added
+
+
+
+**************************************************
+- January2022 branch updates
+**************************************************
+- 29 Jan, SESAME plugin added to the repostory.
