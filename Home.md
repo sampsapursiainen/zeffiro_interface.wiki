@@ -41,42 +41,41 @@ When opened as a graphical user interface ZI creates a single project data struc
 
 A reconstruction can be visualized using the figure and mesh visualization tool. For creating a new inversion tools menu item, one needs a .fig file and two .m files for initializing and updating the parameters. New items will be welcome and appreciated.  
 
-![Reconstructions](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf_3.png)
 ![Reconstructions](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf_2.png)
+![Reconstructions](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf_3.png)
 
-**Figure 2:** Examples of adapted high-resolution FE mesh structures with details smaller than 0.5 mm: a refined cortical structure for an improved source modelling accuracy in EEG (1st from left), refined sub-thalamic arteries (2nd from left), refined thalamus providing an enhanced forward simulation accuracy in the sub-cortical part of the brain (3rd and 4th  from left). 
+**Figure 3:** Simulated EEG reconstructions depicting brain activity: the first one of the reconstructions includes a cone field and the second one an inflated set of cortical and sub-cortical surfaces.   
 
 ### GPU capability
 
-The current version allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 0.5 - 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16 / 32GB RAM for EEG / MEG, respectively. A high-memory GPU is recommended but not necessary. The level of parallelization and, thereby, the GPU performance can be controlled via the _ParallelVectors_ parameter (default 50) which can be set in the _zeffiro_interface.ini_ file (the larger the value the higher the memory consumption). Similarly The GPU device number can be set in the same file. If a GPU cannot be applied, then it is recommendable to use a considerably lower number of parallel vectors, for example five. While running the interface, the GPU device can be set in the `Miscellaneous options` dialog box of the `Edit` menu.
+The current version allows using a graphics card (GPU) to speed up the mesh segmentation as well as forward (lead field) and inversion computations. Since GPU can speed up these processes substantially, it is used as a default setting. GPU-based FE computations allow producing a higly accurate FE mesh and the corresponding lead field matrix in a few minutes. For generating and processing a high-definition 0.5 - 1 mm resolution FE mesh, it is recommendable to use a computer equipped with at least 16 / 32GB RAM for EEG / MEG, respectively. A high-memory GPU is recommended but not necessary. The level of parallelization and, thereby, the GPU performance can be controlled via the _ParallelVectors_ parameter (default 50) which can be set in the _zeffiro_interface.ini_ file (the larger the value the higher the memory consumption). Similarly the parameter _ParallelProcesses_ controls the number of processes run simultaneously in CPU. The GPU device number can be set in the same file. 
 
 The following reference computation times:
-* mesh generation 1329 s,
+* mesh labeling 1329 s,
 * EEG leadfield 2362 s (128 electrodes, relative residual 1E-06), 
 * MEG leadfield 4826 s (154 magnetometers, relative residual 1E-06),
-* source Interpolation 212 S,
 
-were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation equipped with 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and 2 x NVIDIA Quadro P6000 (RAM 24 GB).
+were obtained for 1 mm resolution 6-compartment mesh with 36M elements, 6M nodes and ~0.5M sources using Lenovo P910 ThinkStation equipped with 2 x Intel Xeon E5-2697Av4 (RAM 256 GB) and 2 x NVIDIA Quadro P6000 (RAM 24 GB). In this test, a uniform multi-compartment mesh was generated, while generating an adapted FE 1 mm mesh can be expected to take 2 to 4 times as long.
 
 ## Creating a 3D finite element mesh
  
-An accurate tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. To create the FE mesh, proceed as follows (see also this [video](https://youtu.be/1FeVPIA0eJE)):
+A high-resolution tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. A mesh can be created either on command line using, e.g., the example scripts provided in the repository, or by using the graphical user interface. If the latter is the case, one can proceed according to the following points (see also this [video](https://youtu.be/1FeVPIA0eJE)):
 
 **(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
 
-**(3)** Start a project by defining the _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes via the corresponding push-buttons in the main window. Each layer can be fine-tuned through rotation and scaling. Any changes to the segmentation, will be automatically committed when starting the mesh generation process and can be also obtained by clicking the `Apply transform` button.  
+**(3)** Start a project by defining _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes either by importing them as a package or by using the segmentation tool. Each layer can be fine-tuned through rotation,  scaling and affine mappings. Any changes to the segmentation, will be automatically committed when starting the mesh generation process and can be also obtained by clicking the `Apply transform` button.  
 
-**(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). The mutual segmentation order of the compartments can be controlled via the `Priority` option.  
+**(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). Other parameters can be defined via the parameter profile.
 
-**(5)** Visualize the surfaces by pushing the _Visualize surfaces_ button (**Figure 2**). The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Cutting plane` check box will add a cutting plane. The drop-down menu `Visualization` should be set to `Sigma`, meaning that the surface structure of the volume conductor model is examined. 
+**(5)** After the segmentation has been defined, visualize the surfaces by pressing the _Visualize surfaces_ button (**Figure 2**). The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Clipping plane` check box will add a clipping plane. The drop-down menu `Visualization` should be set to `Sigma`, meaning that the surface structure of the volume conductor model is examined. 
 
 ![Surface meshes](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png)
 
-**Figure 2:** Triangular surface meshes cut by an axial plane. The compartments correspond to the color labels given in the bottom part of the image. 
+**Figure 4:** Triangular surface segmentation of a brain cut by an axial, coronal and sagittal plane in the frontal lobe. The compartments correspond to the color labels given in the bottom part of the image. 
 
-**(6)** After defining the surface segmentation, the volumetric (tetrahedral) FE mesh can be generated by pressing the `Volume mesh` button. The mesh resolution (tetrahedron size) can be defined via the `Mesh resolution`. If the `Mesh smoothing` box is checked, the surfaces can be smoothed by some amount, increasing the smoothness of the lead field. The `Smoothing strength` value controls the smoothing strength (the larger value the stronger smoothing). Once  the FE mesh has been generated, the conductivity values can be updated, if needed, by pressing the `Update sigma` button.
+**(6)** After defining the surface segmentation, the volumetric (tetrahedral) FE mesh can be generated by pressing the `Create FEM mesh` button. The mesh resolution (tetrahedron size) can be defined via the `Mesh resolution`. The FE mesh can be smoothed, refined and inflated. These properties can be controlled via the options of the `Mesh resolution` and those of the `Forward and inverse processing options` menu. Once the FE mesh has been generated, the conductivity values can be updated, if needed, by pressing the `Update sigma` button.
 
-**(7)** When the FE mesh is ready, the result can be visualized with the `Visualize volume` button with `Sigma` (conductivity structure) as the `Visualization` mode. Especially, if the structure and thickness of the grey and white matter layer is not of a satisfactory quality, then it is recommendable to adjust the `Priority` (mutual segmentation order) of these layers. An example of a volumetric mesh is given in **Figure 2**. 
+**(7)** When the FE mesh is ready, the result can be visualized using the `Visualize volume` button with `Domain labels` (conductivity structure) as the `Visualization` mode. An example of a volumetric mesh is given in **Figure 4**. 
 
 **(8)** After finishing, save the project.
 
@@ -84,7 +83,7 @@ An accurate tetrahedral FE mesh can be created based on a polygonal (triangular)
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
 
-**Figure 3:** A volumetric tetrahedral mesh with 1 mm resolution obtained based on the  surface segmentation of **Figure 2**.
+**Figure 5:** A volumetric tetrahedral mesh with 0.65 mm resolution in the active brain layers. The mesh corresponds to the  surface segmentation shown in **Figure 2**.
 
 ## Lead field matrix
 
