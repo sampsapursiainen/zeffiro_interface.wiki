@@ -1,7 +1,5 @@
 ![Zeffiro small logo](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/fig/zeffiro_logo.png)
 
-
-
 ## Zeffiro Interface overview
 
 _Zeffiro Interface_ (ZI), © 2018- Sampsa Pursiainen & ZI Development Team, is an open source code package constituting an accessible tool for multidisciplinary finite element method (FEM) assisted forward and inverse simulations in complex geometries. ZI has been started as a project to enable the use of finite elements (FE) in Electro/Magnetoencephalography (EEG/MEG). Its parameter structure is modular to allow a wider applicability in multiphysics applications of inverse problems. Install ZI using [zeffiro_downloader](https://raw.githubusercontent.com/sampsapursiainen/zeffiro_interface/master/zeffiro_downloader.m) to allow automatic updates between the local and remote repositories. To obtain the downloader in matlab command line, use: 
@@ -43,9 +41,10 @@ When opened as a graphical user interface ZI creates a single project data struc
 
 A reconstruction can be visualized using the figure and mesh visualization tool. For creating a new inversion tools menu item, one needs a .fig file and two .m files for initializing and updating the parameters. New items will be welcome and appreciated.  
 
+![Reconstructions](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf_3.png)
 ![Reconstructions](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf_2.png)
 
-
+**Figure 2:** Examples of adapted high-resolution FE mesh structures with details smaller than 0.5 mm: a refined cortical structure for an improved source modelling accuracy in EEG (1st from left), refined sub-thalamic arteries (2nd from left), refined thalamus providing an enhanced forward simulation accuracy in the sub-cortical part of the brain (3rd and 4th  from left). 
 
 ### GPU capability
 
