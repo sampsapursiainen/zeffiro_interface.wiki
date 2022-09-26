@@ -14,7 +14,7 @@ The the repository can be downloaded to folder _my_folder_ by the command:
 
 With ZI, one can segment a realistic multilayer geometry of a human brain and generate a multi-compartment FE mesh, if triangular surface grids (for example in .STL, .DAT, or .ASC file format) are available. A suitable surface segmentation can be produced, for example, with the [FreeSurfer](https://surfer.nmr.mgh.harvard.edu) software suite (Copyright © FreeSurfer, 2013). A folder containing multiple meshes FreeSurfer's .ASC format can be built as a single segmentation via import utility. An example of such a segmentation with an import file (.ZEF) has been included in the script folder. Also a parcellation created with FreeSurfer can be imported to enable distinguishing different brain regions and, thereby, analysing the connectivity of the brain function over a time series. Multiple compartments can be defined as active, allowing the analysis of the sub-cortical strucures. In each compartment, the orientation of the activity can be either normally constrained or unconstrained. The main routines of ZI can be accelerated significantly in a computer equipped with a graphics computing unit (GPU). Processes that will benefit from GPU parallelization include, in particular, the forward simulation phase which can involve high-resolution FE mesh and lead field matrix generation. Alternatively, these processes can be parallelized in a multicore CPU to obtain an enhanced performance if GPU is not available. In ZI, the forward simulation routines tie together with advanced inversion and optimization routines. The reconstructed distributions can be presented on the 3D FE mesh, e.g., as a [time-lapse](https://www.youtube.com/watch?v=FnMg-IU6Ioo). 
 
-The ZI code utilizes the Matlab platform (The MathWorks, Inc.). A recent Matlab version (R2020a upwards) is recommendable. The name Zeffiro originates from an Italian high-end road bicycle. It is also Italian for 'a gentle breeze' referring to the aimed user-friendliness of ZI. ZI current has a plugin functionality which allows one to add more components easily. A brief introduction to the essential features of the interface can be found below. Quick video examples on how to use ZI can be found in [YouTube](https://www.youtube.com/channel/UCLSUEMM-GZLWsv3MrKciKIw). Some script examples can be found in the [scripts](https://github.com/sampsapursiainen/zeffiro_interface/tree/master/scripts) folder.
+The ZI code utilizes the Matlab platform (The MathWorks, Inc.). A recent Matlab version (R2020a upwards) is recommendable. The name Zeffiro originates from an Italian high-end road bicycle. It is also Italian for 'a gentle breeze' referring to the aimed user-friendliness of ZI. ZI current has a plugin functionality which allows one to add more components easily. A brief introduction to the essential features of the interface can be found below. Quick video examples on how to use ZI can be found in [YouTube](https://www.youtube.com/channel/UCLSUEMM-GZLWsv3MrKciKIw). Script examples can be found in the [scripts](https://github.com/sampsapursiainen/zeffiro_interface/tree/master/scripts) folder.
 
 In case any questions arise or there is an interest to develop the package, e.g., to write or test an inversion routine, please feel free to ask anything, e.g., by email sampsa.pursiainen(at)iki.fi or sampsa.pursiainen(at)tuni.fi. ZI is not designed to be used in clinical applications. The authors do not take the responsibility of the results obtained with ZI using clinical data.
 
@@ -77,7 +77,7 @@ A high-resolution tetrahedral FE mesh can be created based on a polygonal (trian
 
 **(7)** When the FE mesh is ready, the result can be visualized using the `Visualize volume` button with `Domain labels` (conductivity structure) as the `Visualization type`. An example of a volumetric mesh is given in **Figure 5**. 
 
-**(8)** After finishing, save the project.
+**(8)** After finishing, save the project for further use.
 
 **Note:** It is preferable to set `Meshing accuracy` to one (default value) in order to achieve the best possible perfomance. Using a value between 0 and 1 will, in principle, speed up the segmentation process, but can also reduce the quality of the outcome for thin layers. 
 
@@ -93,14 +93,13 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 **(2)** Give the desired number of sources in the `Source/Field count` box. This is a rough estimate for the eventual number of individual current preserving sources placed in the grey matter and other active compartments. In order to achieve a sufficient source coverage for the whole grey matter compartment, the source counts needs to be large, for example  0.1M or above, especially, if a high resolution is used. 
 
-**(3)** Choose in the `Directions` drop-down list whether the source orientation type will be `Cartesian`, `Normal` or  `Basis`. In the last case, the virtually random orientations of the FE basis functions will be used. The mesh-based sources constitute very precise dipole approximations and can, therefore, might improve inversion accuracy, depending on the applied inverse approach  ([Miinalainen and Pursiainen, 2017](https://link.springer.com/chapter/10.1007%2F978-981-10-5122-7_266)). However, the Cartesian and normal sources can be assumed to give the best performance in most cases.
+**(3)** Choose in the `Directions` drop-down list whether the source orientation type will be `Cartesian`, `Normal` or `Basis`. In the last case, the virtually random orientations of the FE basis functions will be used. The mesh-based sources constitute very precise dipole approximations and can, therefore, might improve inversion accuracy, depending on the applied inverse approach  ([Miinalainen and Pursiainen, 2017](https://link.springer.com/chapter/10.1007%2F978-981-10-5122-7_266)). However, the Cartesian and normal sources can be assumed to give the best performance in most cases.
 
 **(4)** Press the `Lead field` button to start the computation. 
 
 **(5)** If the `LF source interpolation` box is checked, the resulting lead field will be interpolated once it is finished to enable visualization of inverse estimates (reconstructions). The interpolation is a quick process that can be run also separately by pressing the `Source interpolation` button when the lead field matrix is ready. 
 
 **(6)** Once the lead field matrix has been computed, the heavy forward modelling phase is done and it is a good idea to save the project. A project with a lead field matrix can be easily operated in a lower performance computer, for example, a laptop, whereas high-resolution volumetric simulations are the easiest to be run using a workstation.
-
 
 ## Importing an ASCII segmentation 
 
@@ -112,13 +111,13 @@ An example folder containing a full multi-compartment head segmentation together
 
 The following gives simple directions to inverting data with `IAS Inversion`, which is one of the inverse tools. 
 
-**(1)** Import measurement data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. 
+**(1)** Import measurement data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps.
 
 **(2)** Open the `ÌAS Inversion` dialog box. 
 
 **(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `Time window` and `Time step`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
 
-**(4)** The hyperprior can be tuned in the `Gaussian prior options` menu, where either  `Gamma` or `Inverse gamma` hypermodel can be chosen. This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). The SNR and PM-SNR (in Gaussian prior options) will tune the `Shape parameter` and `Scaling parameter` of the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used, the reconstructions will correspond to the classical _Minimum Norm Estimate (MNE)_ and _Minumum Current Estimate (MCE)_, when the number of the iteration steps is 1 and >1, respectively.
+**(4)** The hyperprior can be tuned in the `Gaussian prior options` menu, where either  `Gamma` or `Inverse gamma` hypermodel can be chosen. This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). The SNR and PM-SNR (in Gaussian prior options) will tune the `Shape parameter` and `Scaling parameter` of the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. For more about the role of these two parameters, see [Rezaei et al., 2020](https://doi.org/10.3390/brainsci10120934)
 
 **(5)** Set the `SNR` (likelihood standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
 
@@ -136,14 +135,12 @@ The following gives simple directions to inverting data with `IAS Inversion`, wh
 
 **Figure 7:** The reconstruction of **Figure 6** visualized on the volumetric FE mesh (0.65 mm resolution on cortex) with an axial cut on the top. 
 
-
 ## Parcellation tool 
 
 In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the `Parcellation tool`. A colortable and points (labels) produced by FreeSurfer can be imported via `Colortable` and `Points` buttons. Colortable refers to a .MAT file containing the  `vertices`, `label`, and `colortable` variables generated by FreeSurfer's Matlab interface function `read_annotation`. The points refer to an .ASC file produced by FreeSurfer's `mri_mergelabels` function. However, also other parcellation types than those of FreeSurfer can be imported. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the `Segmentation` button. 
 
 After importing the segmentation, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing `Interpolate`. The intepolated regions can be visualized on the brain  by selecting the option `Parcellation` for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be `Active` (Figure 6). 
 `Time series` will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results, e.g., correlation, can be plotted by pressing `Plot` (Figure 1). In the `Options` menu, one can select whether a point-wise value or a quantile taken over a region is considered. 
-
 
 ![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
 
@@ -165,7 +162,7 @@ In addition to the classical point electrodes, ZI allows one to use also the com
 
 ## EIT inversion
 
-Choosing EIT as the imaging method in the main panel, Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT necessitates using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figures 10 and 11) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
+Zeffiro allows computing and inverting a lead field for electrical impedance tomography (EIT) which can be used, e.g., in stroke/hemorrhage detection and tracking. EIT modelling can be done using the complete electrode model  (here  a ring electrode model).  Ring electrodes can be used also for EEG in a similar manner. Again, the reconstruction for EIT (Figures 10 and 11) can be computed using the same inversion routines as for EEG/MEG. Notice that visualizing an EIT reconstruction necessitates choosing `Basis` as source directions in the main window and `Linear` scale together with the `Value` as the visualization type in the Miscellaneous options window.
 
 ![Zeffiro Interface ](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/eit_model.png)
 
