@@ -108,48 +108,42 @@ ZI allows one to import a surface segmentation consisting of a set of triangle m
 the segmentation and opened via the `Import` menu, e.g., `Import data to project`. 
 An example folder containing a full multi-compartment head segmentation together with a file _import_segmentation.zef_ for importing those can be found in the _scripts_ folder. 
 
-## Inverse computations (IAS MAP estimation)
+## Inverse computations (IAS Inversion)
 
-The following gives simple directions to inverting data with IAS MAP estimation, which is one of the inverse tools. 
+The following gives simple directions to inverting data with `IAS Inversion`, which is one of the inverse tools. 
 
-**(1)** Import measurement data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments. 
+**(1)** Import measurement data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. 
 
-**(2)** Open the `ÌAS MAP Estimation` dialog box. 
+**(2)** Open the `ÌAS Inversion` dialog box. 
 
-**(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `FFT time window` and `Time step`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
+**(3)** Set the parameters (`Sampling frequency`, `Time interval start`, `Low-cut frequency`, `High-cut frequency`, `Time window` and `Time step`) to match with the dataset and the investigated frequency range. Choose the desired `Data segment`. 
 
-**(4)** Set the `Hyperprior` (either `Gamma` or `Inverse gamma`). This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). Choose `Shape parameter` and `Scaling parameter` for the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used, the reconstructions will correspond to the classical _Minimum Norm Estimate (MNE)_ and _Minumum Current Estimate (MCE)_, when the number of the iteration steps is 1 and >1, respectively.
+**(4)** The hyperprior can be tuned in the `Gaussian prior options` menu, where either  `Gamma` or `Inverse gamma` hypermodel can be chosen. This means fixing the outlier model (_hyperprior_) for the prior variance ([Calvetti et al., 2009](https://epubs.siam.org/doi/abs/10.1137/080723995)). The SNR and PM-SNR (in Gaussian prior options) will tune the `Shape parameter` and `Scaling parameter` of the hyperprior. The former one of these controls the shape of the hyperprior (the strength of the outliers) and the latter one sets the initial prior variance. **Note:** If the scaling parameter is 1.5 and the gamma hyperprior is used, the reconstructions will correspond to the classical _Minimum Norm Estimate (MNE)_ and _Minumum Current Estimate (MCE)_, when the number of the iteration steps is 1 and >1, respectively.
 
-**(5)** Set the `Likelihood STD` (likelihood standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
+**(5)** Set the `SNR` (likelihood standard deviation) to match the estimated noise level. The value is relative to `Data normalization`.
 
-**(6)** Choose the desired number of iterations (the more steps the more focal solution). 
+**(6)** Choose the desired number of `IAS MAP Iterations` (the more steps the more focal solution). 
 
 **(7)** Press start. The reconstruction will be computed for each time step in the dataset.
 
-**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization` drop-down menu. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. The video codec to be applied can be defined in the file _zeffiro_interface.ini_. Example visualizations can be found in **Figures 3-5**. 
+**(8)** Visualize the reconstruction either on the surface segmentation or in the volumetric mesh. The type of the visualization can be chosen in the `Visualization type` and `Reconstruction type` drop-down menus. The `Snapshot/Movie` button lets you print the image/time-lapse of the reconstruction into a file. 
 
 ![rec_1_surf](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_surf.png)
 
-**Figure 3:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized on the pial surface of the original segmentation. 
+**Figure 6:** A reconstruction produced through two IAS MAP iteration steps. Here, the normal component of the activity is visualized as a contour plot on the pial surface of the original segmentation.
 
-![rec_1_vol_cut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_1.png)
+![rec_1_vol_cut_1](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut.png)
 
-**Figure 4:** The reconstruction of **Figure 3** visualized on the volumetric FE mesh (1 mm resolution) with an axial cut on the top. 
+**Figure 7:** The reconstruction of **Figure 6** visualized on the volumetric FE mesh (0.65 mm resolution on cortex) with an axial cut on the top. 
 
-![rec_1_vol_cut_2](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/rec_1_vol_cut_2.png)
-
-**Figure 5:** The reconstruction of **Figure 3** visualized on FE mesh with a deeper axial cut together with a coronal cut. The lateral ventricles are also visible.  
 
 ## Parcellation tool 
 
-In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the `Parcellation tool`. A colortable and points (labels) produced by FreeSurfer can be imported via `Colortable` and `Points` buttons. Colortable refers to a .MAT file containing the  `vertices`, `label`, and `colortable` variables generated by FreeSurfer's Matlab interface function `read_annotation`. The points refer to an .ASC file produced by FreeSurfer's `mri_mergelabels` function. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the `Segmentation` button. 
+In ZI, a mesh imported from FreeSurfer can be equipped with a parcellation. A parcellation can be imported using the `Parcellation tool`. A colortable and points (labels) produced by FreeSurfer can be imported via `Colortable` and `Points` buttons. Colortable refers to a .MAT file containing the  `vertices`, `label`, and `colortable` variables generated by FreeSurfer's Matlab interface function `read_annotation`. The points refer to an .ASC file produced by FreeSurfer's `mri_mergelabels` function. However, also other parcellation types than those of FreeSurfer can be imported. Several parcellation segments (for the left and right hemisphere) can be merged. The segmentation including all of its active subcompartments can be included in the parcellation by pressing the `Segmentation` button. 
 
 After importing the segmentation, one can select some or all of the regions within the parcellation list (Figure 6) and interpolate them into the source basis of the lead field by pressing `Interpolate`. The intepolated regions can be visualized on the brain  by selecting the option `Parcellation` for both the colormap (in Options) and the visualization type (in Mesh tool). To visualize a parcellation or to restrict an inverse estimate to the selected regions the status of the parcellation must be `Active` (Figure 6). 
 `Time series` will analyze any inverse estimate in the selected regions (a single one or a sequence) with respect to the selected reconstruction type. The results, e.g., correlation, can be plotted by pressing `Plot` (Figure 1). In the `Options` menu, one can select whether a point-wise value or a quantile taken over a region is considered. 
 
-![parcellation_tool](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_tool.png)
-
-**Figure 6:** Parcellation tool in the `Active` mode.  
 
 ![parcellation_brain](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/parcellation_brain.png)
 
