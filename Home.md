@@ -82,6 +82,7 @@ A high-resolution tetrahedral FE mesh can be created based on a polygonal (trian
 **Note:** It is preferable to set `Meshing accuracy` to one (default value) in order to achieve the best possible perfomance. Using a value between 0 and 1 will, in principle, speed up the segmentation process, but can also reduce the quality of the outcome for thin layers. 
 
 ![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png)
+![Volumetric mesh](https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh_with_edges.png)
 
 **Figure 5:** A volumetric tetrahedral mesh with 0.65 mm resolution in the active brain layers. The mesh corresponds to the  surface segmentation shown in **Figure 2**.
 
