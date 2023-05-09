@@ -22,8 +22,34 @@ where
 * `recon_all_output_folder` is the folder that contains (or is to contain) the
   output of the FreeSurfer program [recon-all] and
 * `recon_all_input_files` is an optional string array of paths to [recon-all]
-  input files, either *a single* NIFTI (`.nii`) file, or *1 or multiple* DICOM
+  input files, either *a single* NIFTI (`.nii`) file, or *one or multiple* DICOM
   (`.dcm`) files.
+
+  **Note:** running [recon-all] takes many hours, so if you already have a valid
+  reconstruction generated with it, you will want to omit the last argument.
+
+Alternatively, one might want to run the segmentation generation via a terminal emulator,
+external to Matlab. This might happen when connecting to a remote workstation via SSH, for
+example. In this case, once again navigate to the Zeffiro Interface root folder and type
+
+    matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("segmentation_output_folder", "recon_all_output_folder" [,"recon_all_input_files"])' &> fs2zef.log &
+
+noting the differene between single and double quotation marks `'` and `"`. This will run
+the job in the background, and write the output of the program into the file
+`fs2zef.log` in the folder that the comand was invoked from. To see the output, type
+
+    tail -30 fs2zef.log
+
+into you terminal. If you wish to keep the job running after logging out from the SSH session or
+closing your terminal, which is especially useful if one has chosen to run [`recon-all`], you should disown it:
+
+    disown %fs2zef_job_number
+
+where `fs2zef_job_number` can be discovered by typing
+
+    jobs
+
+into the terminal. After disowning, the job should have disappeared from the list of jobs.
 
 To see help for `fs2zef`, type
 
