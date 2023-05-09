@@ -25,7 +25,7 @@ where
   input files, either *a single* NIFTI (`.nii`) file, or *1 or multiple* DICOM
   (`.dcm`) files.
 
-To see help for [`fs2zef`](./fs2zef.m), type
+To see help for `fs2zef`, type
 
 	help mri2mesh.fs2zef
 
