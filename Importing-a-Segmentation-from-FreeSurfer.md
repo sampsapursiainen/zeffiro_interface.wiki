@@ -32,7 +32,7 @@ Alternatively, one might want to run the segmentation generation via a terminal 
 external to Matlab. This might happen when connecting to a remote workstation via SSH, for
 example. In this case, once again navigate to the Zeffiro Interface root folder and type
 
-    matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("segmentation_output_folder", "recon_all_output_folder" [,"recon_all_input_files"])' &> fs2zef.log &
+    matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("/path/to/segmentation_output_folder", "/path/to/recon_all_output_folder" [,"/path/to/recon_all_input_files"])' &> fs2zef.log &
 
 noting the differene between single and double quotation marks `'` and `"`. This will run
 the job in the background, and write the output of the program into the file
