@@ -122,7 +122,7 @@ then be imported to Zeffiro, and finite element mesh construction can start.
 ## Old instructions
 
 Instructions on how to import a segmentation from FreeSurfer:
-
+```sh
 	#Commands needed for extracting data from Freesurefer to Zeffiro.
 	#Atena Rezaei, 2019.
 	#System specific variable definitions
@@ -301,4 +301,4 @@ Instructions on how to import a segmentation from FreeSurfer:
 	mri_mergelabels -d $OUT_DIR/rh.aparc_36/ -o $OUT_DIR/rh_labels_36.asc
 
 	matlab -nodisplay -nosplash -nodesktop -r "dir_name = '$OUT_DIR/';a = dlmread([dir_name 'lh_labels_76.asc'],' ',2,0);a = a(:,[1,3,5,7]);save -ascii lh_points_76.dat a; a = dlmread([dir_name 'rh_labels_76.asc'],' ',2,0);a = a(:,[1,3,5,7]); save -ascii rh_points_76.dat a; a = dlmread([dir_name 'lh_labels_36.asc'],' ',2,0);a = a(:,[1,3,5,7]);  save -ascii  lh_points_36.dat a; a = dlmread([dir_name 'rh_labels_36.asc'],' ',2,0);a = a(:,[1,3,5,7]); save -ascii rh_points_36.dat a;quit";
-
+```
