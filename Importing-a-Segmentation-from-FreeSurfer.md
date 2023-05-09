@@ -34,7 +34,7 @@ example. In this case, once again navigate to the Zeffiro Interface root folder 
 
     matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("/path/to/segmentation_output_folder", "/path/to/recon_all_output_folder" [,"/path/to/recon_all_input_files"])' &> fs2zef.log &
 
-and noting the difference between single and double quotation marks `'` and `"`. This will
+noting the difference between single and double quotation marks `'` and `"`. This will
 run the job in the background, and write the output of the program into the file `fs2zef.log`
 in the folder that the command was invoked from. To see the output, type
 
