@@ -1,5 +1,3 @@
-# mri2mesh
-
 The module `mri2mesh` in the Zeffiro interface root folder contains the Matlab function `fs2zef`, which can be
 used to generate a segmentation with the aid of the [FreeSurfer] software
 suite. The folder also houses a segmentation import script
