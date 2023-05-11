@@ -90,58 +90,6 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 The `Make all` button will run the FE mesh and lead field matrix generation routines together with the LF source interpolation procedure, allowing one to perform the whole forward simulation process with a single click. The simplest way to obtain a forward simulation is to run `Make all` after  importing a segmentation as a set of ASCII files as described below. 
 
-## Importing an ASCII segmentation 
-
-ZI allows one to import a surface segmentation consisting of a set of ASCII files. 
-For importing, the import fole (.ZEF) file should be placed in the folder containing 
-the segmentation and opened via the menu item `Import ASCII segmentation from folder`. 
-The filescan be either DAT files containing either points or triangles, or ASC
-files exported from the FreeSurfer Software Suite.
-
-In the former case, the folder must contain two files per each triangular
-tissue surface mesh (filename_points.dat and filename_triangles.dat),
-whereas in the latter case a single file is needed (filename.asc) per a
-mesh. Each line in the list below corresponds to a single mesh. Each
-compartment in the segmentation is described by one or more meshes which
-will be automatically merged in the import process. The compartment
-identifiers are the following:
-
-sensor_points, sensor_directions, white_matter, grey_matter, csf, skull,
-skin, detail_1, detail_2, ..., detail_22.
-
-Of these, a mesh for each tissue compartment is specified by a single
-comma-separated line of the following form:
-
-filename, compartment name, scaling, sigma, priority, activity, name,
-invert, extension
-
-Here, the filename appears without any extensions; compartment_name is as
-in the list above, scaling, sigma and priority parameters are as in ZI's
-segmentation window with 0 corresponding to the default value; activity is
-a number describing the activity of the compartment (0 = inactive, 1 =
-constrained activity, 2 = unconstrained activity, or 3 = inner cortex [for
-white_matter only]); name is the compartment name as it appears in ZI;
-invert is for inverting an inward-pointing surface normal (0=not inverted,
-1=inverted); and extension is either ASC (asc) or DAT (dat) for FreeSurfer
-and other meshes, respectively.
-
-In the special case of sensor_points and sensor_directions, it is only
-possible to use the DAT format. Each one of these is imported via a single
-file (filename.dat), and the line for importing is of the form:
-
-filename, compartment name, scaling, x-translation, y-translation,
-z-translation, xy-rotation, yz-rotation, zx-rotation
-
-The scaling, translating and rotation parameters are as they appear in
-ZI's segmentation tool, and selecting 0 for them, means that the default
-value will be used.
-
-Any compartment-specific parameter can be imported only once. In case
-there are multiple definitions in the list for a single compartment, only
-the first one counts. The parcellation tool will distinguish the meshes 
-merged into a single compartment displaying them as part 1, 2, etc. in
-the respective order.
-
 ## Inverse computations (IAS MAP estimation)
 
 **(1)** Import data. This can be done either via the `Ìnverse tools` menu or by directly associating `zef.measurements` with a dataset. The number of rows in the measurement array should coincide with that of the sensors. The number of columns is considered as the number of the recorded time steps. If the dataset is a _cell_ array, then the cell entries are considered as different segments. 
