@@ -35,13 +35,14 @@ example. In this case, once again navigate to the Zeffiro Interface root folder 
     matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("/path/to/segmentation_output_folder", "/path/to/recon_all_output_folder" [,"/path/to/recon_all_input_files"])' &> fs2zef.log &
 
 noting the difference between single and double quotation marks `'` and `"`. This will
-run the job in the background, and write the output of the program into the file `fs2zef.log`
-in the folder that the command was invoked from. To see the latest lines of output, type
+run the job in the background, and writes the output of the program into the file `fs2zef.log`
+in the folder that the command was invoked from. To see the latest lines of output for `recon-all`, type
 
     tail -30 recon_all_output_folder/scripts/recon-all.log
 
-into your terminal. **Note** that on macOS, the log file might not be generated, if you have done
-the redirection of the output, as mentioned above.
+into your terminal. **Note** that on macOS, the `recon-all` log file might not be generated, if you have done
+the redirection of the output into `fs2zef.log`, as mentioned above. To view `fs2zef` output, use the `tail`
+command on `fs2zef.log` instead.
 
 If you wish to keep the job running after logging out from the SSH session or closing your terminal,
 which is especially useful if one has chosen to run [recon-all], you should disown it:
