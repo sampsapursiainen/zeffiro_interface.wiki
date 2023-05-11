@@ -76,7 +76,7 @@ to `mgz` and then to `asc`.
 First navigate to the Zeffiro Interface root folder and invoke function on the Matlab command line:
 
 ```matlab
-	mri2mesh.fs2zef(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
+mri2mesh.fs2zef(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
 ```
 
 where
@@ -129,12 +129,12 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
   terminal, which is especially useful if one has chosen to run `recon-all`, you should disown it:
 
   ```bash
-    disown %fs2zef_job_number
+  disown %fs2zef_job_number
   ```
 
   where `fs2zef_job_number` can be discovered by typing
   ```bash
-      jobs
+  jobs
   ```
 
   into the terminal. After disowning, the job should have disappeared from the list of jobs.
@@ -142,12 +142,12 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 - To see help for `fs2zef`, type
 
   ```matlab
-      help mri2mesh.fs2zef
+  help mri2mesh.fs2zef
   ```
 
   or
   ```matlab
-      doc mri2mesh.fs2zef
+  doc mri2mesh.fs2zef
   ```
 
   on the Matlab command line.
