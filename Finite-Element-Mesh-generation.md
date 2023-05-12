@@ -1,5 +1,3 @@
-# Mesh generation
-
 This page describes how one might generate a finite element mesh from an imported surface segmentation.
 
 ## Generating a Mesh via the GUI
