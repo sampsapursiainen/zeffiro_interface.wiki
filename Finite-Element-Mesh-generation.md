@@ -54,7 +54,7 @@ zef_save(zef,'zef_meshing_example.mat','data/');
 
 The list of the meshing-related fields is given below.
 
-## Meshing-related fields
+## Meshing-related `zef` fields
 
 ### zef.mesh_resolution (1,1) double { mustBePositive }
 
