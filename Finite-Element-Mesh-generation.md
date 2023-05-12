@@ -54,6 +54,6 @@ The list of the meshing-related fields is given below.
 
 ## Meshing-related fields
 
-### `zef.mesh_resolution (1,1) double { mustBePositive }`
+### zef.mesh_resolution (1,1) double { mustBePositive }
 
-### `zef.fieldname (size) type { validators }`
+### zef.fieldname (size) type { validators }
