@@ -1,4 +1,4 @@
-This page describes how one might generate a finite element mesh from an imported surface segmentation.
+This page describes how one might generate a finite element mesh from an imported surface segmentation. The meshing algorithm is based on the article *Highly Adaptive and Automated Tetrahedral Mesh Generator for Multi-Compartment Human Head Model with Deep Brain Structures in EEG* ([arXiv][article]).
 
 ## Generating a Mesh via the GUI
 
@@ -57,5 +57,9 @@ The list of the meshing-related fields is given below.
 ### zef.mesh_resolution (1,1) double { mustBePositive }
 
 Describes the base resolution of the mesh before any refinement or other post-processing has taken place. The units are in millimeters (mm).
+
+### zef.mesh_smoothing_on (1,1) logical
+
+Somehow describes whether smoothing will be applied, after the 
 
 ### zef.fieldname (size) type { validators }
