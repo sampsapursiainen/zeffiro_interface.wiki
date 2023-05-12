@@ -56,4 +56,6 @@ The list of the meshing-related fields is given below.
 
 ### zef.mesh_resolution (1,1) double { mustBePositive }
 
+Describes the base resolution of the mesh before any refinement or other post-processing has taken place. The units are in millimeters (mm).
+
 ### zef.fieldname (size) type { validators }
