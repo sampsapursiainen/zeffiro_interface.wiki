@@ -58,7 +58,7 @@ The list of the meshing-related fields is given below.
 
 ## Meshing-related `zef` fields
 
-Below is a listing of the fields of `zef` needed in mesh generation in alphabetical order. The fields titles have the format
+Below is a listing of the fields of `zef` needed in mesh generation in alphabetical order. The field desription titles have the format
 
     zef.fieldname (size) type { validators }
 
