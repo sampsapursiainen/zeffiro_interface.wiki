@@ -1,0 +1,51 @@
+# Mesh generation
+
+This page describes how one might generate a finite element mesh from an imported surface segmentation.
+
+## Generating a Mesh via the GUI
+
+There are 2 windows in Zeffiro Interface one needs to concern themselves with, when attempting to generate a mesh from an imported surface segmentation: the *Mesh tool* and Forward and inverse processing options. The latter can be found under **Menu tool > Settings > Forward and inverse processing options**.
+
+<div>
+<figure>
+<img width="80%" alt="Mesh tool" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/a2583689-0dcf-435e-8edf-d303bfcdbe5e"><br>
+<figcaption><b>Figure 1:</b> Mesh tool.</figcaption>
+</figure>
+</div>
+
+<div>
+<figure>
+<img width="80%" alt="Forward and inverse processing options" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/36a1c690-76ec-43b2-a149-b817ca45700d">
+<figcaption><b>Figure 2:</b> Forward and inverse processing options.</figcaption>
+</figure>
+</div>
+
+TODO
+
+## Generating a Mesh Programmatically
+
+To generate a mesh programmatically, one must first start up an instance of Zeffiro Interface and capture its core `struct`, so that the meshing-related fields can be modified:
+
+    % Start up Zeffiro.
+
+    zef = zeffiro_interface(args);
+
+    % Set meshing-related fields.
+
+    zef.meshing_field_1 = some_value;
+    ⋮
+    zef.meshing_field_N = some_value;
+
+    % Call the meshing routine to generate a mesh.
+
+    project_struct = zef_create_finite_element_mesh(project_struct);
+
+    % Save the project.
+
+    zef_save(project_struct,'zef_meshing_example.mat','data/');
+
+The list of the meshing-related fields is given below.
+
+## Meshing-related fields
+
+### zef.mesh_resolution (1,1) double { mustBePositive }
