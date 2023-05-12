@@ -128,19 +128,19 @@ TODO Description.
 
 ### zef.pml_max_size (TODO) TODO { TODO }
 
-TODO Description.
+TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_max_size_unit (TODO) TODO { TODO }
 
-TODO Description.
+TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_outer_radius (TODO) TODO { TODO }
 
-TODO Description.
+TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_outer_radius_unit (TODO) TODO { TODO }
 
-TODO Description.
+TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.preconditioner_tolerance (TODO) TODO { TODO }
 
