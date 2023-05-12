@@ -42,7 +42,9 @@ zef = zeffiro_interface('start_mode', 'nodisplay');
 % Set meshing-related fields.
 
 zef.meshing_field_1 = some_value;
-⋮
+
+...
+
 zef.meshing_field_N = some_value;
 
 % Call the meshing routine to generate a mesh.
