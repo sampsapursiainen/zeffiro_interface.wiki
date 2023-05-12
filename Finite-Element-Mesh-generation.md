@@ -76,15 +76,15 @@ Describes whether smoothing will be applied, after the base mesh has been genera
 
 TODO
 
-### zef.initial_mesh_mode TODO
+### zef.initial_mesh_mode (TODO) TODO { TODO }
 
 TODO
 
-### zef.meshing_accuracy (1,1) double
+### zef.meshing_accuracy (1,1) double { mustBePositive }
 
 TODO
 
-### zef.meshing_threshold (1,1) double
+### zef.meshing_threshold (1,1) double { mustBePositive }
 
 TODO
 
