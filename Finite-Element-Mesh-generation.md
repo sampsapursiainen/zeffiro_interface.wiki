@@ -56,6 +56,12 @@ The list of the meshing-related fields is given below.
 
 ## Meshing-related `zef` fields
 
+Below is a listing of the fields of `zef` needed in mesh generation. The fields titles have the format
+
+    zef.fieldname (size) type { validators }
+
+in the spirit of Matlab's class property and function argument validation syntax.
+
 ### zef.mesh_resolution (1,1) double { mustBePositive }
 
 Describes the base resolution of the mesh before any refinement or other post-processing has taken place. The units are in millimeters (mm).
@@ -63,5 +69,45 @@ Describes the base resolution of the mesh before any refinement or other post-pr
 ### zef.mesh_smoothing_on (1,1) logical
 
 Describes whether smoothing will be applied, after the base mesh has been generated. Without this, the resulting mesh will look rather blocky.
+
+### zef.mesh_relabeling TODO
+
+TODO
+
+### zef.initial_mesh_mode TODO
+
+TODO
+
+### zef.meshing_accuracy (1,1) double
+
+TODO
+
+### zef.meshing_threshold (1,1) double
+
+TODO
+
+### zef.use_fem_mesh_inflation (1,1) logical
+
+TODO
+
+### zef.fem_mesh_inflation_strength (1,1) double
+
+TODO
+
+### zef.mesh_smoothing_repetitions (1,1) logical
+
+TODO
+
+### zef.mesh_optimization_repetitions (1,1) uint32
+
+TODO
+
+### zef.mesh_optimization_parameter (1,1) double
+
+TODO
+
+### zef.mesh_labeling_approach (1,1) TODO { TODO }
+
+TODO
 
 ### zef.fieldname (size) type { validators }
