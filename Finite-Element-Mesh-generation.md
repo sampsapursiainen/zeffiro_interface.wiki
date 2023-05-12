@@ -7,14 +7,18 @@ There are 2 windows in Zeffiro Interface one needs to concern themselves with, w
 <div>
 <figure>
 <img width="80%" alt="Mesh tool" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/a2583689-0dcf-435e-8edf-d303bfcdbe5e"><br>
+<div>
 <figcaption><b>Figure 1:</b> Mesh tool.</figcaption>
+</div>
 </figure>
 </div>
 
 <div>
 <figure>
 <img width="80%" alt="Forward and inverse processing options" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/36a1c690-76ec-43b2-a149-b817ca45700d">
+<div>
 <figcaption><b>Figure 2:</b> Forward and inverse processing options.</figcaption>
+</div>
 </figure>
 </div>
 
