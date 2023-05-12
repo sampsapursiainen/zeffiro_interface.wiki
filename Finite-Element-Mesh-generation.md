@@ -62,6 +62,6 @@ Describes the base resolution of the mesh before any refinement or other post-pr
 
 ### zef.mesh_smoothing_on (1,1) logical
 
-Somehow describes whether smoothing will be applied, after the 
+Describes whether smoothing will be applied, after the base mesh has been generated. Without this, the resulting mesh will look rather blocky.
 
 ### zef.fieldname (size) type { validators }
