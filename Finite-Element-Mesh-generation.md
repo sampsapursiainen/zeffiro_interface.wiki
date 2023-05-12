@@ -1,4 +1,4 @@
-This page describes how one might generate a finite element mesh from an imported surface segmentation. The meshing algorithm is based on the article *Highly Adaptive and Automated Tetrahedral Mesh Generator for Multi-Compartment Human Head Model with Deep Brain Structures in EEG* ([arXiv]).
+This page describes how one might generate a finite element mesh from an imported surface segmentation in Zeffiro Interface. The meshing algorithm is based on the article *Highly Adaptive and Automated Tetrahedral Mesh Generator for Multi-Compartment Human Head Model with Deep Brain Structures in EEG* ([arXiv]).
 
 [arXiv]: https://arxiv.org/abs/2203.10000
 
