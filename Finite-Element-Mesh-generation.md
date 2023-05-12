@@ -33,7 +33,7 @@ To generate a mesh programmatically, one must first start up an instance of Zeff
 ```matlab
 % Start up Zeffiro.
 
-zef = zeffiro_interface(args);
+zef = zeffiro_interface('start_mode', 'nodisplay');
 
 % Set meshing-related fields.
 
