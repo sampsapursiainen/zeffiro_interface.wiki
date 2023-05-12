@@ -64,154 +64,42 @@ Below is a listing of the fields of `zef` needed in mesh generation. The fields 
 
 in the spirit of Matlab's class property and function argument validation syntax.
 
-### zef.mesh_resolution (1,1) double { mustBePositive }
-
-Describes the base resolution of the mesh before any refinement or other post-processing has taken place. The units are in millimeters (mm).
-
-### zef.mesh_smoothing_on (1,1) logical
-
-Describes whether smoothing will be applied, after the base mesh has been generated. Without this, the resulting mesh will look rather blocky.
-
-### zef.mesh_relabeling TODO
-
-TODO
-
-### zef.initial_mesh_mode (TODO) TODO { TODO }
-
-TODO
-
-### zef.meshing_accuracy (1,1) double { mustBePositive }
-
-TODO
-
-### zef.meshing_threshold (1,1) double { mustBePositive }
-
-TODO
-
-### zef.use_fem_mesh_inflation (1,1) logical
-
-TODO
-
-### zef.fem_mesh_inflation_strength (1,1) double
-
-TODO
-
-### zef.mesh_smoothing_repetitions (1,1) logical
-
-TODO
-
-### zef.mesh_optimization_repetitions (1,1) uint32
-
-TODO
-
-### zef.mesh_optimization_parameter (1,1) double
-
-TODO
-
-### zef.mesh_labeling_approach (1,1) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_compartments (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_number (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_on (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_compartments_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_number_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_surface_on_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_compartments (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_number (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_on (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_compartments_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_number_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.refinement_volume_on_2 (TODO) TODO { TODO }
-
-TODO
-
-### zef.initial_mesh_mode (TODO) TODO { TODO }
-
-TODO
-
-### zef.pml_outer_radius_unit (TODO) TODO { TODO }
-
-This might have something to do with the concept of *Perfectly Matched Layer* (PML). TODO.
-
-### zef.pml_max_size_unit (TODO) TODO { TODO }
-
-This might have something to do with the concept of *Perfectly Matched Layer* (PML). TODO.
-
-### zef.pml_outer_radius (TODO) TODO { TODO }
-
-This might have something to do with the concept of *Perfectly Matched Layer* (PML). TODO.
-
-### zef.pml_max_size (TODO) TODO { TODO }
-
-This might have something to do with the concept of *Perfectly Matched Layer* (PML). TODO.
-
-### zef.mesh_relabeling (TODO) TODO { TODO }
-
-TODO
-
-### zef.fix_outer_surface (TODO) TODO { TODO }
-
-TODO
-
-### zef.exclude_box (TODO) TODO { TODO }
-
-TODO
-
-### zef.reduce_labeling_outliers (TODO) TODO { TODO }
-
-TODO
-
-### zef.lead_field_filter_quantile (TODO) TODO { TODO }
-
-TODO
-
-### zef.adaptive_refinement_on (TODO) TODO { TODO }
-
-TODO
-
+### zef.adaptive_refinement_compartments (TODO) TODO { TODO }
 ### zef.adaptive_refinement_k_param (TODO) TODO { TODO }
-
-TODO
-
-### zef.adaptive_refinement_thresh_val (1,1) double
-
-TODO
-
-### zef.fieldname (size) type { validators }
-
-Add missing fields here.
+### zef.adaptive_refinement_number (TODO) TODO { TODO }
+### zef.adaptive_refinement_on (TODO) TODO { TODO }
+### zef.adaptive_refinement_thresh_val (TODO) TODO { TODO }
+### zef.exclude_box (TODO) TODO { TODO }
+### zef.fem_mesh_inflation_strength (TODO) TODO { TODO }
+### zef.fix_outer_surface (TODO) TODO { TODO }
+### zef.initial_mesh_mode (TODO) TODO { TODO }
+### zef.mesh_labeling_approach (TODO) TODO { TODO }
+### zef.mesh_optimization_parameter (TODO) TODO { TODO }
+### zef.mesh_optimization_repetitions (TODO) TODO { TODO }
+### zef.mesh_relabeling (TODO) TODO { TODO }
+### zef.mesh_smoothing_repetitions (TODO) TODO { TODO }
+### zef.meshing_threshold (TODO) TODO { TODO }
+### zef.pml_max_size (TODO) TODO { TODO }
+### zef.pml_max_size_unit (TODO) TODO { TODO }
+### zef.pml_outer_radius (TODO) TODO { TODO }
+### zef.pml_outer_radius_unit (TODO) TODO { TODO }
+### zef.preconditioner_tolerance (TODO) TODO { TODO }
+### zef.reduce_labeling_outliers (TODO) TODO { TODO }
+### zef.refinement_surface_compartments (TODO) TODO { TODO }
+### zef.refinement_surface_compartments_2 (TODO) TODO { TODO }
+### zef.refinement_surface_number (TODO) TODO { TODO }
+### zef.refinement_surface_number_2 (TODO) TODO { TODO }
+### zef.refinement_surface_on (TODO) TODO { TODO }
+### zef.refinement_surface_on_2 (TODO) TODO { TODO }
+### zef.refinement_volume_compartments (TODO) TODO { TODO }
+### zef.refinement_volume_compartments_2 (TODO) TODO { TODO }
+### zef.refinement_volume_number (TODO) TODO { TODO }
+### zef.refinement_volume_number_2 (TODO) TODO { TODO }
+### zef.refinement_volume_on (TODO) TODO { TODO }
+### zef.refinement_volume_on_2 (TODO) TODO { TODO }
+### zef.smoothing_steps_ele (TODO) TODO { TODO }
+### zef.smoothing_steps_surf (TODO) TODO { TODO }
+### zef.smoothing_steps_vol (TODO) TODO { TODO }
+### zef.streamline_linewidth (TODO) TODO { TODO }
+### zef.submesh_num (TODO) TODO { TODO }
+### zef.use_fem_mesh_inflation (TODO) TODO { TODO }
