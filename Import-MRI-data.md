@@ -35,9 +35,20 @@ We will need this tool to convert the subject MRI images to a set of `.mgz` file
 cortical reconstruction using available command line utilities.
 
 You should install FreeSurfer using the instructions provided on
-their [website](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads). Note that installing
-FreeSurfer on computer with Windows OS will require using Windows Subsystem for Linux (WSL) which
-goes out of the scope of this article.
+their [website](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads).
+
+<table border="0">
+  <tr>
+    <td>⚠️</td>
+    <td width="1000">
+      <b>Working on Windows is not guaranteed</b>
+      <br />
+      Note that installing FreeSurfer on computer with Windows OS will require using Windows Subsystem
+      for Linux (WSL) which goes out of the scope of this article and was never tested by the developers
+      of Zeffiro.
+    </td>
+  </tr>
+</table>
 
 After the installation is complete you will need to set the `$FREESURFER_HOME` environment variable
 in your `.bashrc` file, or via any other suitable means if you use a shell other than Bash (
