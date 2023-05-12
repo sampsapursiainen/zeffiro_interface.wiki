@@ -28,23 +28,25 @@ TODO
 
 To generate a mesh programmatically, one must first start up an instance of Zeffiro Interface and capture its core `struct`, so that the meshing-related fields can be modified:
 
-    % Start up Zeffiro.
+```matlab
+% Start up Zeffiro.
 
-    zef = zeffiro_interface(args);
+zef = zeffiro_interface(args);
 
-    % Set meshing-related fields.
+% Set meshing-related fields.
 
-    zef.meshing_field_1 = some_value;
-    ⋮
-    zef.meshing_field_N = some_value;
+zef.meshing_field_1 = some_value;
+⋮
+zef.meshing_field_N = some_value;
 
-    % Call the meshing routine to generate a mesh.
+% Call the meshing routine to generate a mesh.
 
-    project_struct = zef_create_finite_element_mesh(project_struct);
+project_struct = zef_create_finite_element_mesh(project_struct);
 
-    % Save the project.
+% Save the project.
 
-    zef_save(project_struct,'zef_meshing_example.mat','data/');
+zef_save(project_struct,'zef_meshing_example.mat','data/');
+```
 
 The list of the meshing-related fields is given below.
 
