@@ -26,7 +26,9 @@ TODO
 
 ## Generating a Mesh Programmatically
 
-To generate a mesh programmatically, one must first start up an instance of Zeffiro Interface and capture its core `struct`, usually referred to as `zef`, so that the meshing-related fields can be modified:
+To generate a mesh programmatically, one must first start up an instance of Zeffiro Interface and capture its core [`struct`][struct], usually referred to as `zef`, so that the meshing-related fields can be modified:
+
+[struct]: https://se.mathworks.com/help/matlab/ref/struct.html
 
 ```matlab
 % Start up Zeffiro.
