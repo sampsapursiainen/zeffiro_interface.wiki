@@ -50,8 +50,12 @@ more parameters than just Electrical conductivity by changing the profile (Advan
 <img width="800" alt="Mesh tool screenshot" src="https://user-images.githubusercontent.com/6589665/237025888-20e9139a-7875-45d4-b6d2-63d93d4c770c.png" />
 
 
-This paper provides detailed explanations about the mesh generation
+This wiki page describes how to generate FEM mesh using ZI:
+[Finite Element Mesh generation](../Finite-Element-Mesh-generation)
+
+This paper provides mathematical details about the mesh generation
 process: [https://arxiv.org/abs/2203.10000](https://arxiv.org/abs/2203.10000)
+
 
 | Option name                          | Description                                                                                                                                                                                                                                                                                 |
 |--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
