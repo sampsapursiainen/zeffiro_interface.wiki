@@ -166,15 +166,26 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 ### Full pipeline example
 
 ```bash
-mkdir ~/recon_output # create a new directory for the .mgz files
-mkdir -p ~/segmentation/subject_name # create a new directory for the `.asc` files
+###### DEFINE YOUR PATHS HERE ######
 
-cd ~/zeffiro_interface # change directory to the Zeffiro Interface root folder
-nohup matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("~/segmentation/subject_name", "~/recon_output/subject_name", "~/MRI_DATA/IXI643-HH-2787-T1.nii.gz")' &
-tail -f ~/segmentation/subject_name/scripts/recon-all.log # ctrl+c to exit
+cd ~/Documents/MATLAB/zeffiro_interface # Zeffiro Interface root folder
 
-# After the reconstruction is done use ctrl+c to exit and check the `fs2zef.log` file
-tail -f ./fs2zef.log
+export INPUT_DATA=~/Downloads/IXI-T1/IXI012-HH-1211-T1.nii.gz # Subject's MRI data
+export SEGMENTATION_OUTPUT=~/segmentation # output directory 
+export SUBJECT_NAME=Anonymous # name or id or a subject
+
+
+####### DO NOT CHANGE THE CODE BELOW ###### 
+
+mkdir -p ${SEGMENTATION_OUTPUT}/${SUBJECT_NAME} # create a new directory for the `.asc` files
+mkdir -p $SUBJECTS_DIR # create a new directory for the .mgz files
+
+nohup matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef(fullfile(getenv("SEGMENTATION_OUTPUT"), getenv("SUBJECT_NAME")), fullfile(getenv("SUBJECTS_DIR"), getenv("SUBJECT_NAME")), getenv("INPUT_DATA"))' &
+
+sleep 10 && tail -f ${SUBJECTS_DIR}/${SUBJECT_NAME}/scripts/recon-all.log # ctrl+c to stop reading logs
+
+# After the reconstruction is done check alse the `nohup.out` file
+tail -f ./nohup.out
 ```
 
 ## Importing into Zeffiro
