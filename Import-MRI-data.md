@@ -167,11 +167,11 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 
 ```bash
 mkdir ~/recon_output # create a new directory for the .mgz files
-mkdir ~/segmentation/subject_name # create a new directory for the `.asc` files
+mkdir -p ~/segmentation/subject_name # create a new directory for the `.asc` files
 
 cd ~/zeffiro_interface # change directory to the Zeffiro Interface root folder
 nohup matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("~/segmentation/subject_name", "~/recon_output/subject_name", "~/MRI_DATA/IXI643-HH-2787-T1.nii.gz")' &
-tail -f ~/segmentation/subject_name/scripts/recon-all.log # 
+tail -f ~/segmentation/subject_name/scripts/recon-all.log # ctrl+c to exit
 
 # After the reconstruction is done use ctrl+c to exit and check the `fs2zef.log` file
 tail -f ./fs2zef.log
