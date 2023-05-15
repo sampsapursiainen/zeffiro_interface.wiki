@@ -182,7 +182,7 @@ mkdir -p $SUBJECTS_DIR # create a new directory for the .mgz files
 
 nohup matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef(fullfile(getenv("SEGMENTATION_OUTPUT"), getenv("SUBJECT_NAME")), fullfile(getenv("SUBJECTS_DIR"), getenv("SUBJECT_NAME")), getenv("INPUT_DATA"))' &
 
-sleep 10 && tail -f ${SUBJECTS_DIR}/${SUBJECT_NAME}/scripts/recon-all.log # ctrl+c to stop reading logs
+sleep 10 && cat nohup.out && tail -f ${SUBJECTS_DIR}/${SUBJECT_NAME}/scripts/recon-all.log # ctrl+c to stop reading logs
 
 # After the reconstruction is done check alse the `nohup.out` file
 tail -f ./nohup.out
