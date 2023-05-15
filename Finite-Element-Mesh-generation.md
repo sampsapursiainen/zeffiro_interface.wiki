@@ -4,7 +4,7 @@ This page describes how one might generate a finite element mesh from an importe
 
 ## Generating a Mesh via the GUI
 
-There are 2 windows in Zeffiro Interface one needs to concern themselves with, when attempting to generate a mesh from an imported surface segmentation: the *Mesh tool* and Forward and inverse processing options. The latter can be found under **Menu tool > Settings > Forward and inverse processing options**.
+There are 2 windows in Zeffiro Interface one needs to concern themselves with, when attempting to generate a mesh from an imported surface segmentation: the *Mesh tool* and *Forward and inverse processing options*. The latter can be found under **Menu tool > Settings > Forward and inverse processing options**.
 
 <div>
 <figure>
