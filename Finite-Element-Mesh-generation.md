@@ -8,7 +8,7 @@ There are 2 windows in Zeffiro Interface one needs to concern themselves with, w
 
 <div>
 <figure>
-<img width="80%" alt="Mesh tool" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/a2583689-0dcf-435e-8edf-d303bfcdbe5e"><br>
+<img name="figure-1" width="80%" alt="Mesh tool" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/a2583689-0dcf-435e-8edf-d303bfcdbe5e"><br>
 <div>
 <figcaption><b>Figure 1:</b> Mesh tool.</figcaption>
 </div>
@@ -17,7 +17,7 @@ There are 2 windows in Zeffiro Interface one needs to concern themselves with, w
 
 <div>
 <figure>
-<img width="80%" alt="Forward and inverse processing options" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/36a1c690-76ec-43b2-a149-b817ca45700d">
+<img name="figure-2" width="80%" alt="Forward and inverse processing options" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/19917000/36a1c690-76ec-43b2-a149-b817ca45700d">
 <div>
 <figcaption><b>Figure 2:</b> Forward and inverse processing options.</figcaption>
 </div>
@@ -25,36 +25,38 @@ There are 2 windows in Zeffiro Interface one needs to concern themselves with, w
 </div>
 <br/><br/>
  
-A high-resolution tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. A mesh can be created either on command line using, e.g., the example scripts provided in the repository, or by using the graphical user interface. If the latter is the case, one can proceed according to the following points (see also this [video](https://youtu.be/1FeVPIA0eJE)):
+A high-resolution tetrahedral FE mesh can be created based on a polygonal (triangular) surface segmentation of the head and its compartments. A mesh can be created either on command line using, e.g., the example scripts provided in the repository, or by using the graphical user interface. If the latter is the case, one can proceed according to the following points:
 
-**(1)** Go to the home folder and start Zeffiro with the command `zeffiro_interface`.
+[//]: # (TODO: Update 1st step in the instructions below.)
 
-**(3)** Start a project by defining _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes either by importing them as a package or by using the segmentation tool. Each layer can be fine-tuned through rotation,  scaling and affine mappings. Any changes to the segmentation, will be automatically committed when starting the mesh generation process and can be also obtained by clicking the `Apply transform` button.  
+1. Start a project by defining _Sensor_ locations and (magnetometer) orientations together with the points and triangles of the surface meshes either by importing them as a package or by using the segmentation tool. Each layer can be fine-tuned through rotation,  scaling and affine mappings. Any changes to the segmentation, will be automatically committed when starting the mesh generation process and can be also obtained by clicking the `Apply transform` button.
 
-**(4)** Check that each tissue layer will have the desired conductivity value (`Sigma`). Other parameters can be defined via the parameter profile.
+2. Check that each tissue layer will have the desired conductivity value (`Sigma`). Other parameters can be defined via the parameter profile.
 
-**(5)** After the segmentation has been defined, visualize the surfaces by pressing the _Visualize surfaces_ button (**Figure 2**). The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Clipping plane` check box will add a clipping plane. The drop-down menu `Visualization type` should be set to `Domain labels`, meaning that the compartment structure of the volume conductor model is examined. 
+3. After the segmentation has been defined, visualize the surfaces by pressing the _Visualize surfaces_ button of the [Mesh Visualization tool][mesh-visualization-tool]. The `Visible` check box for each tissue layer will determine whether or not the layer in question will be shown. Checking the `Clipping plane` check box will add a clipping plane. The drop-down menu `Visualization type` should be set to `Domain labels`, meaning that the compartment structure of the volume conductor model is examined. 
+
+[mesh-visualization-tool]: ../Tools-Overview#mesh-visualization-tool
 
 <figure>
-  <img src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png" alt="Surface meshes" width="80%" >
+  <img name="figure-3" src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/surface_meshes.png" alt="Surface meshes" width="80%" >
   <br/>
-  <figcaption></figcaption><b>Figure</b>: <i>Triangular surface segmentation of a brain cut by an axial, coronal and sagittal plane in the frontal lobe. The compartments correspond to the color labels given in the bottom part of the image.</i></figcaption>
+  <figcaption><b>Figure 3</b>: <i>Triangular surface segmentation of a brain cut by an axial, coronal and sagittal plane in the frontal lobe. The compartments correspond to the color labels given in the bottom part of the image.</i></figcaption>
 </figure> 
 <br/><br/>
 
-**(6)** After defining the surface segmentation, the volumetric (tetrahedral) FE mesh can be generated by pressing the `Create FEM mesh` button. The mesh resolution (tetrahedron size) can be defined via the `Mesh resolution`. The FE mesh can be smoothed, refined and inflated. These properties can be controlled via the options of the `Mesh tool` and those of the `Forward and inverse processing options` menu. Once the FE mesh has been generated, the mesh can be fine tuned via the `Postprocess FEM mesh` button.
+4. After defining the surface segmentation, the volumetric (tetrahedral) FE mesh can be generated by pressing the `Create FEM mesh` button. The mesh resolution (tetrahedron size) can be defined via the `Mesh resolution`. The FE mesh can be smoothed, refined and inflated. These properties can be controlled via the options of the `Mesh tool` and those of the `Forward and inverse processing options` menu. Once the FE mesh has been generated, the mesh can be fine tuned via the `Postprocess FEM mesh` button.
 
-**(7)** When the FE mesh is ready, the result can be visualized using the `Visualize volume` button with `Domain labels` (conductivity structure) as the `Visualization type`. An example of a volumetric mesh is given in **Figure 5**. 
+4. When the FE mesh is ready, the result can be visualized using the `Visualize volume` button with `Domain labels` (conductivity structure) as the `Visualization type`. An example of a volumetric mesh is given in [Figure 4](#figure-4-1). 
 
-**(8)** After finishing, save the project for further use.
+5. After finishing, save the project for further use.
 
 **Note:** It is preferable to set `Meshing accuracy` to one (default value) in order to achieve the best possible perfomance. Using a value between 0 and 1 will, in principle, speed up the segmentation process, but can also reduce the quality of the outcome for thin layers. 
 
 <figure>
-  <img src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png" alt="Volumetric mesh" width="49%">
-  <img src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh_with_edges.png" alt="Volumetric mesh" width="49%">
+  <img name="figure-4-1" src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh.png" alt="Volumetric mesh" width="49%">
+  <img name="figure-4-2" src="https://github.com/sampsapursiainen/zeffiro_interface/blob/master/data/media/volume_mesh_with_edges.png" alt="Volumetric mesh" width="49%">
   <br/>
-  <figcaption></figcaption><b>Figure</b>: <i>A volumetric tetrahedral mesh with 0.65 mm resolution in the active brain layers.</i></figcaption>
+  <figcaption><b>Figure 4</b>: <i>A volumetric tetrahedral mesh with 0.65 mm resolution in the active brain layers.</i></figcaption>
 </figure>
 <br/><br/>
 
