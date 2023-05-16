@@ -2,13 +2,7 @@
 
 ## Zeffiro Interface overview
 
-_Zeffiro Interface_ (ZI), © 2018- Sampsa Pursiainen & ZI Development Team, is an open source code package constituting an accessible tool for multidisciplinary finite element method (FEM) assisted forward and inverse simulations in complex geometries. ZI has been started as a project to enable the use of finite elements (FE) in Electro/Magnetoencephalography (EEG/MEG). Its parameter structure is modular to allow a wider applicability in multiphysics applications of inverse problems. Install ZI using [zeffiro_downloader](https://raw.githubusercontent.com/sampsapursiainen/zeffiro_interface/master/zeffiro_downloader.m) to allow automatic updates between the local and remote repositories. To obtain the downloader in matlab command line, use: 
-
-`urlwrite('https://raw.githubusercontent.com/sampsapursiainen/zeffiro_interface/master/zeffiro_downloader.m','zeffiro_downloader.m');`
-
-The the repository can be downloaded to folder _my_folder_ by the command: 
-
-`zeffiro_downloader('folder_name','my_folder');`
+_Zeffiro Interface_ (ZI), © 2018- Sampsa Pursiainen & ZI Development Team, is an open source code package constituting an accessible tool for multidisciplinary finite element method (FEM) assisted forward and inverse simulations in complex geometries. ZI has been started as a project to enable the use of finite elements (FE) in Electro/Magnetoencephalography (EEG/MEG). Its parameter structure is modular to allow a wider applicability in multiphysics applications of inverse problems.
 
 ### Using ZI with a human brain geometry
 
