@@ -191,6 +191,7 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 ```bash
 ###### DEFINE YOUR PATHS HERE ######
 
+set -k
 cd ~/Documents/MATLAB/zeffiro_interface # Zeffiro Interface root folder
 
 export INPUT_DATA=~/Downloads/IXI-T1/IXI012-HH-1211-T1.nii.gz # Subject MRI data
