@@ -35,7 +35,7 @@ We will need this tool to convert the subject MRI images to a set of `.mgz` file
 cortical reconstruction using available command line utilities.
 
 You should install FreeSurfer using the instructions provided on
-their [website](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads).
+their [website](https://surfer.nmr.mgh.harvard.edu/fswiki/rel7downloads). Alternatively, you may use the [official Docker Image](https://hub.docker.com/r/freesurfer/freesurfer).
 
 <table border="0">
   <tr>
@@ -71,6 +71,8 @@ After the FreeSurfer is successfully installed you will need to get a license fi
 form on FreeSurfer [registration page](https://surfer.nmr.mgh.harvard.edu/registration.html). They
 will send you a `license.txt` file that should be renamed to `.license` and placed into the
 application's directory.
+
+
 
 ## Reconstruction
 
@@ -170,7 +172,7 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 
 cd ~/Documents/MATLAB/zeffiro_interface # Zeffiro Interface root folder
 
-export INPUT_DATA=~/Downloads/IXI-T1/IXI012-HH-1211-T1.nii.gz # Subject's MRI data
+export INPUT_DATA=~/Downloads/IXI-T1/IXI012-HH-1211-T1.nii.gz # Subject MRI data
 export SEGMENTATION_OUTPUT=~/segmentation # output directory 
 export SUBJECT_NAME=Anonymous # name or id or a subject
 
