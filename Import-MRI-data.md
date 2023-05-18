@@ -67,6 +67,27 @@ echo 'source $FREESURFER_HOME/SetUpFreeSurfer.sh' >> ~/.zshrc
 ⚠️ Before running command above, make sure the paths are correct and lead to the installed version
 of the apps
 
+You can validate if the installation was successful by opening a new terminal session and running command
+```bash
+recon-all --version; matlab -help | head
+```
+The expected output will be similar to the following 
+```
+freesurfer-darwin-macOS-7.3.2-20220804-6354275
+
+    Usage:  matlab [-h|-help] | [-n | -e]
+                   [v=variant]
+                   [-c licensefile] [-display Xdisplay | -nodisplay]
+                   [--noFigureWindows]
+                   [-nosplash] [-debug]
+                   [-softwareopengl | -nosoftwareopengl]
+                   [-desktop | -nodesktop | -nojvm]
+                   [-batch MATLAB_command | -r MATLAB_command]
+                   [-sd folder | -useStartupFolderPref]
+```
+
+
+
 After the FreeSurfer is successfully installed you will need to get a license file by filling the
 form on FreeSurfer [registration page](https://surfer.nmr.mgh.harvard.edu/registration.html). They
 will send you a `license.txt` file that should be renamed to `.license` and placed into the
