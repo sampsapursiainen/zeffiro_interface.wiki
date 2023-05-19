@@ -68,12 +68,6 @@ The next step is to compute the lead field matrix (see also the [video](https://
 
 **(6)** Once the lead field matrix has been computed, the heavy forward modelling phase is done and it is a good idea to save the project. A project with a lead field matrix can be easily operated in a lower performance computer, for example, a laptop, whereas high-resolution volumetric simulations are the easiest to be run using a workstation.
 
-## Importing an ASCII segmentation 
-
-ZI allows one to import a surface segmentation consisting of a set of triangle meshes from various file types, in particular, .STL, .DAT and .ASC (ASCII) files. For importing, the import fole (.ZEF) file should be placed in the folder containing 
-the segmentation and opened via the `Import` menu, e.g., `Import data to project`. 
-An example folder containing a full multi-compartment head segmentation together with a file _import_segmentation.zef_ for importing those can be found in the _scripts_ folder. 
-
 ## Inverse computations (IAS Inversion)
 
 The following gives an example on how to invert data using `IAS Inversion`, which is one of the inverse tools. 
