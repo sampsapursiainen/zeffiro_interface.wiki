@@ -6,7 +6,7 @@ TODO
 
 ## Generating a lead field programmatically
 
-To generate a mesh programmatically, one must first start up an instance of Zeffiro Interface and capture its core [`struct`][struct], usually referred to as `zef`, so that the meshing-related fields can be modified:
+To generate a lead field matrix programmatically, one must first start up an instance of Zeffiro Interface and capture its core [`struct`][struct], usually referred to as `zef`, so that the lead field -related fields can be modified:
 
 [struct]: https://se.mathworks.com/help/matlab/ref/struct.html
 
