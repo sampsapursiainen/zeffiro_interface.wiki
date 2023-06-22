@@ -3,8 +3,8 @@ This page gives quick instructions on how to get started with Zeffiro Interface 
 urlwrite('https://tinyurl.com/zeffiro','zeffiro_downloader.m');
 zeffiro_downloader('folder_name','zeffiro_example’); 
 
-Any other branch can be downloaded by specifying the branch name <branchname> for the toolbox as follows: 
+Any other branch can be downloaded by specifying the branch name branchname for the toolbox as follows: 
 
-zeffiro_downloader('folder_name','zeffiro_example’,'branch_name',<branchname>); 
+zeffiro_downloader('folder_name','zeffiro_example’,'branch_name',branchname); 
 
 For more options, please refer to the help of zeffiro_downloader.m script. Other parts and toolboxes downloaded by zeffiro_downloader.m are listed in the zeffiro_setup.m script, which is run by the downloader and can be modified freely. Of Matlab's toolboxes, at least Parallel Computing Toolbox and Statistics and Machine Learning Toolbox are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, Matlab will request downloading those, when they are called by the scripts. 
