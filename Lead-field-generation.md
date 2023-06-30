@@ -96,6 +96,16 @@ zef_save(zef,'zef_meshing_example.mat','data/');
 The list of the meshing-related fields is given below.
 
 
-### Fields of `zef` related to lead field generation
+### Fields of `zef` related to lead field generation (TODO)
 
-TODO
+#### zef.acceptable_source_depth
+
+**size:** (1,1)  
+**type:** double  
+**validators:** mustBePositive
+
+Determines how much the active layers are *peeled*, before source dipole insertion is attempted. Peeling refers to the disqualifying tetrahedra, that are a goven distance away from active compartment surfaces, from the set of valid source positions.
+
+#### TODO
+
+More fields need to be entered here.
