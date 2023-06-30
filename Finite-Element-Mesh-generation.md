@@ -101,156 +101,312 @@ in the spirit of Matlab's class property and function argument validation syntax
 
 ### zef.adaptive_refinement_compartments (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.adaptive_refinement_k_param (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.adaptive_refinement_number (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.adaptive_refinement_on (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.adaptive_refinement_thresh_val (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.exclude_box (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.fem_mesh_inflation_strength (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.fix_outer_surface (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.initial_mesh_mode (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.mesh_labeling_approach (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.mesh_optimization_parameter (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.mesh_optimization_repetitions (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.mesh_relabeling (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.mesh_smoothing_repetitions (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.meshing_threshold (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.pml_max_size (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_max_size_unit (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_outer_radius (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.pml_outer_radius_unit (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
 ### zef.preconditioner_tolerance (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.reduce_labeling_outliers (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_surface_compartments (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_surface_compartments_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_surface_number (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_surface_number_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_surface_on (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_surface_on_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_volume_compartments (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_volume_compartments_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_volume_number (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_volume_number_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.refinement_volume_on (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.refinement_volume_on_2 (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.smoothing_steps_ele (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.smoothing_steps_surf (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.smoothing_steps_vol (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
 
 ### zef.streamline_linewidth (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.submesh_num (TODO) TODO { TODO }
 
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
+
 TODO Description.
 
 ### zef.use_fem_mesh_inflation (TODO) TODO { TODO }
+
+**size:** (TODO)  
+**type:** TODO  
+**validators:** { TODO }
 
 TODO Description.
