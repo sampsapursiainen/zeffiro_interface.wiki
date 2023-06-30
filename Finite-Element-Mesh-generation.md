@@ -99,7 +99,7 @@ Below is a listing of the fields of `zef` needed in mesh generation in alphabeti
 
 in the spirit of Matlab's class property and function argument validation syntax. See the descriptions for what they actually refer to.
 
-### zef.adaptive_refinement_compartments (TODO) TODO { TODO }
+### zef.adaptive_refinement_compartments
 
 **size:** (TODO)  
 **type:** TODO  
@@ -107,7 +107,7 @@ in the spirit of Matlab's class property and function argument validation syntax
 
 TODO Description.
 
-### zef.adaptive_refinement_k_param (TODO) TODO { TODO }
+### zef.adaptive_refinement_k_param
 
 **size:** (TODO)  
 **type:** TODO  
@@ -115,7 +115,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.adaptive_refinement_number (TODO) TODO { TODO }
+### zef.adaptive_refinement_number
 
 **size:** (TODO)  
 **type:** TODO  
@@ -123,7 +123,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.adaptive_refinement_on (TODO) TODO { TODO }
+### zef.adaptive_refinement_on
 
 **size:** (TODO)  
 **type:** TODO  
@@ -131,7 +131,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.adaptive_refinement_thresh_val (TODO) TODO { TODO }
+### zef.adaptive_refinement_thresh_val
 
 **size:** (TODO)  
 **type:** TODO  
@@ -139,7 +139,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.exclude_box (TODO) TODO { TODO }
+### zef.exclude_box
 
 **size:** (TODO)  
 **type:** TODO  
@@ -147,7 +147,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.fem_mesh_inflation_strength (TODO) TODO { TODO }
+### zef.fem_mesh_inflation_strength
 
 **size:** (TODO)  
 **type:** TODO  
@@ -155,7 +155,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.fix_outer_surface (TODO) TODO { TODO }
+### zef.fix_outer_surface
 
 **size:** (TODO)  
 **type:** TODO  
@@ -163,7 +163,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.initial_mesh_mode (TODO) TODO { TODO }
+### zef.initial_mesh_mode
 
 **size:** (TODO)  
 **type:** TODO  
@@ -171,7 +171,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.mesh_labeling_approach (TODO) TODO { TODO }
+### zef.mesh_labeling_approach
 
 **size:** (TODO)  
 **type:** TODO  
@@ -179,7 +179,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.mesh_optimization_parameter (TODO) TODO { TODO }
+### zef.mesh_optimization_parameter
 
 **size:** (TODO)  
 **type:** TODO  
@@ -187,7 +187,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.mesh_optimization_repetitions (TODO) TODO { TODO }
+### zef.mesh_optimization_repetitions
 
 **size:** (TODO)  
 **type:** TODO  
@@ -195,7 +195,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.mesh_relabeling (TODO) TODO { TODO }
+### zef.mesh_relabeling
 
 **size:** (TODO)  
 **type:** TODO  
@@ -203,7 +203,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.mesh_smoothing_repetitions (TODO) TODO { TODO }
+### zef.mesh_smoothing_repetitions
 
 **size:** (TODO)  
 **type:** TODO  
@@ -211,7 +211,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.meshing_threshold (TODO) TODO { TODO }
+### zef.meshing_threshold
 
 **size:** (TODO)  
 **type:** TODO  
@@ -219,7 +219,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.pml_max_size (TODO) TODO { TODO }
+### zef.pml_max_size
 
 **size:** (TODO)  
 **type:** TODO  
@@ -227,7 +227,7 @@ TODO Description.
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
-### zef.pml_max_size_unit (TODO) TODO { TODO }
+### zef.pml_max_size_unit
 
 **size:** (TODO)  
 **type:** TODO  
@@ -235,7 +235,7 @@ TODO Description. Might have something to do with perfectly matched layers (PMLs
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
-### zef.pml_outer_radius (TODO) TODO { TODO }
+### zef.pml_outer_radius
 
 **size:** (TODO)  
 **type:** TODO  
@@ -243,7 +243,7 @@ TODO Description. Might have something to do with perfectly matched layers (PMLs
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
-### zef.pml_outer_radius_unit (TODO) TODO { TODO }
+### zef.pml_outer_radius_unit
 
 **size:** (TODO)  
 **type:** TODO  
@@ -251,7 +251,7 @@ TODO Description. Might have something to do with perfectly matched layers (PMLs
 
 TODO Description. Might have something to do with perfectly matched layers (PMLs).
 
-### zef.preconditioner_tolerance (TODO) TODO { TODO }
+### zef.preconditioner_tolerance
 
 **size:** (TODO)  
 **type:** TODO  
@@ -259,7 +259,7 @@ TODO Description. Might have something to do with perfectly matched layers (PMLs
 
 TODO Description.
 
-### zef.reduce_labeling_outliers (TODO) TODO { TODO }
+### zef.reduce_labeling_outliers
 
 **size:** (TODO)  
 **type:** TODO  
@@ -267,7 +267,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_compartments (TODO) TODO { TODO }
+### zef.refinement_surface_compartments
 
 **size:** (TODO)  
 **type:** TODO  
@@ -275,7 +275,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_compartments_2 (TODO) TODO { TODO }
+### zef.refinement_surface_compartments_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -283,7 +283,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_number (TODO) TODO { TODO }
+### zef.refinement_surface_number
 
 **size:** (TODO)  
 **type:** TODO  
@@ -291,7 +291,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_number_2 (TODO) TODO { TODO }
+### zef.refinement_surface_number_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -299,7 +299,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_on (TODO) TODO { TODO }
+### zef.refinement_surface_on
 
 **size:** (TODO)  
 **type:** TODO  
@@ -307,7 +307,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_surface_on_2 (TODO) TODO { TODO }
+### zef.refinement_surface_on_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -315,7 +315,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_compartments (TODO) TODO { TODO }
+### zef.refinement_volume_compartments
 
 **size:** (TODO)  
 **type:** TODO  
@@ -323,7 +323,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_compartments_2 (TODO) TODO { TODO }
+### zef.refinement_volume_compartments_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -331,7 +331,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_number (TODO) TODO { TODO }
+### zef.refinement_volume_number
 
 **size:** (TODO)  
 **type:** TODO  
@@ -339,7 +339,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_number_2 (TODO) TODO { TODO }
+### zef.refinement_volume_number_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -347,7 +347,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_on (TODO) TODO { TODO }
+### zef.refinement_volume_on
 
 **size:** (TODO)  
 **type:** TODO  
@@ -355,7 +355,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.refinement_volume_on_2 (TODO) TODO { TODO }
+### zef.refinement_volume_on_2
 
 **size:** (TODO)  
 **type:** TODO  
@@ -363,7 +363,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.smoothing_steps_ele (TODO) TODO { TODO }
+### zef.smoothing_steps_ele
 
 **size:** (TODO)  
 **type:** TODO  
@@ -371,7 +371,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.smoothing_steps_surf (TODO) TODO { TODO }
+### zef.smoothing_steps_surf
 
 **size:** (TODO)  
 **type:** TODO  
@@ -379,7 +379,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.smoothing_steps_vol (TODO) TODO { TODO }
+### zef.smoothing_steps_vol
 
 **size:** (TODO)  
 **type:** TODO  
@@ -387,7 +387,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.streamline_linewidth (TODO) TODO { TODO }
+### zef.streamline_linewidth
 
 **size:** (TODO)  
 **type:** TODO  
@@ -395,7 +395,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.submesh_num (TODO) TODO { TODO }
+### zef.submesh_num
 
 **size:** (TODO)  
 **type:** TODO  
@@ -403,7 +403,7 @@ TODO Description.
 
 TODO Description.
 
-### zef.use_fem_mesh_inflation (TODO) TODO { TODO }
+### zef.use_fem_mesh_inflation
 
 **size:** (TODO)  
 **type:** TODO  
