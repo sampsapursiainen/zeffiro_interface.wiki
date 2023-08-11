@@ -141,11 +141,11 @@ The threshold value which determines when adaptive refinement should stop. This 
 
 ### zef.exclude_box
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** logical  
+**validators:** { .. }
 
-TODO Description.
+Determines whether the assisting box that was used to construct an initial mesh will be included in post-processing such as smoothing.
 
 ### zef.fem_mesh_inflation_strength
 
