@@ -149,11 +149,11 @@ Determines whether the assisting box that was used to construct an initial mesh 
 
 ### zef.fem_mesh_inflation_strength
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+Determines how aggressively tetrahedral nodes slide towards and actula tissue boundary during mehs inflation, which occurs after labeling. This must be between `0` and `1`.
 
 ### zef.fix_outer_surface
 
