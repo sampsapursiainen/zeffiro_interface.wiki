@@ -365,27 +365,27 @@ This switch enables or disables volumetric refinement during the post-processing
 
 ### zef.smoothing_steps_ele
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,1)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description.
+The number of times smoothing is applied to electrodes.
 
 ### zef.smoothing_steps_surf
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,:)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description.
+The number of times smoothing is applied to each compartment surface. If this is a scalar, each surface is smoothed the same number of times.
 
 ### zef.smoothing_steps_vol
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,:)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description.
+The number of times smoothing is applied to each compartment volume. If this is a scalar, each compartment volume is smoothed the same number of times.
 
 ### zef.streamline_linewidth
 
