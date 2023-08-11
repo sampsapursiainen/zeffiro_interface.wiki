@@ -357,9 +357,9 @@ This switch enables or disables volumetric refinement during the first pass.
 
 ### zef.refinement_volume_on_2
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** double  
+**validators:** { .. }
 
 This switch enables or disables volumetric refinement during the post-processing pass.
 
@@ -405,8 +405,8 @@ TODO Description.
 
 ### zef.use_fem_mesh_inflation
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** logical  
+**validators:** { .. }
 
-TODO Description.
+This switch determines whether mesh inflation is applied or not.
