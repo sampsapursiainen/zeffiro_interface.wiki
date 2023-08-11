@@ -109,35 +109,35 @@ This integer vector defines which compartments will have their surfaces refined 
 
 ### zef.adaptive_refinement_k_param
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+The number of *k* nearest tetrahedra from a surface being refined. If this is *n*, then tetrahedra that are *n* tetrahdra away from a surface will be included into the refinement. 
 
 ### zef.adaptive_refinement_number
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,:)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+The amount of times each compartment will be refined. If size is `(1,1)`, then all compartments will be refined the same number of times. If this is a vector, then the integer at index `i` will determine how many times the `i`th department in the list of departments to be refined will be refined. 
 
 ### zef.adaptive_refinement_on
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** logical  
+**validators:** { .. }
 
-TODO Description.
+Determines whether adaptive refinement will be applied during mesh generation.
 
 ### zef.adaptive_refinement_thresh_val
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+The threshold value which determines when adaptive refinement should stop. This corresponds to the size of the median tetrahedron in the refined tetrahedra, which based on the code seems to be the distance from one vertex to the opposing face.
 
 ### zef.exclude_box
 
