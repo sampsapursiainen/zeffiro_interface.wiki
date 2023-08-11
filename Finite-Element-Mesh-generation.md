@@ -285,35 +285,35 @@ This integer vector defines which compartments will have their surfaces refined 
 
 ### zef.refinement_surface_number
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,:)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+The numbers of times each compartment selected for refinement are refined. If this is a scalar, all compartments are refined an equal number of times.
 
 ### zef.refinement_surface_number_2
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,:)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+The numbers of times each compartment selected for refinement are refined during the post-processing step. If this is a scalar, all compartments are refined an equal number of times.
 
 ### zef.refinement_surface_on
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** logical  
+**validators:** { .. }
 
-TODO Description.
+If this is set to `true`, refinement is performed on the selected surfaces. If this is `false`, surface refinement is not performed.
 
 ### zef.refinement_surface_on_2
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** logical  
+**validators:** { .. }
 
-TODO Description.
+If this is set to `true`, refinement is performed on the selected surfaces during the post-processing step. If this is `false`, surface refinement is not performed.
 
 ### zef.refinement_volume_compartments
 
