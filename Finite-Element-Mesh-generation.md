@@ -165,11 +165,11 @@ Determines whether the surface nodes of a mesh (compartment) are re-determined d
 
 ### zef.initial_mesh_mode
 
-**size:** (TODO)  
-**type:** TODO  
-**validators:** { TODO }
+**size:** (1,1)  
+**type:** double  
+**validators:** { .. }
 
-TODO Description.
+This is either `1` or `2` and sets how the initial mesh is constructed. If set to `1`, each cube in the initial lattice is split into 5 tetrahedra with an alternating pattern of faces and edges, and `2` results in 6 tetrahedra with a non-alternating pattern.
 
 ### zef.mesh_labeling_approach
 
