@@ -221,35 +221,35 @@ TODO Description.
 
 ### zef.pml_max_size
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,1)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description. Might have something to do with perfectly matched layers (PMLs).
+The length of the largest edge of a hexa- or tetrahedron in the discretized perfectly matched layer (PML) box, which surrounds a given finite element model.
 
 ### zef.pml_max_size_unit
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,1)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description. Might have something to do with perfectly matched layers (PMLs).
+Determines whether the measure `zef.pml_max_size` is given relative to the initial mesh size (`1`), or absolutely in mm (`2`).
 
 ### zef.pml_outer_radius
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,1)  
+**type:** fouble  
 **validators:** { TODO }
 
-TODO Description. Might have something to do with perfectly matched layers (PMLs).
+This is half a side length of a cube in an initial hexahedral mesh, before it has been split into tetrahedra.
 
 ### zef.pml_outer_radius_unit
 
-**size:** (TODO)  
-**type:** TODO  
+**size:** (1,1)  
+**type:** double  
 **validators:** { TODO }
 
-TODO Description. Might have something to do with perfectly matched layers (PMLs).
+Describes whether `zef.pml_outer_radius` is relative to the initial mesh size (`1`), or absolutely in mm (`2`).
 
 ### zef.preconditioner_tolerance
 
