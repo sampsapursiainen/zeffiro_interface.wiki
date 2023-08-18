@@ -97,7 +97,7 @@ application's directory.
 
 ## Reconstruction
 
-The module `mri2mesh` in the Zeffiro Interface root folder contains the Matlab function `fs2zef`,
+The module `utilities.mri2mesh` in the Zeffiro Interface root folder contains the Matlab function `fs2zef`,
 which can be used to generate a segmentation with the aid of the FreeSurfer software suit.
 
 This function will perform steps 1 and 2 from and convert given files from `nii` or `dcm` format
@@ -110,7 +110,7 @@ to `mgz` and then to `asc`.
 First navigate to the Zeffiro Interface root folder and invoke function on the Matlab command line:
 
 ```matlab
-mri2mesh.fs2zef(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
+utilities.mri2mesh.fs2zef(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
 ```
 
 where
