@@ -1,6 +1,6 @@
 **Note:** Zeffiro Interface relies on Git for the installation procedure. Matlab versions prior to R2020b will need to install the Git command line program separately, but Matlab versions newer than that should package their own version of Git. See the Matlab documentation for instructions on installing Git on your machine, if you are using an older Matlab version ([docs]).
 
-[docs]: https://se.mathworks.com/help/matlab/matlab_prog/set-up-git-source-control.html
+[docs]: https://se.mathworks.com/help/matlab/matlab_prog/set-up-git-source-control.html#mw_b5884d8b-7c3e-4c38-b055-28e39b604147
 
 This page gives quick instructions on how to get started with Zeffiro Interface (ZI). To download the main development branch, one can use the following commands:  
 ```matlab
