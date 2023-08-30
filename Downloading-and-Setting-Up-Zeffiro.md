@@ -6,7 +6,7 @@ The simplest way to download and install ZI is to run the following command on t
 ```matlab
 ! git clone --recurse-submodules -b <wanted branch> --depth 1 https://github.com/sampsapursiainen/zeffiro_interface.git <local folder>
 ```
-This will download the specified `<wanted branch>` (e.g. `main_development_branch`) of ZI into the `<local folder>` on your computer. The switch `--recurse-submodules` can be left out, if one only wishes to use the core functionality of ZI. It is some of the plugins that rely on the external packages given in the `.gitmodules` file in the project root. The flag `--depth 1` can also be omitted, if one does not mind waiting for the entire development history if ZI to be downloaded onto the local machine.
+This will download the specified `<wanted branch>` (e.g. `main_development_branch`) of ZI into the `<local folder>` on your computer. The switch `--recurse-submodules` can be left out, if one only wishes to use the core functionality of ZI. It is some of the plugins that rely on the external packages given in the `.gitmodules` file in the project root. The flag `--depth 1` can also be omitted, if one does not mind waiting for the entire development history of ZI to be downloaded onto the local machine.
 
 Another way of downloading ZI is to first download the installation function `zeffiro_downloader.m` via Matlab, and then invoke it with the keyword arguments that it provides:  
 ```matlab
