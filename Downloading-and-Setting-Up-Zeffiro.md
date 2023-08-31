@@ -6,7 +6,7 @@ Zeffiro Interface (ZI) relies on Git for the installation procedure, even if you
 
 ## Installing via Git from Matlab command line
 
-The simplest way to download and install ZI is to run the following command on the MATLAB command line, replacing `<wanted branch>` and `<local folder>` with suitable values, such as `main_development_branch` and `$HOME`, respectively:
+The simplest way to download and install ZI is to run the following command on the MATLAB command line, replacing `<wanted branch>` and `<local folder>` with suitable values, such as `main_development_branch` and `zeffiro_interface`, respectively:
 ```matlab
 ! git clone --recurse-submodules -b <wanted branch> --depth 1 https://github.com/sampsapursiainen/zeffiro_interface.git <local folder>
 ```
