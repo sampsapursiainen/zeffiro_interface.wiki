@@ -47,4 +47,4 @@ This file lists the external plugins and their startup scripts, and is utilized 
 
 ## Toolboxes
 
-Of MATLAB's toolboxes, at least Parallel Computing Toolbox and Statistics and Machine Learning Toolbox are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
+Of MATLAB's toolboxes, at least *Parallel Computing Toolbox* and *Statistics and Machine Learning Toolbox* are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
