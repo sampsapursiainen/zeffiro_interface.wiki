@@ -22,8 +22,10 @@ zeffiro_downloader(<kwargs>);
 where `<kwargs>` are given as pairs of keys and values `"key", value`. Type
 ```matlab
 help zeffiro_downloader
-%or
-doc zefiro_downloader
+```
+or
+```matlab
+doc zeffiro_downloader
 ```
 to find out the possible keyword arguments. Another option is to read the script file in a text editor of your choice.
 
