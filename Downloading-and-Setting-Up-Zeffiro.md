@@ -27,7 +27,7 @@ or
 ```matlab
 doc zeffiro_downloader
 ```
-to find out the possible keyword arguments. Another option is to read the script file in a text editor of your choice.
+in the MATLAB console to find out the possible keyword arguments. Another option is to read the script file in a text editor of your choice.
 
 ## Downloading the project as a ZIP file
 
