@@ -1,10 +1,10 @@
 ## Note
 
-Zeffiro Interface (ZI) relies on Git for the installation procedure, even if you choose to use the Zeffiro downloader approach below. Matlab versions prior to R2020b will need to install the Git command line program separately, but Matlab versions newer than that should package their own version of Git. See the Matlab documentation for instructions on installing Git on your machine, if you are using an older Matlab version ([docs]).
+Zeffiro Interface (ZI) relies on Git for the installation procedure, even if you choose to use the Zeffiro downloader approach below. MATLAB versions prior to R2020b will need to install the Git command line program separately, but MATLAB versions newer than that should package their own version of Git. See the MATLAB documentation for instructions on installing Git on your machine, if you are using an older MATLAB version ([docs]).
 
-[docs]: https://se.mathworks.com/help/matlab/matlab_prog/set-up-git-source-control.html#mw_b5884d8b-7c3e-4c38-b055-28e39b604147
+[docs]: https://se.mathworks.com/help/MATLAB/MATLAB_prog/set-up-git-source-control.html#mw_b5884d8b-7c3e-4c38-b055-28e39b604147
 
-## Installing via Git from Matlab command line
+## Installing via Git from MATLAB command line
 
 The simplest way to download and install ZI is to run the following command on the MATLAB command line, replacing `<wanted branch>` and `<local folder>` with suitable values, such as `main_development_branch` and `zeffiro_interface`, respectively:
 ```matlab
@@ -14,7 +14,7 @@ This will download the specified `<wanted branch>` (e.g. `main_development_branc
 
 ## Using urlwrite and `zeffiro_downloader`
 
-Another way of downloading ZI is to first download the installation function `zeffiro_downloader.m` via Matlab, and then invoke it with the keyword arguments that it provides:  
+Another way of downloading ZI is to first download the installation function `zeffiro_downloader.m` via MATLAB, and then invoke it with the keyword arguments that it provides:
 ```matlab
 urlwrite('https://tinyurl.com/zeffiro','zeffiro_downloader.m');
 zeffiro_downloader(<kwargs>);
