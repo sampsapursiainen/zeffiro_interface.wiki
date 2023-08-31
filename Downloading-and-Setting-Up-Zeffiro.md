@@ -39,6 +39,8 @@ websave ( filename, url ) ;
 ```
 However, downloading the project this way will not allow you to use any of the external packages needed by some of the plugins. Git is still needed for downloading the external submodules.
 
+[project GitHub page]: https://github.com/sampsapursiainen/zeffiro_interface
+
 ## `.gitmodules`
 
 This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise.
