@@ -45,7 +45,7 @@ However, downloading the project this way will not allow you to use any of the e
 
 ## `.gitmodules` and `.gitignore`
 
-The `.gitmodules` file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise. To avoid breakage, one should probably **not** edit this file manually, and instead use the `git submodule` and `git config` commands to make any edits. The commands will prevent the user from making syntactically incorrect additions to the file.
+The `.gitmodules` file lists the external plugins used by ZI, and their startup scripts. The file is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise. To avoid breakage, one should probably **not** edit this file manually, and instead use the `git submodule` and `git config` commands to make any edits. The commands will prevent the user from making syntactically incorrect additions to the file.
 
 Also, if one wishes to add new submodules to the project, the folder of the new submodule needs to be allowed in the `.gitignore` file of the project. This is done by adding a new line
 ```.gitignore
