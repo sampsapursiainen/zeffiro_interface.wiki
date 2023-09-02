@@ -45,6 +45,22 @@ However, downloading the project this way will not allow you to use any of the e
 
 This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise.
 
+To add new Git submodules to this file, navigate to the Zeffiro Interface installation folder and type
+```matlab
+! git submodule add -b <branch> <Git URL> external/<submodule>
+```
+on the MATLAB command line. Here `<branch>` is the branch you wish the submodule to subscribe to, `<Git URL>` is the URL that one would otherwise use to clone the submodule directly from GitHub, and  `<submodule>` is the name you wish to give to the submodule folder under the `external/` folder.
+
+To modify the branch which the submodule subscribes to by default after adding it, type
+```matlab
+! git config -f .gitmodules submodule.external/<submodule>.branch <branch>
+```
+where `<branch>` is the name of the branch you wish to subscribe to. Startup scripts are specified similarly, via the key `startupscript`:
+```matlab
+! git config -f .gitmodules submodule.external/<submodule>.startupscript external/<submodule>/<script name>.m
+```
+Deletion of startup scripts or branches from `.gitmodules` is done just like adding them, except that the flag `--unset` is added after the `-f .gitmodules` part  of the command, and no value is provided after the `submodule.external/<submodule>.key` part.
+
 ## Toolboxes
 
 Of MATLAB's toolboxes, at least *Parallel Computing Toolbox* and *Statistics and Machine Learning Toolbox* are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
