@@ -1,8 +1,10 @@
-## Note
+## Requirements
 
 Zeffiro Interface (ZI) relies on Git for the installation procedure, even if you choose to use the Zeffiro downloader approach below. MATLAB versions prior to R2020b will need to install the Git command line program separately, but MATLAB versions newer than that should package their own version of Git. See the MATLAB documentation for instructions on installing Git on your machine, if you are using an older MATLAB version ([docs]).
 
 [docs]: https://se.mathworks.com/help/MATLAB/MATLAB_prog/set-up-git-source-control.html#mw_b5884d8b-7c3e-4c38-b055-28e39b604147
+
+Of MATLAB's toolboxes, at least *Parallel Computing Toolbox* and *Statistics and Machine Learning Toolbox* are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
 
 ## Installing via Git from MATLAB command line
 
@@ -65,6 +67,3 @@ where `<branch>` is the name of the branch you wish to subscribe to. Startup scr
 ```
 Deletion of startup scripts or branches from `.gitmodules` is done just like adding them, except that the flag `--unset` is added after the `-f .gitmodules` part  of the command, and no value is provided after the `submodule.external/<submodule>.key` part.
 
-## Toolboxes
-
-Of MATLAB's toolboxes, at least *Parallel Computing Toolbox* and *Statistics and Machine Learning Toolbox* are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
