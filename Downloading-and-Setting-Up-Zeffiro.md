@@ -43,9 +43,13 @@ However, downloading the project this way will not allow you to use any of the e
 
 ## `.gitmodules`
 
-This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise.
+This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise. Also, if one wishes to add new submodules to the project, the folder of the new submodule needs to be allowed in the `.gitignore` file of the project, by adding a new line
+```.gitignore
+!external/<submodule>
+```
+next to the other similar lines.
 
-To add new Git submodules to this file, navigate to the Zeffiro Interface installation folder and type
+To add new Git submodules to the project, navigate to the Zeffiro Interface installation folder, allow the module addition as described above and then type
 ```matlab
 ! git submodule add -b <branch> <Git URL> external/<submodule>
 ```
