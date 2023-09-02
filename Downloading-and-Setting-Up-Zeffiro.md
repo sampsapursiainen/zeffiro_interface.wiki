@@ -43,13 +43,15 @@ However, downloading the project this way will not allow you to use any of the e
 
 [project GitHub page]: https://github.com/sampsapursiainen/zeffiro_interface
 
-## `.gitmodules`
+## `.gitmodules` and `.gitignore`
 
-This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise. Also, if one wishes to add new submodules to the project, the folder of the new submodule needs to be allowed in the `.gitignore` file of the project, by adding a new line
+This file lists the external plugins and their startup scripts, and is utilized by `zeffiro_setup` in downloading the dependencies of Zeffiro's plugins. This file must be in a valid [Git config format](https://git-scm.com/docs/git-config#_configuration_file), and will not work otherwise. To avoid breakage, one should probably **not** edit this file manually, and instead use the `git submodule` and `git config` commands to make any edits. The commands will prevent the user from making syntactically incorrect additions to the file.
+
+Also, if one wishes to add new submodules to the project, the folder of the new submodule needs to be allowed in the `.gitignore` file of the project. This is done by adding a new line
 ```.gitignore
 !external/<submodule>
 ```
-next to the other similar lines.
+next to the other similar lines in the `.gitignore` file.
 
 To add new Git submodules to the project, navigate to the Zeffiro Interface installation folder, allow the module addition as described above and then type
 ```matlab
@@ -66,4 +68,3 @@ where `<branch>` is the name of the branch you wish to subscribe to. Startup scr
 ! git config -f .gitmodules submodule.external/<submodule>.startupscript external/<submodule>/<script name>.m
 ```
 Deletion of startup scripts or branches from `.gitmodules` is done just like adding them, except that the flag `--unset` is added after the `-f .gitmodules` part  of the command, and no value is provided after the `submodule.external/<submodule>.key` part.
-
