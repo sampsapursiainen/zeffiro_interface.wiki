@@ -51,7 +51,7 @@ Also, if one wishes to add new submodules to the project, the folder of the new 
 ```.gitignore
 !external/<submodule>
 ```
-next to the other similar lines in the `.gitignore` file.
+next to the other similar lines in the `.gitignore` file. Here `<submodule>` is the name of the folder wher one wishes to save the new submodule.
 
 To add new Git submodules to the project, navigate to the Zeffiro Interface installation folder, allow the module addition as described above and then type
 ```matlab
