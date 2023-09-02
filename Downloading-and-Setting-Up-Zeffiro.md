@@ -71,3 +71,4 @@ Deletion of startup scripts or branches from `.gitmodules` is done just like add
 ```matlab
 ! git config -f .gitmodules --unset submodule.external/<submodule>.key
 ```
+Note that removing the `path` or `url` keys from a submodule will break the `.gitmodules` file.
