@@ -67,4 +67,7 @@ where `<branch>` is the name of the branch you wish to subscribe to. Startup scr
 ```matlab
 ! git config -f .gitmodules submodule.external/<submodule>.startupscript external/<submodule>/<script name>.m
 ```
-Deletion of startup scripts or branches from `.gitmodules` is done just like adding them, except that the flag `--unset` is added after the `-f .gitmodules` part  of the command, and no value is provided after the `submodule.external/<submodule>.key` part.
+Deletion of startup scripts or branches from `.gitmodules` is done just like adding them, except that the flag `--unset` is added after the `-f .gitmodules` part  of the command, and no value is provided after the `submodule.external/<submodule>.key` part:
+```matlab
+! git config -f .gitmodules --unset submodule.external/<submodule>.key
+```
