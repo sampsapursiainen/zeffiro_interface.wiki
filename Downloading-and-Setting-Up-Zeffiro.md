@@ -36,7 +36,7 @@ in the MATLAB console to find out the possible keyword arguments. Another option
 
 ## Downloading the project as a ZIP file
 
-One can navigate to the [project GitHub page], click on the <kbd>Code</kbd> button and choose <kbd>Download ZIP</kbd> to download the project into a folder of their choosing. One can also download the ZIP from the MATLAB command line by replacing `<branch>` in the below `url` with an actual existing branch on the GitHub server:
+One can navigate to the [project GitHub page], click on the <kbd>Code</kbd> button and choose <kbd>Download ZIP</kbd> to download the project into a folder of their choosing. One can also download the ZIP from the MATLAB command line by replacing `<branch>` in the below `url` with an actual existing branch on the GitHub server, such as `main_development_branch`:
 ```matlab
 filename = "zeffiro_interface.zip" ;
 url = "https://github.com/sampsapursiainen/archive/refs/heads/<branch>.zip" ;
