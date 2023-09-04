@@ -4,7 +4,7 @@ For a complete installation, Zeffiro Interface (ZI) relies on [Git], even if you
 
 MATLAB versions prior to R2020b will need to install the Git command line program separately, but MATLAB versions newer than that should package their own version of Git. See the MATLAB documentation for instructions on installing Git on your machine, if you are using an older MATLAB version ([docs]).
 
-[Git]: https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control
+[Git]: https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 [docs]: https://se.mathworks.com/help/MATLAB/MATLAB_prog/set-up-git-source-control.html#mw_b5884d8b-7c3e-4c38-b055-28e39b604147
 
 Of MATLAB's toolboxes, at least *Parallel Computing Toolbox* and *Statistics and Machine Learning Toolbox* are used often by ZI. Installing those before first running the scripts will ensure that there will be no interruptions. Otherwise, MATLAB will request downloading those, when they are called by the scripts. Using MATLAB R2020b or later is recommendable.
