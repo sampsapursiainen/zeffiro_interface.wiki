@@ -128,7 +128,7 @@ their column norm.
 
 The type of lead field one wishes to compute. Here 1 ↦ EEG, 2 ↦ MEG, 3 ↦ gMEG, 4 ↦ EIT and 5 ↦ tES.
 
-#### lf_normalization { mustBeMember ( [1, 2, 3, 4] ) }
+#### lf_normalization
 
 **size:** (1,1)  
 **type:** double  
