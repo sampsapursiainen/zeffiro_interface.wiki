@@ -96,7 +96,7 @@ zef_save(zef,'zef_meshing_example.mat','data/');
 The list of the meshing-related fields is given below.
 
 
-### Fields of `zef` related to lead field generation (TODO)
+### Fields of `zef` related to lead field generation
 
 #### acceptable_source_depth
 
