@@ -214,7 +214,7 @@ Note that Cartesian sources are usually utilized in literature.
 
 If this is false, sources will not be interpolated into a place after a lead field has been constructed.
 
-#### source_model (1,1) core.ZefSourceModel = core.ZefSourceModel.Hdiv
+#### source_model
 
 **size:** (1,1)  
 **type:** core.ZefSourceModel  
