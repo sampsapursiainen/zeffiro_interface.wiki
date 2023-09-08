@@ -42,7 +42,7 @@ filename = "zeffiro_interface.zip" ;
 url = "https://github.com/sampsapursiainen/archive/refs/heads/<branch>.zip" ;
 websave ( filename, url ) ;
 ```
-However, downloading the project this way will not allow you to use any of the external packages needed by some of the plugins. Git is still needed for downloading the external submodules.
+However, downloading the project this way will not allow you to use any of the external packages needed by some of the plugins. Git is still needed for downloading the external submodules, unless of course one is willing to manually download the projects listed in the `.gitmodules` file of the project into the `external/` folder.
 
 [project GitHub page]: https://github.com/sampsapursiainen/zeffiro_interface
 
