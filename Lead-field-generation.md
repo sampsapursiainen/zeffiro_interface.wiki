@@ -232,7 +232,7 @@ Determines which source model is to be used when generating sources. Most tested
 
 Determines many iterations of source placements are attempted, to get to the number of sources specified by `n_sources`.
 
-#### use_depth_electrodes (1,1) logical = false
+#### use_depth_electrodes
 
 **size:** (1,1)  
 **type:** double  
