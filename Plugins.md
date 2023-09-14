@@ -68,7 +68,7 @@ To view the source, especially for the deeper ones, it is necessary to increase 
 <img width="350" alt="010" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/1ccf6318-7f28-4cc0-a9ee-24db2de7f93a">
 <img width="278" alt="009" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/36560ef8-33d7-4bcd-8ac8-fc175805607c">
 
-At this point, to generate synthetic data, it is necessary to press “Generate time sequence” and “Create synthetic data” in this order in the window “Find synthetic source”. 
+At this point, to generate synthetic data, it is necessary to press <kbd>Generate time sequence</kbd> and <kbd>Create synthetic data</kbd> in this order in the window “Find synthetic source”. 
 
 ### Butterfly plot
 
