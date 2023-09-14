@@ -157,6 +157,79 @@ Consequently, we will set the parameters for the SESAME algorithm as follow:
 
 <img width="224" alt="021biss" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/fa18fe5a-4735-470a-91d4-290e32097f0b">
 
+The reconstructed sources appear as those in the figure. 
+
+<img width="357" alt="020biss" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/e6dbd2f0-8164-4d9a-a0ab-b75f2de58a4d">
+
+In this case as well, we can visualize the details of the reconstructed sources using the command  
+
+zef.SESAME. 
+
+## Nonzero Time window 
+
+If we try running several times the algorithm and plot the solution each time, we can observe that the estimated sources are different each time, especially for the deep source. To attempt to solve this problem, we can run the algorithm over a time window (in the previous example, we were looking at a single instant).   
+
+Let's consider a “Time window (s)” parameter of 0.002 in the window “SESAME App”, so that the SESAME algorithm takes measurements from 0.124 seconds when the peak begins to rise until 0.126 seconds when the peak starts to decrease. 
+
+
+<img width="686" alt="025bis" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/8aab7d33-2bd6-44b0-8e52-ba68b9a57e37">
+
+
+Since “Sampling frequency (Hz)” is set to 5000, we will fix the value of “Time step (s)”, in window “SESAME App”, at 0.0002, which is 1/5000, to consider all the samples. 
+
+Once the algorithm has been run with the parameters just described, to visualize the estimated sources, it is necessary press “Plot source(s)”. 
+
+<img width="357" alt="026" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/c8147716-5710-423f-a34e-a5fd0708fa3f">
+
+In this way, by running the algorithm several times, you can observe that the estimated sources do not differ too much from one run to another; however, it can still happen that the approximation for the deep source is not good. It is important to note that estimating deep sources is more challenging than estimating cortical sources.
+
+For completeness, let's revisit the first example but with a nonzero time window. 
+
+Observing the butterfly plot, we can see that in this case as well, the peak rises and falls within 0.002 seconds, specifically it rises around 0.118 seconds and starts decreasing around 0.12 seconds. 
+
+So, in this case as well, we will set, in the window “SESAME App”, the value 0.002 for “Time window (s)” and 0.0002 for “Time step (s)”, for the same reason discussed earlier. 
+
+<img width="749" alt="023" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/2550a2a9-2a9e-4a85-b909-56dbef0ca181">
+
+The visualization of the estimated sources is as follows: 
+
+
+<img width="345" alt="024" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/686ad1d4-461c-4efa-a0d5-1a1cb3a6e386">
+
+If we look at the reconstruction obtained previously, we can notice that the latter is better than the first one, even though the first one was also good reconstruction. 
+
+## Dynamic dipole plots 
+
+An interesting analysis could be to visualize the dynamics of the dipoles. 
+
+To do this, let us go back to the window “Find synthetic source” and this time select “All sources”. Now, press “Generate time sequence” and then “Create synthetic data”. In this way, a synthetic data containing all the sources on the left side of the window “Find synthetic source” has been generated. 
+
+Now we can visualize the butterfly plot, always remembering to change in the window “Butterfly_plot” the “Samling frequency (Hz)” and set it to 5000, in other words, set it to the same value that is present in the window “Find synthetic source”. 
+
+<img width="537" alt="028" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/54907192-a5c4-4415-b7ba-ca8baee0373f">
+
+After pressing “Plot” in the window “Butterfly_plot”, we can visualize the butterfly plot graph, and we can notice that there are multiple sources at different time points. 
+
+Now we can proceed with the reconstruction using the SESAME algorithm. So, in the window "SESAME App", we set the parameters as shown in the figure. 
+
+<img width="221" alt="029" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/d1f02048-8092-4ea7-9124-435bc3180318">
+
+Notice that all the parameters are the same as in the first two examples except for the "Number of time steps," which is set to 16. This adjustment accounts for the fact that starting from 0.118 (“Time interval start (s)”) seconds and taking steps of 0.001 (“Time step (s)”) seconds, it allows us to include the last peak by the 16th step, Because the last step starts at 0.134 seconds, which is where the last peak is rising. Now in the window “Menu tool” let us select “Multi-tools” and than “Dynamical plot queue”. Now the window “Dynamical plot queue” will open, and at the bottom right, scroll until you find the "zef_plot_SESAME_dipoles" option. Right-click on this and then click "Add to script pipeline" and now we will see it in the top left corner. Under "Type" we need to click on "static" and change it to "dynamical", as shown in the figure. 
+
+<img width="361" alt="030" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/7d3cf7ab-c6b7-4807-80dc-61b9fc7dbd07">
+
+In the window “Mesh visualization tool”, change "Visualization type" to "Distribution (surface)" and set both "Transparency rec./surf." to 0.9, otherwise, the estimated sources wouldn't be visible. 
+
+<img width="333" alt="031" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/0dec1032-6bdc-4d39-9272-ee2aa40b4fcd">
+
+Now open a new window “Figure tool” (Ctrl+6), and then in the window “Mesh visualization tool” press “Visualize surface” to see the dynamics of the active sources. 
+
+https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/12194e0c-de52-4197-9851-ee2b9eed8928
+
+We can also visualize a single frame of the reconstruction by entering the frame number we are interested in under "Frame start, stop", in the window “Mesh visualization tool”, and then by pressing “Visualize surface”. In the example in the figure, the twelfth frame is displayed. 
+
+
+<img width="608" alt="033" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/575c908c-1541-450b-8255-40b2b2376d74">
 
 
 ## References
