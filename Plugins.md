@@ -247,3 +247,5 @@ To save the work you've done, simply select "Project" in the window "Menu tool" 
 [[2]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva S., and Sorrentino A. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
 
 [[3]](doi.org/10.3934/ipi.2021030) Viani A., Luria G., Bornfleth H., and Sorrentino A. "Where Bayes tweaks Gauss: Conditionally Gaussian priors for stable multi-dipole estimation." Inverse Problems and Imaging 15.5 (2021):  1099–1119.
+
+[ciao](www.google.com)
