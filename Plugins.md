@@ -41,15 +41,17 @@ Before proceeding with the forward problem, we need to select a script from the 
 
 Now, a loading window will open, like when the mesh was created. Once the loading is complete, we can proceed with the forward problem. 
 
-## Forward problem 
-Now we can proceed with the forward problem. 
+## Forward problem
+
+Now we can proceed with the forward problem.
+
 ### Generate synthetic data
+
 What we want to do is insert one or more electrical currents inside the model. To do this, we will not use the predefined synthetic sources on Zeffiro, but we'll load different ones by entering the following commands in the MATLAB command window: 
-
+```matlab
 load scripts/data/SEP_synth_source_data.mat 
-
 zef.synth_source_data = SEP_synth_source_data 
-
+```
 Now in Menu tool we select “Forward tools” and then “Find synthetic source”. 
 
 <img width="726" alt="008" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/3005dcc8-4755-4c63-b672-913e3e4600c5">
@@ -75,7 +77,7 @@ Now we are ready to plot the butterfly plot: in the Menu Tool we select Forwards
 <img width=26% alt="012" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/700a0019-8380-4aea-ad5f-2a5f3285104a">
 <img width=40% alt="011" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/68327579-a5d3-4f13-b01b-72ecfc145264">
 
-Now it’s important to open another “Figure tool” window, otherwise Zeffiro will plot a two-dimensional graph on a three-dimensional one, consequently the butterfly plot won’t be displayed correctly. So, in “Menu tool” we select “Multi-tools” and then “figure tool”, we can also press Ctrl+5; so, a new “Figure tool” window will open, and now we can plot the butterfly plot by clicking “Plot” in window “butterfly_plot”. 
+Now it’s important to open another “Figure tool” window, otherwise Zeffiro will plot a two-dimensional graph on a three-dimensional one, consequently the butterfly plot won’t be displayed correctly. So, in “Menu tool” we select “Multi-tools” and then “figure tool”, we can also press <kbd>Ctrl</kbd>+<kbd>5</kbd>; so, a new “Figure tool” window will open, and now we can plot the butterfly plot by clicking “Plot” in window “butterfly_plot”. 
 
 Now a graph like the one in the figure should be displayed. 
 
@@ -121,9 +123,9 @@ Once the algorithm has finished, we can view the result on the model by clicking
 Now we can see the synthetic source in green and the reconstructed source in black. In this case, it can be observed that the performed reconstruction is a good reconstruction, and this is due to the input of the correct parameters in the window “SESAME App” before executing the SESAME algorithm. 
 
 To view the details of the reconstruction, we need to type the following command in the Command Window: 
-
+```matlab
 zef.SESAME 
-
+```
 Below is a brief description of some attributes that can be found:
 * data are the sensor measurements  
 * sourspace are the head discretization coordinates 
