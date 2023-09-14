@@ -115,7 +115,7 @@ After these premises, we modify the algorithm parameters in a way that they are 
 
 At this point, we can press “Start” in the window “SESAME App” to initiate the algorithm.
 
-Once the algorithm has finished, we can view the result on the model by clicking “Plot source (s)”.  In this case as well, we need to pay attention to which window “Figure tool” we are viewing the reconstructed sources. If you haven't interacted with any windows, the last selected one will be the butterfly plot window. Therefore, you need to select the one with the brain model – for example, by slightly rotating the model or performing a similar action – and then proceed to plot the reconstructed sources. If you're unable to view them, the advice is to close the brain model window and open a new one, following the same steps as you did for the butterfly plot (Ctrl+5). Then, press “Visualize surfaces” in the window “Mesh visualization tool” to view the model's surface, click “Plot source (s)” in the window “Find Synthetic Source” to view the previously created synthetic source, and finally plot the reconstructed source.
+Once the algorithm has finished, we can view the result on the model by clicking <kbd>Plot source (s)</kbd>.  In this case as well, we need to pay attention to which window “Figure tool” we are viewing the reconstructed sources. If you haven't interacted with any windows, the last selected one will be the butterfly plot window. Therefore, you need to select the one with the brain model – for example, by slightly rotating the model or performing a similar action – and then proceed to plot the reconstructed sources. If you're unable to view them, the advice is to close the brain model window and open a new one, following the same steps as you did for the butterfly plot (<kbd>Ctrl</kbd>+<kbd>5</kbd>). Then, press “Visualize surfaces” in the window “Mesh visualization tool” to view the model's surface, click <kbd>Plot source (s)</kbd> in the window “Find Synthetic Source” to view the previously created synthetic source, and finally plot the reconstructed source.
 
 
 <img width="390" alt="017bis" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/c6cd7b9b-aad2-4b4a-bc4c-a5044a714e9e">
@@ -142,12 +142,12 @@ We will now see an example in which two synthetic sources are present.
 
 We need to repeat all the steps of the example with a single source until the window “Find synthetic source” is opened, alternatively, if you have previously tried the example with a single source or encountered other scenarios using the multicompartment head model, you can directly open the window “Find synthetic source”. 
 
-In the window “Find synthetic source” we will now select two synthetic sources by first choosing one and then, while holding down the Ctrl key, selecting the other. For example, let us choose the sources cortex(20) and deep(20).  
+In the window “Find synthetic source” we will now select two synthetic sources by first choosing one and then, while holding down the <kbd>Ctrl</kbd> key, selecting the other. For example, let us choose the sources cortex(20) and deep(20).  
 
 <img width=35% alt="022" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/2ea67bd7-bc53-4ae5-876b-5878d501841a">
 <img width=39% alt="018" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/7559a83d-c04d-4536-bd91-034f7bf060a2">
 
-It's important to always remember to switch from “All sources” to “Selected sources”. Then we need to click “Generate time sequence” and subsequently “Create synthetic data”. Just like in the previous case, to visualize the selected sources on the model, we need to click “Plot source(s)”. 
+It's important to always remember to switch from “All sources” to “Selected sources”. Then we need to click “Generate time sequence” and subsequently “Create synthetic data”. Just like in the previous case, to visualize the selected sources on the model, we need to click <kbd>Plot source(s)</kbd>. 
 
 So, let us open a new window “Figure tool” to visualize the butterfly plot, always making sure that the “Sampling frequency (Hz)” is the same in both windows “Find synthetic source” and “butterfly_plot”. 
 
