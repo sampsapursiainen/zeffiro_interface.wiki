@@ -224,7 +224,9 @@ In the window “Mesh visualization tool”, change "Visualization type" to "Dis
 
 Now open a new window “Figure tool” (Ctrl+6), and then in the window “Mesh visualization tool” press “Visualize surface” to see the dynamics of the active sources. 
 
-https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/12194e0c-de52-4197-9851-ee2b9eed8928
+
+https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/626d1058-6a24-41f1-a6d8-234ecb8fe431
+
 
 We can also visualize a single frame of the reconstruction by entering the frame number we are interested in under "Frame start, stop", in the window “Mesh visualization tool”, and then by pressing “Visualize surface”. In the example in the figure, the twelfth frame is displayed. 
 
