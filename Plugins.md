@@ -242,8 +242,8 @@ To save the work you've done, simply select "Project" in the window "Menu tool" 
 
 
 ## References
-[[1]](doi.org/10.1088/0266-5611/30/4/045010) Sorrentino, Alberto, Gianvittorio Luria, and Riccardo Aramini. "Bayesian multi-dipole modelling of a single topography in MEG by adaptive sequential Monte Carlo samplers." Inverse Problems 30.4 (2014): 045010.
+[[1]](doi.org/10.1088/0266-5611/30/4/045010) Sorrentino A., Luria G., and Aramini R. "Bayesian multi-dipole modelling of a single topography in MEG by adaptive sequential Monte Carlo samplers." Inverse Problems 30.4 (2014): 045010.
 
-[[2]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva, Sara, and Alberto Sorrentino. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
+[[2]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva S., and Sorrentino A. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
 
-[[3]](doi.org/10.48550/arXiv.2006.04141) Viani, Alessandro, et al. "Where Bayes tweaks Gauss: Conditionally Gaussian priors for stable multi-dipole estimation." arXiv preprint arXiv:2006.04141 (2020).
+[[3]](doi.org/10.3934/ipi.2021030) Viani A., Luria G., Bornfleth H., and Sorrentino A. "Where Bayes tweaks Gauss: Conditionally Gaussian priors for stable multi-dipole estimation." Inverse Problems and Imaging 15.5 (2021):  1099–1119.
