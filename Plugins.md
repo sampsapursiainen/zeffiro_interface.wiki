@@ -6,7 +6,7 @@ Electroencephalography (EEG) and magnetoencephalography (MEG) are two non-invasi
 
 Among probabilistic methods, one notable approach is SESAME (SEquential SemiAnalytic Monte Carlo Estimation) by Sommariva and Sorrentino, which is based on Sequential Monte Carlo (SMC) samplers. SMC samplers are iterative algorithms designed to approximate complex probability distributions. SESAME, as a specific SMC sampler, provides an approximation of the posterior distribution concerning the number, position, and intensity of active neural sources. This outcome enables the estimation of point estimates and the quantification of associated uncertainty. 
 In particular, SESAME is based on the assumption that the positions of sources remain constant during the analysed time window. 
-For more information, please refer to [1]
+For more information, please refer to [1], [2], [3].
 
 In 2022, it was implemented as an inverse tool for the Zeffiro Interface. 
 In this tutorial, we will provide some examples of how to use SESAME within the Zeffiro interface: initially, two examples will be presented in which a single time instant will be analysed, then the same two examples will be proposed but analysing a time window, finally, we will proceed to visualize the dynamics of a reconstruction. 
@@ -75,7 +75,7 @@ Now we are ready to plot the butterfly plot: in the Menu Tool we select Forwards
 <img width=26% alt="012" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/700a0019-8380-4aea-ad5f-2a5f3285104a">
 <img width=40% alt="011" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/68327579-a5d3-4f13-b01b-72ecfc145264">
 
-Now it’s important to open another “Figure tool” window, otherwise Zeffiro will plot a tow-dimensional graph on a three-dimensional one, consequently the butterfly plot won’t be displayed correctly. So, in “Menu tool” we select “Multi-tools” and then “figure tool”, we can also press Ctrl+5; so, a new “Figure tool” window will open, and now we con plot the butterfly plot by clicking “Plot” in window “butterfly_plot”. 
+Now it’s important to open another “Figure tool” window, otherwise Zeffiro will plot a two-dimensional graph on a three-dimensional one, consequently the butterfly plot won’t be displayed correctly. So, in “Menu tool” we select “Multi-tools” and then “figure tool”, we can also press Ctrl+5; so, a new “Figure tool” window will open, and now we can plot the butterfly plot by clicking “Plot” in window “butterfly_plot”. 
 
 Now a graph like the one in the figure should be displayed. 
 
@@ -233,6 +233,17 @@ We can also visualize a single frame of the reconstruction by entering the frame
 
 <img width="608" alt="033" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/575c908c-1541-450b-8255-40b2b2376d74">
 
+## Save the project
+
+To save the work you've done, simply select "Project" in the window "Menu tool" and then choose "Save as...". 
+
+<img width="723" alt="034" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/83450686-d892-40d3-81cd-7aaf17b4c9de">
+
+
 
 ## References
-[[1]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva, Sara, and Alberto Sorrentino. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
+[[1]](doi.org/10.1088/0266-5611/30/4/045010) Sorrentino, Alberto, Gianvittorio Luria, and Riccardo Aramini. "Bayesian multi-dipole modelling of a single topography in MEG by adaptive sequential Monte Carlo samplers." Inverse Problems 30.4 (2014): 045010.
+
+[[2]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva, Sara, and Alberto Sorrentino. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
+
+[[3]](doi.org/10.48550/arXiv.2006.04141) Viani, Alessandro, et al. "Where Bayes tweaks Gauss: Conditionally Gaussian priors for stable multi-dipole estimation." arXiv preprint arXiv:2006.04141 (2020).
