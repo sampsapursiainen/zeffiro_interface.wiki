@@ -16,26 +16,26 @@ The first step is to open a new project.
 
 <img width="960" alt="001" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/7e390d70-8e45-4f48-a4ba-07d83def816e">
 
-Then in "example_projects" let us select "multicompartment_head_project", which is a compartmental model of the head. At this point, all windows of Zeffiro will close automatically, don't worry: after a few seconds, they will reopen. 
-Now we can visualize the model's surface: in "Mesh visualization tool" we must select "Visualize surfaces", then in "Figure tool" we will see the model’s surface.
+Then in “example_projects” let us select “multicompartment_head_project”, which is a compartmental model of the head. At this point, all windows of Zeffiro will close automatically, don't worry: after a few seconds, they will reopen. 
+Now we can visualize the model's surface: in “Mesh visualization tool” we must select "Visualize surfaces", then in “Figure tool” we will see the model’s surface.
 
 <img width=30% alt="002" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/5fdfedc4-8d4d-482b-8b18-222321fc3d86">
 <img width=45% alt="003" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/71b866b1-efb3-4cd8-ba7e-b9421cfcb570">
 
-Now we need to create a mesh: in "Mesh tool" we select "Create FEM mesh"; now a window like the one shown in the figure will open, displaying the time required to create the mesh.
+Now we need to create a mesh: in “Mesh tool” we select “Create FEM mesh”; now a window like the one shown in the figure will open, displaying the time required to create the mesh.
 The required time varies based on your computer's processing power. If you do not have a particularly powerful computer and cannot afford to wait for an extended period, you can increase the mesh resolution. However, please keep in mind that this might lead to a loss of accuracy. 
  
 <img width=40% alt="004" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/0c37484a-00a6-4054-b429-264368fd73e3">
 <img width=32% alt="005" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/9a03c33b-3d57-4aeb-aacd-f18d5988664a">
 
-Now we can visualize the volume: like the case of the surface, in "Mesh visualization tool" we must select "Visualize volume", then in "Figure tool" we will see the model’s volume. 
-Now we can also see the mesh by pressing "Toggle edges" in "Figure tool".
+Now we can visualize the volume: like the case of the surface, in “Mesh visualization tool” we must select “Visualize volume”, then in “Figure tool” we will see the model’s volume. 
+Now we can also see the mesh by pressing “Toggle edges” in “Figure tool”.
 
 <img width="398" alt="006" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/0781aaa9-b092-4e26-8a1e-b6a3168db281">
 
 As can be seen in the figure, the mesh is of adaptive type; this is because we have selected “Refinement” and “Mash smoothing” in “Mesh tool” before creating a mesh. 
 
-Before proceeding with the forward problem, we need to select a script from the “Mesh tool”. At the top right of the mesh tool, we can select a script that best represents the problem we are interested in; in this case, we select the first one and then press "Run script".
+Before proceeding with the forward problem, we need to select a script from the “Mesh tool”. At the top right of the mesh tool, we can select a script that best represents the problem we are interested in; in this case, we select the first one and then press “Run script”.
 
 <img width="401" alt="007" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/a1c9ab41-b76f-4b77-b8e8-e4ba3ad81479">
 
@@ -70,7 +70,7 @@ At this point, to generate synthetic data, it is necessary to press “Generate 
 
 ### Butterfly plot
 
-Now we are ready to plot the butterfly plot: in the Menu Tool we select Forwards tools and then Butterfly plot; at this point, window “butterfly_plot” will open. We need to make sure that the "Sampling frequency (Hz)" is the same in both windows “Find synthetic source” and window “butterfly_plot”. 
+Now we are ready to plot the butterfly plot: in the Menu Tool we select Forwards tools and then Butterfly plot; at this point, window “butterfly_plot” will open. We need to make sure that the “Sampling frequency (Hz)” is the same in both windows “Find synthetic source” and window “butterfly_plot”. 
 
 <img width=26% alt="012" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/700a0019-8380-4aea-ad5f-2a5f3285104a">
 <img width=40% alt="011" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/68327579-a5d3-4f13-b01b-72ecfc145264">
@@ -100,12 +100,12 @@ In this window, we need to consider a few things:
 *  The first item we find is “Signal to noise ratio”; it refers to the signal-to-noise ratio estimation given to SESAME in decibels. Determining the ideal signal to noise ratio (SNR) for a specific dataset is not immediately evident due to the potential variety of noise sources. 
 * The second item is “Sample size”; the ideal sample size is around 100. 
 * “Sampling frequency (Hz)”; also in this case, this value should match what is found in the window “Find Synthetic Source”. 
-*“Low-cut frequency (Hz)”; the default setting for the low-cut frequency is 30Hz. However, it should be adjusted to a value that is appropriate for the specific data processing in the task question. The choice of 30Hz comes from a reference in a textbook suggesting the use of a 30-3000Hz bandwidth for localizing peaks of somatosensory evoked responses (Aminoff’s Electrodiagnosis in Clinical Neurology), available at [trepo.tuni.fi/handle/10024/136311](https://trepo.tuni.fi/handle/10024/136311). However, setting the value to 0 for simulated data is the best choice. 
-*“High-cut frequency (Hz)”; it sets the upper bound for the applied signal. 
-*“Time interval start (s)”; it marks the beginning of the time interval from which the algorithm starts; it’s important to choose a start time when the signal isn’t just noise, otherwise, the algorithm won’t detect neural currents. To find the optimal start time, we can look at the butterfly plot when a field variation is recorded (simply click near the peak) and use the time indicated as “Time interval start”. 
-*“Time window (s)”; it is the length of the time interval that is considered as a single time point; the data is averaged over the time window before a reconstruction is found. The default length is 0, i.e., that there is no averaging. 
-*“Number of time steps”; it refers to the number of time points for which the brain activity is reconstructed (one reconstruction per time value). 
-*“Time step (s)”; it is the time interval that the inverse routine jumps forward between the reconstructions. 
+* “Low-cut frequency (Hz)”; the default setting for the low-cut frequency is 30Hz. However, it should be adjusted to a value that is appropriate for the specific data processing in the task question. The choice of 30Hz comes from a reference in a textbook suggesting the use of a 30-3000Hz bandwidth for localizing peaks of somatosensory evoked responses (Aminoff’s Electrodiagnosis in Clinical Neurology), available at [trepo.tuni.fi/handle/10024/136311](https://trepo.tuni.fi/handle/10024/136311). However, setting the value to 0 for simulated data is the best choice. 
+* “High-cut frequency (Hz)”; it sets the upper bound for the applied signal. 
+* “Time interval start (s)”; it marks the beginning of the time interval from which the algorithm starts; it’s important to choose a start time when the signal isn’t just noise, otherwise, the algorithm won’t detect neural currents. To find the optimal start time, we can look at the butterfly plot when a field variation is recorded (simply click near the peak) and use the time indicated as “Time interval start”. 
+* “Time window (s)”; it is the length of the time interval that is considered as a single time point; the data is averaged over the time window before a reconstruction is found. The default length is 0, i.e., that there is no averaging. 
+* “Number of time steps”; it refers to the number of time points for which the brain activity is reconstructed (one reconstruction per time value). 
+* “Time step (s)”; it is the time interval that the inverse routine jumps forward between the reconstructions. 
 
 After these premises, we modify the algorithm parameters in a way that they are optimal, or nearly so, for our case. 
 
@@ -125,14 +125,14 @@ To view the details of the reconstruction, we need to type the following command
 zef.SESAME 
 
 Below is a brief description of some attributes that can be found:
-*data are the sensor measurements  
-*sourspace are the head discretization coordinates 
-*pmap is the posterior probability map 
-*mod_sel is the posterior distribution on the number of dipoles  
-*estimated_dipoles  are the source space grid points indices in which a source is estimated 
-*Q_estimated are the intensity of the sources estimated in the final iteration 
-*QV_estimated are the moments of the sources estimated in the final iteration 
-*dipole_positions are the coordinates of the estimated dipoles 
+* data are the sensor measurements  
+* sourspace are the head discretization coordinates 
+* pmap is the posterior probability map 
+* mod_sel is the posterior distribution on the number of dipoles  
+* estimated_dipoles  are the source space grid points indices in which a source is estimated 
+* Q_estimated are the intensity of the sources estimated in the final iteration 
+* QV_estimated are the moments of the sources estimated in the final iteration 
+* dipole_positions are the coordinates of the estimated dipoles 
 
 ## Example with two synthetic sources 
 
@@ -193,7 +193,6 @@ So, in this case as well, we will set, in the window “SESAME App”, the value
 
 The visualization of the estimated sources is as follows: 
 
-
 <img width="345" alt="024" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/686ad1d4-461c-4efa-a0d5-1a1cb3a6e386">
 
 If we look at the reconstruction obtained previously, we can notice that the latter is better than the first one, even though the first one was also good reconstruction. 
@@ -210,15 +209,15 @@ Now we can visualize the butterfly plot, always remembering to change in the win
 
 After pressing “Plot” in the window “Butterfly_plot”, we can visualize the butterfly plot graph, and we can notice that there are multiple sources at different time points. 
 
-Now we can proceed with the reconstruction using the SESAME algorithm. So, in the window "SESAME App", we set the parameters as shown in the figure. 
+Now we can proceed with the reconstruction using the SESAME algorithm. So, in the window “SESAME App”, we set the parameters as shown in the figure. 
 
 <img width="221" alt="029" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/d1f02048-8092-4ea7-9124-435bc3180318">
 
-Notice that all the parameters are the same as in the first two examples except for the "Number of time steps," which is set to 16. This adjustment accounts for the fact that starting from 0.118 (“Time interval start (s)”) seconds and taking steps of 0.001 (“Time step (s)”) seconds, it allows us to include the last peak by the 16th step, Because the last step starts at 0.134 seconds, which is where the last peak is rising. Now in the window “Menu tool” let us select “Multi-tools” and than “Dynamical plot queue”. Now the window “Dynamical plot queue” will open, and at the bottom right, scroll until you find the "zef_plot_SESAME_dipoles" option. Right-click on this and then click "Add to script pipeline" and now we will see it in the top left corner. Under "Type" we need to click on "static" and change it to "dynamical", as shown in the figure. 
+Notice that all the parameters are the same as in the first two examples except for the “Number of time steps”, which is set to 16. This adjustment accounts for the fact that starting from 0.118 (“Time interval start (s)”) seconds and taking steps of 0.001 (“Time step (s)”) seconds, it allows us to include the last peak by the 16th step, Because the last step starts at 0.134 seconds, which is where the last peak is rising. Now in the window “Menu tool” let us select “Multi-tools” and than “Dynamical plot queue”. Now the window “Dynamical plot queue” will open, and at the bottom right, scroll until you find the “zef_plot_SESAME_dipoles” option. Right-click on this and then click “Add to script pipeline” and now we will see it in the top left corner. Under “Type” we need to click on “static” and change it to “dynamical”, as shown in the figure. 
 
 <img width="361" alt="030" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/7d3cf7ab-c6b7-4807-80dc-61b9fc7dbd07">
 
-In the window “Mesh visualization tool”, change "Visualization type" to "Distribution (surface)" and set both "Transparency rec./surf." to 0.9, otherwise, the estimated sources wouldn't be visible. 
+In the window “Mesh visualization tool”, change "Visualization type" to “Distribution (surface)” and set both “Transparency rec./surf.” to 0.9, otherwise, the estimated sources wouldn't be visible. 
 
 <img width="333" alt="031" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/0dec1032-6bdc-4d39-9272-ee2aa40b4fcd">
 
@@ -228,14 +227,14 @@ Now open a new window “Figure tool” (Ctrl+6), and then in the window “Mesh
 https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/626d1058-6a24-41f1-a6d8-234ecb8fe431
 
 
-We can also visualize a single frame of the reconstruction by entering the frame number we are interested in under "Frame start, stop", in the window “Mesh visualization tool”, and then by pressing “Visualize surface”. In the example in the figure, the twelfth frame is displayed. 
+We can also visualize a single frame of the reconstruction by entering the frame number we are interested in under “Frame start, stop”, in the window “Mesh visualization tool”, and then by pressing “Visualize surface”. In the example in the figure, the twelfth frame is displayed. 
 
 
 <img width="608" alt="033" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/575c908c-1541-450b-8255-40b2b2376d74">
 
 ## Save the project
 
-To save the work you've done, simply select "Project" in the window "Menu tool" and then choose "Save as...". 
+To save the work you've done, simply select “Project” in the window “Menu tool” and then choose “Save as...”. 
 
 <img width="723" alt="034" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/83450686-d892-40d3-81cd-7aaf17b4c9de">
 
