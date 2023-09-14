@@ -6,7 +6,7 @@ Electroencephalography (EEG) and magnetoencephalography (MEG) are two non-invasi
 
 Among probabilistic methods, one notable approach is SESAME (SEquential SemiAnalytic Monte Carlo Estimation) by Sommariva and Sorrentino, which is based on Sequential Monte Carlo (SMC) samplers. SMC samplers are iterative algorithms designed to approximate complex probability distributions. SESAME, as a specific SMC sampler, provides an approximation of the posterior distribution concerning the number, position, and intensity of active neural sources. This outcome enables the estimation of point estimates and the quantification of associated uncertainty. 
 In particular, SESAME is based on the assumption that the positions of sources remain constant during the analysed time window. 
-For more information, please refer to  
+For more information, please refer to [1]
 
 In 2022, it was implemented as an inverse tool for the Zeffiro Interface. 
 In this tutorial, we will provide some examples of how to use SESAME within the Zeffiro interface: initially, two examples will be presented in which a single time instant will be analysed, then the same two examples will be proposed but analysing a time window, finally, we will proceed to visualize the dynamics of a reconstruction. 
@@ -160,4 +160,4 @@ Consequently, we will set the parameters for the SESAME algorithm as follow:
 
 
 ## References
-[[1]](https://iopscience.iop.org/article/10.1088/0266-5611/30/11/114020/meta)] Sommariva, Sara, and Alberto Sorrentino. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
+[[1]](doi.org/10.1088/0266-5611/30/11/114020) Sommariva, Sara, and Alberto Sorrentino. "Sequential Monte Carlo samplers for semi-linear inverse problems and application to magnetoencephalography." Inverse Problems 30.11 (2014): 114020. 
