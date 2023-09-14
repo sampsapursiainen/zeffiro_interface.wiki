@@ -248,4 +248,4 @@ To save the work you've done, simply select "Project" in the window "Menu tool" 
 
 [[3]](doi.org/10.3934/ipi.2021030) Viani A., Luria G., Bornfleth H., and Sorrentino A. "Where Bayes tweaks Gauss: Conditionally Gaussian priors for stable multi-dipole estimation." Inverse Problems and Imaging 15.5 (2021):  1099–1119.
 
-[ciao](www.google.com)
+[ciao](https://www.google.it/)
