@@ -48,6 +48,7 @@ Now we can proceed with the forward problem.
 ### Generate synthetic data
 
 What we want to do is insert one or more electrical currents inside the model. To do this, we will not use the predefined synthetic sources on Zeffiro, but we'll load different ones by entering the following commands in the MATLAB command window: 
+
 ```matlab
 load scripts/data/SEP_synth_source_data.mat 
 zef.synth_source_data = SEP_synth_source_data 
@@ -123,6 +124,7 @@ Once the algorithm has finished, we can view the result on the model by clicking
 Now we can see the synthetic source in green and the reconstructed source in black. In this case, it can be observed that the performed reconstruction is a good reconstruction, and this is due to the input of the correct parameters in the window “SESAME App” before executing the SESAME algorithm. 
 
 To view the details of the reconstruction, we need to type the following command in the Command Window: 
+
 ```matlab
 zef.SESAME 
 ```
@@ -164,8 +166,9 @@ The reconstructed sources appear as those in the figure.
 <img width="357" alt="020biss" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/e6dbd2f0-8164-4d9a-a0ab-b75f2de58a4d">
 
 In this case as well, we can visualize the details of the reconstructed sources using the command  
-
-zef.SESAME. 
+```matlab
+zef.SESAME
+```
 
 ## Nonzero Time window 
 
