@@ -110,9 +110,9 @@ In this window, we need to consider a few things:
 * “Number of time steps”; it refers to the number of time points for which the brain activity is reconstructed (one reconstruction per time value). 
 * “Time step (s)”; it is the time interval that the inverse routine jumps forward between the reconstructions. 
 
-After these premises, we modify the algorithm parameters in a way that they are optimal, or nearly so, for our case. 
-
-<img width="610" alt="016" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/d41387e4-5e74-45fd-ae82-b43f94e2f70c">
+After these premises, we modify the algorithm parameters in a way that they are optimal, or nearly so, for our case.
+ 
+<img width="610" alt="016" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/ad707b6b-58d6-402b-8a8c-d9195b58c3cf">
 
 At this point, we can press “Start” in the window “SESAME App” to initiate the algorithm.
 
