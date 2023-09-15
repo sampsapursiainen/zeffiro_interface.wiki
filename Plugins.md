@@ -237,6 +237,16 @@ We can also visualize a single frame of the reconstruction by entering the frame
 
 <img width="608" alt="033" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/575c908c-1541-450b-8255-40b2b2376d74">
 
+To see the posterior, we can modify the “Plot scale” option in the window “Mesh visualization tool”, set it to “Logarithmic”, and set the “Plot threshold”  to 1e-12.
+
+<img width="310" alt="035" src="https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/04f52478-3cf8-4bd9-9db4-378b9658a2e4">
+
+By pressing  “Visualize surfaces” in the window “Mesh visualization tool”, the result will be as follows
+
+
+https://github.com/sampsapursiainen/zeffiro_interface/assets/81352022/094e8030-3b35-4dd0-94ea-55eaaef6a9fb
+
+
 ## Save the project
 
 To save the work you've done, simply select “Project” in the window “Menu tool” and then choose “Save as...”. 
