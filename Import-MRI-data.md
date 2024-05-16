@@ -97,7 +97,7 @@ application's directory.
 
 ## Reconstruction
 
-The module `utilities.mri2mesh` in the Zeffiro Interface root folder contains the Matlab function `run`,
+The module `utilities.fs2zef` in the Zeffiro Interface root folder contains the Matlab function `run`,
 which can be used to generate a segmentation with the aid of the FreeSurfer software suit.
 
 This function will perform steps 1 and 2 from and convert given files from `nii` or `dcm` format
@@ -110,7 +110,7 @@ to `mgz` and then to `asc`.
 First navigate to the Zeffiro Interface root folder and invoke function on the Matlab command line:
 
 ```matlab
-utilities.mri2mesh.run(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
+utilities.fs2zef.run(segmentation_output_folder, recon_all_output_folder [,recon_all_input_files])
 ```
 
 where
@@ -131,7 +131,7 @@ external to Matlab. This might happen when connecting to a remote workstation vi
 example. In this case, once again navigate to the Zeffiro Interface root folder and type
 
 ```bash
-matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef("/path/to/segmentation_output_folder", "/path/to/recon_all_output_folder" [,"/path/to/recon_all_input_files"])' &> fs2zef.log &
+matlab -nodisplay -nosplash -nodesktop -batch 'utilities.fs2zef.run("/path/to/segmentation_output_folder", "/path/to/recon_all_output_folder" [,"/path/to/recon_all_input_files"])' &> fs2zef.log &
 ```
 
 See the difference between single and double quotation marks `'` and `"`. This will
@@ -176,12 +176,12 @@ the `/path/to/recon_all_output_folder/scripts/recon-all.log` file, for example b
 - To see help for `fs2zef`, type
 
   ```matlab
-  help mri2mesh.fs2zef
+  help utilities.fs2zef.run
   ```
 
   or
   ```matlab
-  doc mri2mesh.fs2zef
+  doc utilities.fs2zef.run
   ```
 
   on the Matlab command line.
@@ -209,7 +209,7 @@ export SUBJECT_NAME=Anonymous # name or id or a subject
 mkdir -p ${SEGMENTATION_OUTPUT}/${SUBJECT_NAME}
 mkdir -p $SUBJECTS_DIR
 
-nohup matlab -nodisplay -nosplash -nodesktop -batch 'mri2mesh.fs2zef(fullfile(getenv("SEGMENTATION_OUTPUT"), getenv("SUBJECT_NAME")), fullfile(getenv("SUBJECTS_DIR"), getenv("SUBJECT_NAME")), getenv("INPUT_DATA"))' &
+nohup matlab -nodisplay -nosplash -nodesktop -batch 'utilities.fs2zef.run(fullfile(getenv("SEGMENTATION_OUTPUT"), getenv("SUBJECT_NAME")), fullfile(getenv("SUBJECTS_DIR"), getenv("SUBJECT_NAME")), getenv("INPUT_DATA"))' &
 
 # ctrl+c to stop reading logs
 sleep 10 && cat nohup.out && tail -f ${SUBJECTS_DIR}/${SUBJECT_NAME}/scripts/recon-all.log
