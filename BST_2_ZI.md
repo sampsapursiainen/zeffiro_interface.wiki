@@ -1,0 +1,1 @@
+This page contains information on the plugins currently available in Zeffiro Interface.
