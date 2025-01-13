@@ -1,5 +1,3 @@
-This page contains information on the plugins currently available in Zeffiro Interface.
-
 # Brainstorm to Zeffiro, and back.
 
 The goal of these introductions is to guide you through most of the features of the Zeffiro Interface (ZI) accessed through Brainstorm in the form of a Plugin. The results of one section are most of the time used in the following section, therefore read the content of this page in the correct order. Throughout this tutorial, we might refer to ZI with different names such as “ZI,” “zeffiro,” or “zef” instead, and Brainstorm as “BST.”
@@ -10,4 +8,4 @@ Please follow these tutorials, and, if required, with the data we provide. This 
 
 You will observe minor differences between the screen captures presented in these pages and what you obtain on your computer: different colormaps, different values, etc. The software is constantly being improved, and some results have changed since we produced the illustrations. When the changes are minor and the interpretation of the figures remains the same, we don't necessarily update the images in the tutorial.
 
-To ensure that the tutorial will be successful, we encourage users to go through **BST’s Tutorial 1: [Create a new protocol](link)** to understand how different directories work.
+To ensure that the tutorial will be successful, we encourage users to go through **BST’s Tutorial 1: [Create a new protocol](https://neuroimage.usc.edu/brainstorm/Tutorials/CreateProtocol)** to understand how different directories work.
