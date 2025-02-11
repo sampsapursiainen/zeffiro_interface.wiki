@@ -168,13 +168,30 @@ Example usage:
 [MNE,zef]=MNE.computeInversionWithZI(zef);
 ```
 
+### computeGMM
+Zeffiro Interface provides a unique statistical way to determine the most likely activity or activities using Gaussian mixture models built from the given reconstruction. The method treats each reconstruction as a statistical probability field, assuming the activity should be somewhere but most likely at the source location where the reconstruction magnitude is maximized. The method gives `GMM` structure as the output with fields
+- TimeVariables: Record of inspected time interval, sampling frequency, time step size, etc.
+- Model: Gaussian mixture distribution object. For further information, check the [MathWorks link](https://www.mathworks.com/help/stats/gmdistribution.html).
+- Dipoles: Estimated most probable dipoles of each component (cluster).
+- Amplitudes: Estimated amplitudes of the most probable dipoles of each component.
+
+Example usage:
+```matlab
+CSM = inverse.CSMInverter;
+CSM.withPropertiesFromZef(zef);
+CSM.method_type = "dSPM";
+CSM..computeInversionWithZI(zef);
+CSM.ComputeGMM('reconstruction',zef.reconstruction, 'zef',zef, 'number_of_clusters',2);
+```
+
 # Inverters
 +inverse folder provides a group of typical and Zeffiro Interface team members' developed inversion methods. The folder contains, for example
 - Beamformer inverter (LCMV, UNG, UG)
 - Dipole Scan
 - Minimum norm estimate (MNE)
 - Standardized low-resolution brain electromagnetic tomography (sLORETA) and Dynamic statistical parametric mapping (dSPM) in CSMInverter   
-and many others
+
+and many others.
 
 One can set up inverter class objects by the following kind of console command:
 ```matlab
@@ -221,20 +238,27 @@ Due to an inversion method's possible recursivity and non-linearity, the Zeffiro
 
 The functions are and should be defined in the corresponding folder of the said inverter, either in the _xxx_Inverter file or as separate function files. If you are using `computeInversionWithZI,` these functions, if they exist, are run in the correct order automatically; otherwise, the user should pay attention to the functions and their usage, e.g., using the `help` command.
 
+To run the invert function, one can use the command lines:
+```matlab
+[Leadfield,~, procFile] = zef_processLeadfields(zef);
+[reconstruction, MNE] = invert(data, Leadfield, procFile, zef.source_direction_mode);
+```
+
 We recommend using `MNEInverter` or `CSMInverter` as examples and templates for future inversion methods.
 
 The input arguments for each function are listed next, starting from the first input.
 
 ### initialize  
 Initialize recursively updated variables before the computation of the first time step.
-**Inputs:** self: An instance of Inverter with the method-specific parameters.  
+**Inputs:** 
+- L: lead field matrix
+- f_data: the measurement data from the whole period that is supposed to invert.  
 
 **Outputs**: self  
 
 ### invert
 Builds a reconstruction of source dipoles from a given lead field with the selected inversion method.  
-**Inputs:** 
-- self: An instance of Inverter with the method-specific parameters.  
+**Inputs:**   
 - f: measurement vector.
 - L: The lead field that is being inverted.
 - procFile: A struct with source space indices.
@@ -248,14 +272,14 @@ Builds a reconstruction of source dipoles from a given lead field with the selec
 ### smoother
 Computes the desired smoother for inversion solutions calculated over a time period.  
 **Inputs:**
-- self: An instance of Inverter with the method-specific parameters.
 - z_inverse: The cell structure has all the reconstructions for each time step
 
 **Outputs:**
 - reconstruction: The smoothed reconstruction of the dipoles.
+- self: An instance of Inverter with the method-specific parameters.
 
 ### terminateComputations
 Function to reset the values that are changed during inverse computations.  
-**Inputs:** self: An instance of Inverter with the method-specific parameters.  
+**Inputs:** (self: An instance of Inverter with the method-specific parameters.)  
 
 **Outputs:** self: An instance of Inverter with the method-specific parameters.  
