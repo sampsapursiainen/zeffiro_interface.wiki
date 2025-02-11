@@ -217,7 +217,8 @@ Due to an inversion method's possible recursivity and non-linearity, the Zeffiro
 1. initialize: Initialize inversion parameters.
 2. invert: Computes inversion for the given measurement epoch (frame)
 3. smoother: Smooth or post-process the reconstruction.
-4. terminateComputations: If there are parameters only needed in computations, they could be deleted here.
+4. terminateComputations: If there are parameters only needed in computations, they could be deleted here.  
+
 The functions are and should be defined in the corresponding folder of the said inverter, either in the _xxx_Inverter file or as separate function files. If you are using `computeInversionWithZI,` these functions, if they exist, are run in the correct order automatically; otherwise, the user should pay attention to the functions and their usage, e.g., using the `help` command.
 
 We recommend using `MNEInverter` or `CSMInverter` as examples and templates for future inversion methods.
